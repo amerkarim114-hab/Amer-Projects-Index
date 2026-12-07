@@ -1,9 +1,9 @@
 {
-  "run_at": "2026-12-07T14:20:51.865Z",
+  "run_at": "2026-12-07T22:16:24.164Z",
   "counts": {
     "total": 196,
-    "ok": 183,
-    "broken": 1,
+    "ok": 184,
+    "broken": 0,
     "code": 12,
     "missing": 0,
     "by_category": {
@@ -22,14 +22,14 @@
     }
   },
   "changes": {
-    "added": [
+    "added": [],
+    "broken": [],
+    "recovered": [
       {
         "name": "Amer-Projects-Index",
         "live": "https://amerkarim114-hab.github.io/Amer-Projects-Index/"
       }
     ],
-    "broken": [],
-    "recovered": [],
     "missing": []
   },
   "changed": true
