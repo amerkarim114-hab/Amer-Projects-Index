@@ -1,0 +1,30 @@
+name: fix-paths-2
+
+on:
+  push:
+
+permissions:
+  contents: write
+  workflows: write
+
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: تصحيح أسماء الملفات
+        run: |
+          set -e
+          git config user.name "amer-projects-index"
+          git config user.email "actions@users.noreply.github.com"
+          [ -f "8-README.md" ] && git mv -f "8-README.md" README.md || true
+          [ -f "9-index.html" ] && git mv -f "9-index.html" index.html || true
+          [ -f "10-INDEX.md" ] && git mv -f "10-INDEX.md" INDEX.md || true
+          [ -f "data/11-projects.json" ] && git mv -f "data/11-projects.json" data/projects.json || true
+          [ -f "data/12-extra-sites.json" ] && git mv -f "data/12-extra-sites.json" data/extra-sites.json || true
+          [ -f "scripts/13-update.mjs" ] && git mv -f "scripts/13-update.mjs" scripts/update.mjs || true
+          [ -f ".github/workflows/14-nightly.yml" ] && git mv -f ".github/workflows/14-nightly.yml" ".github/workflows/nightly.yml" || true
+          for f in .github/workflows/*fix*.yml; do [ -f "$f" ] && git rm -f "$f" || true; done
+          git add -A
+          git commit -m "تصحيح أسماء الملفات بعد الرفع" || echo "nothing to commit"
+          git push
