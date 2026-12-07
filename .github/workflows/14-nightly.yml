@@ -1,0 +1,43 @@
+name: تحديث ليلي
+
+on:
+  schedule:
+    # 23:30 بتوقيت القاهرة = 21:30 UTC
+    - cron: '30 21 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nightly-index
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: سحب الريبو
+        uses: actions/checkout@v4
+
+      - name: تجهيز Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: فحص كل اللينكات وتحديث الفهرس
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/update.mjs
+
+      - name: تسجيل التغيير
+        run: |
+          git config user.name "amer-projects-index"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          if git diff --staged --quiet; then
+            echo "مفيش تغيير الليلة"
+          else
+            git commit -m "تحديث ليلي $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git push
+          fi
