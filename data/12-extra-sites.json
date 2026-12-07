@@ -1,0 +1,180 @@
+{
+  "note": "مواقع مش على GitHub. بتتفحص كل ليلة زي الباقي، بس مش بتتكتشف أوتوماتيك.",
+  "sites": [
+    {
+      "id": "cf:amer-space",
+      "name": "amer-space",
+      "desc": "نسخة موقع باسم عامر كريم — رحلة الفضاء بالكواكب والمحطات",
+      "category": "منصات ومواقع شخصية",
+      "host": "Cloudflare Pages",
+      "live": "https://amer-space.pages.dev/"
+    },
+    {
+      "id": "cf:amer-karim-projects",
+      "name": "amer-karim-projects",
+      "desc": "صفحة المشاريع المميزة — ١١٣ مشروع في تسعة أقسام",
+      "category": "منصات ومواقع شخصية",
+      "host": "Cloudflare Pages",
+      "live": "https://amer-karim-projects.pages.dev/"
+    },
+    {
+      "id": "cf:amer-karim-worlds",
+      "name": "amer-karim-worlds",
+      "desc": "عالم الصور — ١٤ عالم تفاعلي بالصور",
+      "category": "عالم الصور",
+      "host": "Cloudflare Pages",
+      "live": "https://amer-karim-worlds.pages.dev/"
+    },
+    {
+      "id": "vc:eng-amer-karim",
+      "name": "eng-amer-karim",
+      "desc": "الموقع الشخصي — كل حاجة في مكان واحد",
+      "category": "منصات ومواقع شخصية",
+      "host": "Vercel",
+      "live": "https://eng-amer-karim.vercel.app/",
+      "repo": "https://github.com/amerkarim114-hab/Codewithayansh-Rebuilds"
+    },
+    {
+      "id": "vc:senior-2027",
+      "name": "senior-2027",
+      "desc": "منصة امتحانات ثانوية عامة — فيزياء ورياضيات بوقت ونتيجة فورية",
+      "category": "منصات ومواقع شخصية",
+      "host": "Vercel",
+      "live": "https://senior-2027-zeta.vercel.app/",
+      "repo": "https://github.com/amerkarim114-hab/senior-2027",
+      "mirror_of": "gh:senior-2027"
+    },
+    {
+      "id": "vc:codewithayansh-rebuilds",
+      "name": "codewithayansh-rebuilds",
+      "desc": "إعادة بناء مشاريع الريلز — نسخة Vercel",
+      "category": "عالم الصور",
+      "host": "Vercel",
+      "live": "https://codewithayansh-rebuilds.vercel.app/",
+      "repo": "https://github.com/amerkarim114-hab/Codewithayansh-Rebuilds",
+      "mirror_of": "gh:Codewithayansh-Rebuilds"
+    },
+    {
+      "id": "vc:amer-karim-maths-lab",
+      "name": "amer-karim-maths-lab",
+      "desc": "معمل الرياضيات",
+      "category": "الرياضيات",
+      "host": "Vercel",
+      "live": "https://amer-karim-maths-lab.vercel.app/",
+      "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Maths-Lab",
+      "mirror_of": "gh:Amer-Karim-Maths-Lab"
+    },
+    {
+      "id": "vc:amer-karim-kinematics-solver",
+      "name": "amer-karim-kinematics-solver",
+      "desc": "حل مسائل الحركة بخطوات",
+      "category": "حاسبات الفيزياء",
+      "host": "Vercel",
+      "live": "https://amer-karim-kinematics-solver.vercel.app/",
+      "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Kinematics-Solver",
+      "mirror_of": "gh:Amer-Karim-Kinematics-Solver"
+    },
+    {
+      "id": "vc:amer-karim-projectile-motion-lab",
+      "name": "amer-karim-projectile-motion-lab",
+      "desc": "معمل حركة المقذوفات",
+      "category": "مختبرات الفيزياء",
+      "host": "Vercel",
+      "live": "https://amer-karim-projectile-motion-lab.vercel.app/",
+      "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Projectile-Motion-Lab",
+      "mirror_of": "gh:Amer-Karim-Projectile-Motion-Lab"
+    },
+    {
+      "id": "vc:amer-karim-cron-explainer",
+      "name": "amer-karim-cron-explainer",
+      "desc": "شرح تعبيرات cron",
+      "category": "أدوات",
+      "host": "Vercel",
+      "live": "https://amer-karim-cron-explainer.vercel.app/",
+      "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Cron-Explainer",
+      "mirror_of": "gh:Amer-Karim-Cron-Explainer"
+    },
+    {
+      "id": "vc:salah-compass",
+      "name": "salah-compass",
+      "desc": "مواقيت الصلاة واتجاه القبلة بدون إنترنت",
+      "category": "أدوات",
+      "host": "Vercel",
+      "live": "https://salah-compass.vercel.app/",
+      "repo": "https://github.com/amerkarim114-hab/Salah-Compass",
+      "mirror_of": "gh:Salah-Compass"
+    },
+    {
+      "id": "vc:dimensio",
+      "name": "dimensio",
+      "desc": "فحص الأبعاد وتحويل الوحدات",
+      "category": "حاسبات الفيزياء",
+      "host": "Vercel",
+      "live": "https://dimensio-chi.vercel.app/",
+      "repo": "https://github.com/amerkarim114-hab/Dimensio",
+      "mirror_of": "gh:Dimensio"
+    },
+    {
+      "id": "vc:csv-lens",
+      "name": "csv-lens",
+      "desc": "فحص جودة ملفات CSV",
+      "category": "أدوات",
+      "host": "Vercel",
+      "live": "https://csv-lens.vercel.app/",
+      "repo": "https://github.com/amerkarim114-hab/CSV-Lens",
+      "mirror_of": "gh:CSV-Lens"
+    },
+    {
+      "id": "vc:kepler-lab",
+      "name": "kepler-lab",
+      "desc": "معمل قوانين كبلر",
+      "category": "الفضاء والكون",
+      "host": "Vercel",
+      "live": "https://kepler-lab-five.vercel.app/",
+      "repo": "https://github.com/amerkarim114-hab/Kepler-Lab",
+      "mirror_of": "gh:Kepler-Lab"
+    },
+    {
+      "id": "vc:leon-template",
+      "name": "leon-template",
+      "desc": "قالب Leon",
+      "category": "قوالب",
+      "host": "Vercel",
+      "live": "https://leon-template-wine.vercel.app/",
+      "repo": "https://github.com/amerkarim114-hab/Leon-Template",
+      "mirror_of": "gh:Leon-Template"
+    },
+    {
+      "id": "vc:ak-app",
+      "name": "ak-app",
+      "desc": "تطبيق AK",
+      "category": "أخرى",
+      "host": "Vercel",
+      "live": "https://ak-app-olive.vercel.app/"
+    },
+    {
+      "id": "vc:evening-piece",
+      "name": "evening-piece",
+      "desc": "قطعة مسائية — صفحة تجريبية",
+      "category": "عالم الصور",
+      "host": "Vercel",
+      "live": "https://evening-piece-9tskv.vercel.app/"
+    },
+    {
+      "id": "other:wordpress",
+      "name": "amerkarim7.wordpress.com",
+      "desc": "مدونة على ووردبريس",
+      "category": "منصات ومواقع شخصية",
+      "host": "WordPress",
+      "live": "https://amerkarim7.wordpress.com/"
+    },
+    {
+      "id": "other:google-sites",
+      "name": "engamerkarim",
+      "desc": "موقع على Google Sites",
+      "category": "منصات ومواقع شخصية",
+      "host": "Google Sites",
+      "live": "https://sites.google.com/view/engamerkarim"
+    }
+  ]
+}
