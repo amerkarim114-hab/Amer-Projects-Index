@@ -1,6 +1,6 @@
 # فهرس مشاريع عامر كريم
 
-آخر تحديث: 2026-12-09 05:58 UTC
+آخر تحديث: 2026-12-09 08:33 UTC
 
 196 مشروع · 184 شغال · 0 واقف · 12 كود بس · 0 مش موجود
 
@@ -258,4 +258,4 @@
 | المشروع | الوصف | اللينك | الحالة |
 | --- | --- | --- | --- |
 | ak-app | تطبيق AK | [Vercel](https://ak-app-olive.vercel.app/) | شغال |
-| Amer-Projects-Index | فهرس كل مشاريع عامر كريم — بيتحدث كل ليلة ١١:٣٠ مساءً | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Projects-Index/) | شغال |
+| Amer-Projects-Index | فهرس كل مشاريع عامر كريم — بيتفحص ويتحدّث كل ليلة | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Projects-Index/) | شغال |
