@@ -1,8 +1,8 @@
 # فهرس مشاريع عامر كريم
 
-آخر تحديث: 2026-12-09 08:33 UTC
+آخر تحديث: 2026-12-09 22:58 UTC
 
-196 مشروع · 184 شغال · 0 واقف · 12 كود بس · 0 مش موجود
+197 مشروع · 185 شغال · 0 واقف · 12 كود بس · 0 مش موجود
 
 ## منصات ومواقع شخصية (10)
 
@@ -253,9 +253,10 @@
 | Amer-Karim-Study-Tools-Health-Check | Postman collection and Node check for all Amer Karim study tools. | [الكود](https://github.com/amerkarim114-hab/Amer-Karim-Study-Tools-Health-Check) | كود بس |
 | Amer-Karim-Vector-Library | TypeScript 3D vector library for statics and mechanics. | [الكود](https://github.com/amerkarim114-hab/Amer-Karim-Vector-Library) | كود بس |
 
-## أخرى (2)
+## أخرى (3)
 
 | المشروع | الوصف | اللينك | الحالة |
 | --- | --- | --- | --- |
 | ak-app | تطبيق AK | [Vercel](https://ak-app-olive.vercel.app/) | شغال |
+| Amer-Karim-Music-Romance |  | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Music-Romance/) | شغال |
 | Amer-Projects-Index | فهرس كل مشاريع عامر كريم — بيتفحص ويتحدّث كل ليلة | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Projects-Index/) | شغال |
