@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-09T22:58:16.858Z",
+  "run_at": "2026-12-10T09:51:53.779Z",
   "counts": {
     "total": 197,
     "ok": 185,
@@ -22,15 +22,10 @@
     }
   },
   "changes": {
-    "added": [
-      {
-        "name": "Amer-Karim-Music-Romance",
-        "live": "https://amerkarim114-hab.github.io/Amer-Karim-Music-Romance/"
-      }
-    ],
+    "added": [],
     "broken": [],
     "recovered": [],
     "missing": []
   },
-  "changed": true
+  "changed": false
 }
