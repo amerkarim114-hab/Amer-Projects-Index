@@ -1,8 +1,8 @@
 # فهرس مشاريع عامر كريم
 
-آخر تحديث: 2026-12-10 09:51 UTC
+آخر تحديث: 2026-12-11 10:59 UTC
 
-197 مشروع · 185 شغال · 0 واقف · 12 كود بس · 0 مش موجود
+205 مشروع · 202 شغال · 0 واقف · 3 كود بس · 0 مش موجود
 
 ## منصات ومواقع شخصية (10)
 
@@ -85,7 +85,7 @@
 | Amer-Karim-Work-Energy-Power-Calculator | Work, energy and power calculator: work done by forces, kinetic and potential energy, work-energy theorem, power, efficiency, energy conservation and friction. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Work-Energy-Power-Calculator/) | شغال |
 | Dimensio | Dimensional-analysis checker and unit converter for physics. Pure JS, 19 tests. | [GitHub Pages](https://amerkarim114-hab.github.io/Dimensio/) | شغال |
 
-## الرياضيات (29)
+## الرياضيات (30)
 
 | المشروع | الوصف | اللينك | الحالة |
 | --- | --- | --- | --- |
@@ -96,6 +96,7 @@
 | Amer-Karim-Complex-Numbers | Complex numbers calculator: arithmetic, polar form, de Moivre powers and n-th roots. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Complex-Numbers/) | شغال |
 | Amer-Karim-Coordinate-Geometry-Calculator | Coordinate geometry calculator: distance, midpoint, section formula, line equations, angle between lines, perpendicular distance, circles from an equation or three points, triangle area. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Coordinate-Geometry-Calculator/) | شغال |
 | Amer-Karim-Function-Analyzer | Function analyzer: value table, derivative and tangent, integral, roots, limit and graph. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Function-Analyzer/) | شغال |
+| Amer-Karim-Gear-Train | Gear train analysis in TypeScript: ratios, speeds, torques, pitch geometry, hunting tooth. | [الكود](https://github.com/amerkarim114-hab/Amer-Karim-Gear-Train) | كود بس |
 | Amer-Karim-Inequalities-Solver | Linear, double and absolute-value inequality solver with interval notation. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Inequalities-Solver/) | شغال |
 | Amer-Karim-Logarithm-Exponential-Calculator | Logarithm and exponential calculator: log laws, solve a^x = b, half-life decay, compound growth. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Logarithm-Exponential-Calculator/) | شغال |
 | Amer-Karim-Maths-Lab | Amer Karim Maths Lab: maths study tool from the curriculum. Pure JS, tested. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Maths-Lab/) | شغال |
@@ -238,25 +239,32 @@
 | Kasper-Template | Creative studio template- hand-written HTML, CSS and JavaScript. | [GitHub Pages](https://amerkarim114-hab.github.io/Kasper-Template/) | شغال |
 | Leon-Template | Minimal agency template- hand-written HTML, CSS and JavaScript. | [GitHub Pages](https://amerkarim114-hab.github.io/Leon-Template/) | شغال |
 
-## أكواد ومكتبات (10)
+## أكواد ومكتبات (16)
 
 | المشروع | الوصف | اللينك | الحالة |
 | --- | --- | --- | --- |
-| Amer-Karim-Beam-Calculator | C beam calculator: reactions and max bending moment. | [الكود](https://github.com/amerkarim114-hab/Amer-Karim-Beam-Calculator) | كود بس |
-| Amer-Karim-Dimension-Checker | Python dimensional analysis checker for physics formulas. | [الكود](https://github.com/amerkarim114-hab/Amer-Karim-Dimension-Checker) | كود بس |
-| Amer-Karim-Heat-Conduction | Python 1D heat conduction finite-difference solver. | [الكود](https://github.com/amerkarim114-hab/Amer-Karim-Heat-Conduction) | كود بس |
-| Amer-Karim-Integrator | Go trapezoid and Simpson integrator for physics work and areas. | [الكود](https://github.com/amerkarim114-hab/Amer-Karim-Integrator) | كود بس |
-| Amer-Karim-Kepler-Solver | C++ Kepler equation solver for orbits. | [الكود](https://github.com/amerkarim114-hab/Amer-Karim-Kepler-Solver) | كود بس |
-| Amer-Karim-Resistor-Decoder | Perl resistor color code decoder. | [الكود](https://github.com/amerkarim114-hab/Amer-Karim-Resistor-Decoder) | كود بس |
-| Amer-Karim-Root-Finder | Go bisection and Newton root finder for physics equations. | [الكود](https://github.com/amerkarim114-hab/Amer-Karim-Root-Finder) | كود بس |
-| Amer-Karim-Study-Log-Analytics | SQL/SQLite study log analytics with Saturday-start weeks. | [الكود](https://github.com/amerkarim114-hab/Amer-Karim-Study-Log-Analytics) | كود بس |
-| Amer-Karim-Study-Tools-Health-Check | Postman collection and Node check for all Amer Karim study tools. | [الكود](https://github.com/amerkarim114-hab/Amer-Karim-Study-Tools-Health-Check) | كود بس |
-| Amer-Karim-Vector-Library | TypeScript 3D vector library for statics and mechanics. | [الكود](https://github.com/amerkarim114-hab/Amer-Karim-Vector-Library) | كود بس |
+| Amer-Karim-Beam-Calculator | C beam calculator: reactions and max bending moment. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Beam-Calculator/) | شغال |
+| Amer-Karim-Column-Buckling | Column buckling in C: Euler and Johnson critical stress, slenderness, allowable load. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Column-Buckling/) | شغال |
+| Amer-Karim-Dimension-Checker | Python dimensional analysis checker for physics formulas. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Dimension-Checker/) | شغال |
+| Amer-Karim-Heat-Conduction | Python 1D heat conduction finite-difference solver. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Heat-Conduction/) | شغال |
+| Amer-Karim-Heat-Exchanger | Heat exchanger rating and sizing in Python: LMTD and effectiveness-NTU. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Heat-Exchanger/) | شغال |
+| Amer-Karim-Integrator | Go trapezoid and Simpson integrator for physics work and areas. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Integrator/) | شغال |
+| Amer-Karim-Kepler-Solver | C++ Kepler equation solver for orbits. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Kepler-Solver/) | شغال |
+| Amer-Karim-ODE-Solver | Runge-Kutta ODE solver: RK4 and adaptive RK45 for drag, RC, springs, cooling. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-ODE-Solver/) | شغال |
+| Amer-Karim-Pipe-Flow | Pipe hydraulics in Python: Colebrook friction factor, Darcy-Weisbach head loss, pump power. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Pipe-Flow/) | شغال |
+| Amer-Karim-Resistor-Decoder | Perl resistor color code decoder. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Resistor-Decoder/) | شغال |
+| Amer-Karim-Root-Finder | Go bisection and Newton root finder for physics equations. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Root-Finder/) | شغال |
+| Amer-Karim-Study-Log-Analytics | SQL/SQLite study log analytics with Saturday-start weeks. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Study-Log-Analytics/) | شغال |
+| Amer-Karim-Study-Tools-Health-Check | Postman collection and Node check for all Amer Karim study tools. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Study-Tools-Health-Check/) | شغال |
+| Amer-Karim-Survey-Leveling | Differential levelling in Go: rise and fall, height of instrument, arithmetic check, loop adjustment. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Survey-Leveling/) | شغال |
+| Amer-Karim-Truss-Solver | C++ truss solver: member forces and reactions for statically determinate 2D trusses. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Truss-Solver/) | شغال |
+| Amer-Karim-Vector-Library | TypeScript 3D vector library for statics and mechanics. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Vector-Library/) | شغال |
 
-## أخرى (3)
+## أخرى (4)
 
 | المشروع | الوصف | اللينك | الحالة |
 | --- | --- | --- | --- |
 | ak-app | تطبيق AK | [Vercel](https://ak-app-olive.vercel.app/) | شغال |
 | Amer-Karim-Music-Romance |  | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Music-Romance/) | شغال |
 | Amer-Projects-Index | فهرس كل مشاريع عامر كريم — بيتفحص ويتحدّث كل ليلة | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Projects-Index/) | شغال |
+| Eng-Amer-Karim-Portfolio | Eng Amer Karim - personal portfolio (Arabic / English) | [GitHub Pages](https://amerkarim114-hab.github.io/Eng-Amer-Karim-Portfolio/) | شغال |

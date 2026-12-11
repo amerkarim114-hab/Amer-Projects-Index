@@ -1,31 +1,64 @@
 {
-  "run_at": "2026-12-10T09:51:53.779Z",
+  "run_at": "2026-12-11T10:59:23.937Z",
   "counts": {
-    "total": 197,
-    "ok": 185,
+    "total": 205,
+    "ok": 202,
     "broken": 0,
-    "code": 12,
+    "code": 3,
     "missing": 0,
     "by_category": {
       "منصات ومواقع شخصية": 10,
       "الفضاء والكون": 6,
       "مختبرات الفيزياء": 14,
       "حاسبات الفيزياء": 31,
-      "الرياضيات": 29,
+      "الرياضيات": 30,
       "الكيمياء والأحياء": 7,
       "محاكاة ثلاثية الأبعاد": 17,
       "عالم الصور": 42,
       "أدوات": 26,
       "قوالب": 2,
-      "أكواد ومكتبات": 10,
-      "أخرى": 3
+      "أكواد ومكتبات": 16,
+      "أخرى": 4
     }
   },
   "changes": {
-    "added": [],
+    "added": [
+      {
+        "name": "Amer-Karim-Gear-Train",
+        "live": null
+      },
+      {
+        "name": "Amer-Karim-Column-Buckling",
+        "live": "https://amerkarim114-hab.github.io/Amer-Karim-Column-Buckling/"
+      },
+      {
+        "name": "Amer-Karim-Heat-Exchanger",
+        "live": "https://amerkarim114-hab.github.io/Amer-Karim-Heat-Exchanger/"
+      },
+      {
+        "name": "Amer-Karim-ODE-Solver",
+        "live": "https://amerkarim114-hab.github.io/Amer-Karim-ODE-Solver/"
+      },
+      {
+        "name": "Amer-Karim-Pipe-Flow",
+        "live": "https://amerkarim114-hab.github.io/Amer-Karim-Pipe-Flow/"
+      },
+      {
+        "name": "Amer-Karim-Survey-Leveling",
+        "live": "https://amerkarim114-hab.github.io/Amer-Karim-Survey-Leveling/"
+      },
+      {
+        "name": "Amer-Karim-Truss-Solver",
+        "live": "https://amerkarim114-hab.github.io/Amer-Karim-Truss-Solver/"
+      },
+      {
+        "name": "Eng-Amer-Karim-Portfolio",
+        "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Portfolio/"
+      }
+    ],
     "broken": [],
     "recovered": [],
     "missing": []
   },
-  "changed": false
+  "changed": true
 }
