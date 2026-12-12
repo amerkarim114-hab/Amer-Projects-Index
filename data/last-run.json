@@ -1,15 +1,15 @@
 {
-  "run_at": "2026-12-11T10:59:23.937Z",
+  "run_at": "2026-12-12T11:18:32.603Z",
   "counts": {
-    "total": 205,
-    "ok": 202,
+    "total": 210,
+    "ok": 209,
     "broken": 0,
-    "code": 3,
+    "code": 1,
     "missing": 0,
     "by_category": {
       "منصات ومواقع شخصية": 10,
       "الفضاء والكون": 6,
-      "مختبرات الفيزياء": 14,
+      "مختبرات الفيزياء": 15,
       "حاسبات الفيزياء": 31,
       "الرياضيات": 30,
       "الكيمياء والأحياء": 7,
@@ -17,43 +17,31 @@
       "عالم الصور": 42,
       "أدوات": 26,
       "قوالب": 2,
-      "أكواد ومكتبات": 16,
-      "أخرى": 4
+      "أكواد ومكتبات": 17,
+      "أخرى": 7
     }
   },
   "changes": {
     "added": [
       {
-        "name": "Amer-Karim-Gear-Train",
-        "live": null
+        "name": "Amer-Karim-Pathfinder-Lab",
+        "live": "https://amerkarim114-hab.github.io/Amer-Karim-Pathfinder-Lab/"
       },
       {
-        "name": "Amer-Karim-Column-Buckling",
-        "live": "https://amerkarim114-hab.github.io/Amer-Karim-Column-Buckling/"
+        "name": "Amer-Karim-Study-Session-Optimizer",
+        "live": "https://amerkarim114-hab.github.io/Amer-Karim-Study-Session-Optimizer/"
       },
       {
-        "name": "Amer-Karim-Heat-Exchanger",
-        "live": "https://amerkarim114-hab.github.io/Amer-Karim-Heat-Exchanger/"
+        "name": "Amer-Karim-Exam-Item-Analysis",
+        "live": "https://amerkarim114-hab.github.io/Amer-Karim-Exam-Item-Analysis/"
       },
       {
-        "name": "Amer-Karim-ODE-Solver",
-        "live": "https://amerkarim114-hab.github.io/Amer-Karim-ODE-Solver/"
+        "name": "Amer-Karim-Signal-Sampling",
+        "live": "https://amerkarim114-hab.github.io/Amer-Karim-Signal-Sampling/"
       },
       {
-        "name": "Amer-Karim-Pipe-Flow",
-        "live": "https://amerkarim114-hab.github.io/Amer-Karim-Pipe-Flow/"
-      },
-      {
-        "name": "Amer-Karim-Survey-Leveling",
-        "live": "https://amerkarim114-hab.github.io/Amer-Karim-Survey-Leveling/"
-      },
-      {
-        "name": "Amer-Karim-Truss-Solver",
-        "live": "https://amerkarim114-hab.github.io/Amer-Karim-Truss-Solver/"
-      },
-      {
-        "name": "Eng-Amer-Karim-Portfolio",
-        "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Portfolio/"
+        "name": "Amer-Karim-Tafqit",
+        "live": "https://amerkarim114-hab.github.io/Amer-Karim-Tafqit/"
       }
     ],
     "broken": [],

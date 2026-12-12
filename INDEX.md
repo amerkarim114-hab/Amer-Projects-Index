@@ -1,8 +1,8 @@
 # فهرس مشاريع عامر كريم
 
-آخر تحديث: 2026-12-11 10:59 UTC
+آخر تحديث: 2026-12-12 11:18 UTC
 
-205 مشروع · 202 شغال · 0 واقف · 3 كود بس · 0 مش موجود
+210 مشروع · 209 شغال · 0 واقف · 1 كود بس · 0 مش موجود
 
 ## منصات ومواقع شخصية (10)
 
@@ -24,17 +24,18 @@
 | المشروع | الوصف | اللينك | الحالة |
 | --- | --- | --- | --- |
 | Amer-Karim-Gravitation-Orbits-Calculator | Gravitation and orbits calculator: Newton's law of gravitation, g at height, weight, orbital speed and period, escape speed, satellite energy and Kepler's third law. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Gravitation-Orbits-Calculator/) | شغال |
-| Amer-Karim-Space | رحلة في الفضاء — عامر كريم | [الكود](https://github.com/amerkarim114-hab/Amer-Karim-Space) | كود بس |
+| Amer-Karim-Space | رحلة في الفضاء — عامر كريم | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Space/) | شغال |
 | Gravity-Sandbox | A 3D N-body gravity sandbox with velocity Verlet integration: figure-eight three-body orbit, binary stars, disk galaxies and collisions. JavaScript, Three.js, WebGL. | [GitHub Pages](https://amerkarim114-hab.github.io/Gravity-Sandbox/) | شغال |
 | Kepler-Lab | Interactive Kepler's laws lab: ellipse, equal areas, T^2=a^3, step-by-step solver and simulations. HTML, CSS, JavaScript. | [GitHub Pages](https://amerkarim114-hab.github.io/Kepler-Lab/) | شغال |
 | Orbit-Solar-System | Orbit - interactive solar system explorerBuilt with HTML, CSS and JavaScript. | [GitHub Pages](https://amerkarim114-hab.github.io/Orbit-Solar-System/) | شغال |
 | Orrery-3D | A 3D orrery from real J2000 orbital elements: eight planets on their true ellipses, Kepler solved every frame, a date you can scrub. JavaScript, Three.js, WebGL. | [GitHub Pages](https://amerkarim114-hab.github.io/Orrery-3D/) | شغال |
 
-## مختبرات الفيزياء (14)
+## مختبرات الفيزياء (15)
 
 | المشروع | الوصف | اللينك | الحالة |
 | --- | --- | --- | --- |
 | AC-Lab | Interactive 3D AC circuits lab (RLC, reactance, impedance, resonance) with a step-by-step solver and a Python Colab notebook. HTML, CSS, JavaScript, Three.js and Python. | [GitHub Pages](https://amerkarim114-hab.github.io/AC-Lab/) | شغال |
+| Amer-Karim-Pathfinder-Lab | معمل المسارات — ارسم حواجز ورمل وقارن BFS وDijkstra وA* خطوة بخطوة | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Pathfinder-Lab/) | شغال |
 | Amer-Karim-Pendulum-SHM-Lab | Simple pendulum, spring and simple harmonic motion with g from lab timings | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Pendulum-SHM-Lab/) | شغال |
 | Amer-Karim-Projectile-Motion-Lab | Amer Karim Projectile Motion Lab: Thanawiya physics solver with worked steps and animation. Pure JS, tested. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Projectile-Motion-Lab/) | شغال |
 | Circuit-Lab | Interactive 3D electric circuit lab: Ohm's law, series and parallel, Kirchhoff, solver and simulation. HTML, CSS, JavaScript, Three.js, Python. | [GitHub Pages](https://amerkarim114-hab.github.io/Circuit-Lab/) | شغال |
@@ -96,7 +97,7 @@
 | Amer-Karim-Complex-Numbers | Complex numbers calculator: arithmetic, polar form, de Moivre powers and n-th roots. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Complex-Numbers/) | شغال |
 | Amer-Karim-Coordinate-Geometry-Calculator | Coordinate geometry calculator: distance, midpoint, section formula, line equations, angle between lines, perpendicular distance, circles from an equation or three points, triangle area. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Coordinate-Geometry-Calculator/) | شغال |
 | Amer-Karim-Function-Analyzer | Function analyzer: value table, derivative and tangent, integral, roots, limit and graph. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Function-Analyzer/) | شغال |
-| Amer-Karim-Gear-Train | Gear train analysis in TypeScript: ratios, speeds, torques, pitch geometry, hunting tooth. | [الكود](https://github.com/amerkarim114-hab/Amer-Karim-Gear-Train) | كود بس |
+| Amer-Karim-Gear-Train | Gear train analysis in TypeScript: ratios, speeds, torques, pitch geometry, hunting tooth. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Gear-Train/) | شغال |
 | Amer-Karim-Inequalities-Solver | Linear, double and absolute-value inequality solver with interval notation. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Inequalities-Solver/) | شغال |
 | Amer-Karim-Logarithm-Exponential-Calculator | Logarithm and exponential calculator: log laws, solve a^x = b, half-life decay, compound growth. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Logarithm-Exponential-Calculator/) | شغال |
 | Amer-Karim-Maths-Lab | Amer Karim Maths Lab: maths study tool from the curriculum. Pure JS, tested. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Maths-Lab/) | شغال |
@@ -239,7 +240,7 @@
 | Kasper-Template | Creative studio template- hand-written HTML, CSS and JavaScript. | [GitHub Pages](https://amerkarim114-hab.github.io/Kasper-Template/) | شغال |
 | Leon-Template | Minimal agency template- hand-written HTML, CSS and JavaScript. | [GitHub Pages](https://amerkarim114-hab.github.io/Leon-Template/) | شغال |
 
-## أكواد ومكتبات (16)
+## أكواد ومكتبات (17)
 
 | المشروع | الوصف | اللينك | الحالة |
 | --- | --- | --- | --- |
@@ -255,16 +256,20 @@
 | Amer-Karim-Resistor-Decoder | Perl resistor color code decoder. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Resistor-Decoder/) | شغال |
 | Amer-Karim-Root-Finder | Go bisection and Newton root finder for physics equations. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Root-Finder/) | شغال |
 | Amer-Karim-Study-Log-Analytics | SQL/SQLite study log analytics with Saturday-start weeks. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Study-Log-Analytics/) | شغال |
+| Amer-Karim-Study-Session-Optimizer | Study session optimizer in Go: weighted hours per subject, deadlines first, honest shortfall. Built | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Study-Session-Optimizer/) | شغال |
 | Amer-Karim-Study-Tools-Health-Check | Postman collection and Node check for all Amer Karim study tools. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Study-Tools-Health-Check/) | شغال |
 | Amer-Karim-Survey-Leveling | Differential levelling in Go: rise and fall, height of instrument, arithmetic check, loop adjustment. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Survey-Leveling/) | شغال |
 | Amer-Karim-Truss-Solver | C++ truss solver: member forces and reactions for statically determinate 2D trusses. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Truss-Solver/) | شغال |
 | Amer-Karim-Vector-Library | TypeScript 3D vector library for statics and mechanics. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Vector-Library/) | شغال |
 
-## أخرى (4)
+## أخرى (7)
 
 | المشروع | الوصف | اللينك | الحالة |
 | --- | --- | --- | --- |
 | ak-app | تطبيق AK | [Vercel](https://ak-app-olive.vercel.app/) | شغال |
+| Amer-Karim-Exam-Item-Analysis | Exam item analysis in TypeScript: difficulty, discrimination, KR-20, distractors. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Exam-Item-Analysis/) | شغال |
 | Amer-Karim-Music-Romance |  | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Music-Romance/) | شغال |
+| Amer-Karim-Signal-Sampling | Sampling, aliasing, DFT spectra and sinc reconstruction in JavaScript. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Signal-Sampling/) | شغال |
+| Amer-Karim-Tafqit | تفقيط — تحويل الأرقام إلى كلمات عربية بدقة، مع صيغة شيك للطباعة وتحدٍّ للتدريب | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Tafqit/) | شغال |
 | Amer-Projects-Index | فهرس كل مشاريع عامر كريم — بيتفحص ويتحدّث كل ليلة | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Projects-Index/) | شغال |
 | Eng-Amer-Karim-Portfolio | Eng Amer Karim - personal portfolio (Arabic / English) | [GitHub Pages](https://amerkarim114-hab.github.io/Eng-Amer-Karim-Portfolio/) | شغال |
