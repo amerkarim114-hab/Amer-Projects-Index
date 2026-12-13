@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-12T11:18:32.603Z",
+  "run_at": "2026-12-13T09:13:02.124Z",
   "counts": {
     "total": 210,
     "ok": 209,
@@ -22,31 +22,10 @@
     }
   },
   "changes": {
-    "added": [
-      {
-        "name": "Amer-Karim-Pathfinder-Lab",
-        "live": "https://amerkarim114-hab.github.io/Amer-Karim-Pathfinder-Lab/"
-      },
-      {
-        "name": "Amer-Karim-Study-Session-Optimizer",
-        "live": "https://amerkarim114-hab.github.io/Amer-Karim-Study-Session-Optimizer/"
-      },
-      {
-        "name": "Amer-Karim-Exam-Item-Analysis",
-        "live": "https://amerkarim114-hab.github.io/Amer-Karim-Exam-Item-Analysis/"
-      },
-      {
-        "name": "Amer-Karim-Signal-Sampling",
-        "live": "https://amerkarim114-hab.github.io/Amer-Karim-Signal-Sampling/"
-      },
-      {
-        "name": "Amer-Karim-Tafqit",
-        "live": "https://amerkarim114-hab.github.io/Amer-Karim-Tafqit/"
-      }
-    ],
+    "added": [],
     "broken": [],
     "recovered": [],
     "missing": []
   },
-  "changed": true
+  "changed": false
 }
