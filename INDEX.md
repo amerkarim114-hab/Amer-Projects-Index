@@ -1,8 +1,8 @@
 # فهرس مشاريع عامر كريم
 
-آخر تحديث: 2026-12-14 09:36 UTC
+آخر تحديث: 2026-12-15 15:33 UTC
 
-210 مشروع · 209 شغال · 0 واقف · 1 كود بس · 0 مش موجود
+212 مشروع · 210 شغال · 0 واقف · 2 كود بس · 0 مش موجود
 
 ## منصات ومواقع شخصية (10)
 
@@ -262,7 +262,7 @@
 | Amer-Karim-Truss-Solver | C++ truss solver: member forces and reactions for statically determinate 2D trusses. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Truss-Solver/) | شغال |
 | Amer-Karim-Vector-Library | TypeScript 3D vector library for statics and mechanics. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Vector-Library/) | شغال |
 
-## أخرى (7)
+## أخرى (9)
 
 | المشروع | الوصف | اللينك | الحالة |
 | --- | --- | --- | --- |
@@ -271,5 +271,7 @@
 | Amer-Karim-Music-Romance |  | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Music-Romance/) | شغال |
 | Amer-Karim-Signal-Sampling | Sampling, aliasing, DFT spectra and sinc reconstruction in JavaScript. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Signal-Sampling/) | شغال |
 | Amer-Karim-Tafqit | تفقيط — تحويل الأرقام إلى كلمات عربية بدقة، مع صيغة شيك للطباعة وتحدٍّ للتدريب | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Tafqit/) | شغال |
+| amer-math-video-upload | Video upload page that files videos into the «مرجع الرياضيات» folder on Drive. Deployed on Vercel. | [الكود](https://github.com/amerkarim114-hab/amer-math-video-upload) | كود بس |
 | Amer-Projects-Index | فهرس كل مشاريع عامر كريم — بيتفحص ويتحدّث كل ليلة | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Projects-Index/) | شغال |
+| amer-video-upload | صفحة رفع الفيديوهات إلى درايف | [GitHub Pages](https://amerkarim114-hab.github.io/amer-video-upload/) | شغال |
 | Eng-Amer-Karim-Portfolio | Eng Amer Karim - personal portfolio (Arabic / English) | [GitHub Pages](https://amerkarim114-hab.github.io/Eng-Amer-Karim-Portfolio/) | شغال |
