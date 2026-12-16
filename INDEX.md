@@ -1,8 +1,8 @@
 # فهرس مشاريع عامر كريم
 
-آخر تحديث: 2026-12-15 15:33 UTC
+آخر تحديث: 2026-12-16 09:33 UTC
 
-212 مشروع · 210 شغال · 0 واقف · 2 كود بس · 0 مش موجود
+213 مشروع · 210 شغال · 0 واقف · 3 كود بس · 0 مش موجود
 
 ## منصات ومواقع شخصية (10)
 
@@ -262,7 +262,7 @@
 | Amer-Karim-Truss-Solver | C++ truss solver: member forces and reactions for statically determinate 2D trusses. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Truss-Solver/) | شغال |
 | Amer-Karim-Vector-Library | TypeScript 3D vector library for statics and mechanics. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Vector-Library/) | شغال |
 
-## أخرى (9)
+## أخرى (10)
 
 | المشروع | الوصف | اللينك | الحالة |
 | --- | --- | --- | --- |
@@ -275,3 +275,4 @@
 | Amer-Projects-Index | فهرس كل مشاريع عامر كريم — بيتفحص ويتحدّث كل ليلة | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Projects-Index/) | شغال |
 | amer-video-upload | صفحة رفع الفيديوهات إلى درايف | [GitHub Pages](https://amerkarim114-hab.github.io/amer-video-upload/) | شغال |
 | Eng-Amer-Karim-Portfolio | Eng Amer Karim - personal portfolio (Arabic / English) | [GitHub Pages](https://amerkarim114-hab.github.io/Eng-Amer-Karim-Portfolio/) | شغال |
+| Ghuraf-La-Tughlaq | Ghuraf - Amer Karim archive: 56 works in one house | [الكود](https://github.com/amerkarim114-hab/Ghuraf-La-Tughlaq) | كود بس |

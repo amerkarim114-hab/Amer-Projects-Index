@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-12-15T15:33:05.334Z",
+  "run_at": "2026-12-16T09:33:38.388Z",
   "counts": {
-    "total": 212,
+    "total": 213,
     "ok": 210,
     "broken": 0,
-    "code": 2,
+    "code": 3,
     "missing": 0,
     "by_category": {
       "منصات ومواقع شخصية": 10,
@@ -18,18 +18,14 @@
       "أدوات": 26,
       "قوالب": 2,
       "أكواد ومكتبات": 17,
-      "أخرى": 9
+      "أخرى": 10
     }
   },
   "changes": {
     "added": [
       {
-        "name": "amer-math-video-upload",
+        "name": "Ghuraf-La-Tughlaq",
         "live": null
-      },
-      {
-        "name": "amer-video-upload",
-        "live": "https://amerkarim114-hab.github.io/amer-video-upload/"
       }
     ],
     "broken": [],
