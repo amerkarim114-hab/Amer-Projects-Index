@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-16T09:33:38.388Z",
+  "run_at": "2026-12-17T01:51:09.508Z",
   "counts": {
     "total": 213,
     "ok": 210,
@@ -22,15 +22,10 @@
     }
   },
   "changes": {
-    "added": [
-      {
-        "name": "Ghuraf-La-Tughlaq",
-        "live": null
-      }
-    ],
+    "added": [],
     "broken": [],
     "recovered": [],
     "missing": []
   },
-  "changed": true
+  "changed": false
 }
