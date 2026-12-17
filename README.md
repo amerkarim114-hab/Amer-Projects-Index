@@ -1,3 +1,11 @@
+<!-- ak-author -->
+<p align="center">
+  <a href="https://eng-amer-karim.vercel.app"><img src="author.png" width="88" height="88" alt="Eng. Amer Karim"></a><br>
+  <a href="https://eng-amer-karim.vercel.app"><b>Eng. Amer Karim</b> — Senior 2027 · One Day or Day One</a>
+</p>
+
+---
+
 # فهرس مشاريع عامر كريم — Amer Karim Projects Index
 
 كل مشروع حقيقي على حساب [amerkarim114-hab](https://github.com/amerkarim114-hab)، في مكان واحد: الاسم، الوصف، القسم، اللينك الشغال، ولينك الكود، وآخر مرة اتفحص.
