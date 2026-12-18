@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-12-17T01:51:09.508Z",
+  "run_at": "2026-12-18T00:52:15.772Z",
   "counts": {
-    "total": 213,
-    "ok": 210,
+    "total": 221,
+    "ok": 211,
     "broken": 0,
-    "code": 3,
+    "code": 10,
     "missing": 0,
     "by_category": {
       "منصات ومواقع شخصية": 10,
@@ -15,17 +15,50 @@
       "الكيمياء والأحياء": 7,
       "محاكاة ثلاثية الأبعاد": 17,
       "عالم الصور": 42,
-      "أدوات": 26,
+      "أدوات": 28,
       "قوالب": 2,
-      "أكواد ومكتبات": 17,
-      "أخرى": 10
+      "أكواد ومكتبات": 18,
+      "أخرى": 15
     }
   },
   "changes": {
-    "added": [],
+    "added": [
+      {
+        "name": "ak-cron-studio",
+        "live": null
+      },
+      {
+        "name": "ak-csv-lens",
+        "live": null
+      },
+      {
+        "name": "rafiq",
+        "live": null
+      },
+      {
+        "name": "ak-ai-assistant",
+        "live": null
+      },
+      {
+        "name": "ak-arabic-dev",
+        "live": null
+      },
+      {
+        "name": "ak-mcp-hub",
+        "live": null
+      },
+      {
+        "name": "ak-site-doctor",
+        "live": null
+      },
+      {
+        "name": "amerkarim114-hab.github.io",
+        "live": "https://amerkarim114-hab.github.io/amerkarim114-hab.github.io/"
+      }
+    ],
     "broken": [],
     "recovered": [],
     "missing": []
   },
-  "changed": false
+  "changed": true
 }

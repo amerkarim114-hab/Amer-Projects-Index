@@ -1,8 +1,8 @@
 # فهرس مشاريع عامر كريم
 
-آخر تحديث: 2026-12-17 01:51 UTC
+آخر تحديث: 2026-12-18 00:52 UTC
 
-213 مشروع · 210 شغال · 0 واقف · 3 كود بس · 0 مش موجود
+221 مشروع · 211 شغال · 0 واقف · 10 كود بس · 0 مش موجود
 
 ## منصات ومواقع شخصية (10)
 
@@ -202,10 +202,12 @@
 | Two-Hearts-Affine-Cipher | Two Hearts Affine Cipher: endless romantic HTML5 canvas page (JavaScript) with the same algorithm in Python, C++, Go, Java and JavaScript plus GitHub Actions, | [GitHub Pages](https://amerkarim114-hab.github.io/Two-Hearts-Affine-Cipher/) | شغال |
 | Valentine-Yes-No |  | [GitHub Pages](https://amerkarim114-hab.github.io/Valentine-Yes-No/) | شغال |
 
-## أدوات (26)
+## أدوات (28)
 
 | المشروع | الوصف | اللينك | الحالة |
 | --- | --- | --- | --- |
+| ak-cron-studio | AK Cron Studio - a VS Code extension that explains, validates and previews cron expressions in plain English. | [الكود](https://github.com/amerkarim114-hab/ak-cron-studio) | كود بس |
+| ak-csv-lens | Source of the CSV Lens VS Code extension: a table view for large CSV files with encoding detection and column profiles. | [الكود](https://github.com/amerkarim114-hab/ak-csv-lens) | كود بس |
 | Amer-Karim-Cron-Explainer | Explains 5-field cron expressions in plain English and lists next run times. Pure JS. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Cron-Explainer/) | شغال |
 | Amer-Karim-Study-Planner | Amer Karim Study Planner: Thanawiya exam schedule builder | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Study-Planner/) | شغال |
 | Amer-Karim-Team-Streak | Amer Karim Team Streak: daily study log and streaks for study-team students (unofficial) | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Team-Streak/) | شغال |
@@ -240,7 +242,7 @@
 | Kasper-Template | Creative studio template- hand-written HTML, CSS and JavaScript. | [GitHub Pages](https://amerkarim114-hab.github.io/Kasper-Template/) | شغال |
 | Leon-Template | Minimal agency template- hand-written HTML, CSS and JavaScript. | [GitHub Pages](https://amerkarim114-hab.github.io/Leon-Template/) | شغال |
 
-## أكواد ومكتبات (17)
+## أكواد ومكتبات (18)
 
 | المشروع | الوصف | اللينك | الحالة |
 | --- | --- | --- | --- |
@@ -261,12 +263,17 @@
 | Amer-Karim-Survey-Leveling | Differential levelling in Go: rise and fall, height of instrument, arithmetic check, loop adjustment. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Survey-Leveling/) | شغال |
 | Amer-Karim-Truss-Solver | C++ truss solver: member forces and reactions for statically determinate 2D trusses. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Truss-Solver/) | شغال |
 | Amer-Karim-Vector-Library | TypeScript 3D vector library for statics and mechanics. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Vector-Library/) | شغال |
+| rafiq |  | [الكود](https://github.com/amerkarim114-hab/rafiq) | كود بس |
 
-## أخرى (10)
+## أخرى (15)
 
 | المشروع | الوصف | اللينك | الحالة |
 | --- | --- | --- | --- |
+| ak-ai-assistant |  | [الكود](https://github.com/amerkarim114-hab/ak-ai-assistant) | كود بس |
 | ak-app | تطبيق AK | [Vercel](https://ak-app-olive.vercel.app/) | شغال |
+| ak-arabic-dev |  | [الكود](https://github.com/amerkarim114-hab/ak-arabic-dev) | كود بس |
+| ak-mcp-hub |  | [الكود](https://github.com/amerkarim114-hab/ak-mcp-hub) | كود بس |
+| ak-site-doctor |  | [الكود](https://github.com/amerkarim114-hab/ak-site-doctor) | كود بس |
 | Amer-Karim-Exam-Item-Analysis | Exam item analysis in TypeScript: difficulty, discrimination, KR-20, distractors. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Exam-Item-Analysis/) | شغال |
 | Amer-Karim-Music-Romance |  | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Music-Romance/) | شغال |
 | Amer-Karim-Signal-Sampling | Sampling, aliasing, DFT spectra and sinc reconstruction in JavaScript. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Signal-Sampling/) | شغال |
@@ -274,5 +281,6 @@
 | amer-math-video-upload | Video upload page that files videos into the «مرجع الرياضيات» folder on Drive. Deployed on Vercel. | [الكود](https://github.com/amerkarim114-hab/amer-math-video-upload) | كود بس |
 | Amer-Projects-Index | فهرس كل مشاريع عامر كريم — بيتفحص ويتحدّث كل ليلة | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Projects-Index/) | شغال |
 | amer-video-upload | صفحة رفع الفيديوهات إلى درايف | [GitHub Pages](https://amerkarim114-hab.github.io/amer-video-upload/) | شغال |
+| amerkarim114-hab.github.io |  | [GitHub Pages](https://amerkarim114-hab.github.io/amerkarim114-hab.github.io/) | شغال |
 | Eng-Amer-Karim-Portfolio | Eng Amer Karim - personal portfolio (Arabic / English) | [GitHub Pages](https://amerkarim114-hab.github.io/Eng-Amer-Karim-Portfolio/) | شغال |
 | Ghuraf-La-Tughlaq | Ghuraf - Amer Karim archive: 56 works in one house | [الكود](https://github.com/amerkarim114-hab/Ghuraf-La-Tughlaq) | كود بس |
