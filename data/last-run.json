@@ -1,9 +1,9 @@
 {
-  "run_at": "2026-12-19T00:46:33.973Z",
+  "run_at": "2026-12-19T23:56:42.085Z",
   "counts": {
-    "total": 231,
-    "ok": 219,
-    "broken": 1,
+    "total": 260,
+    "ok": 249,
+    "broken": 0,
     "code": 11,
     "missing": 0,
     "by_category": {
@@ -18,60 +18,135 @@
       "أدوات": 29,
       "قوالب": 2,
       "أكواد ومكتبات": 18,
-      "أخرى": 22
+      "أخرى": 51
     }
   },
   "changes": {
     "added": [
       {
-        "name": "ak-two-orbits",
-        "live": "https://amerkarim114-hab.github.io/ak-two-orbits/"
+        "name": "AK-Social-30",
+        "live": "https://amerkarim114-hab.github.io/AK-Social-30/"
       },
       {
-        "name": "Eng-Amer-Karim-UnitLab",
-        "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-UnitLab/"
+        "name": "Eng-Amer-Karim-Academy",
+        "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Academy/"
       },
       {
-        "name": "ak-breath-glass",
-        "live": "https://amerkarim114-hab.github.io/ak-breath-glass/"
+        "name": "Eng-Amer-Karim-Atlas",
+        "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Atlas/"
       },
       {
-        "name": "ak-first-flake",
-        "live": "https://amerkarim114-hab.github.io/ak-first-flake/"
+        "name": "Eng-Amer-Karim-Cartoon-001",
+        "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Cartoon-001/"
       },
       {
-        "name": "ak-lanterns",
-        "live": "https://amerkarim114-hab.github.io/ak-lanterns/"
+        "name": "Eng-Amer-Karim-Cartoon-002",
+        "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Cartoon-002/"
       },
       {
-        "name": "ak-snow-veil",
-        "live": "https://amerkarim114-hab.github.io/ak-snow-veil/"
+        "name": "Eng-Amer-Karim-Cartoon-003",
+        "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Cartoon-003/"
       },
       {
-        "name": "amer",
-        "live": "https://amerkarim114-hab.github.io/amer/"
+        "name": "Eng-Amer-Karim-Cartoon-004",
+        "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Cartoon-004/"
       },
       {
-        "name": "egypt-emergency-numbers",
-        "live": null
+        "name": "Eng-Amer-Karim-Cartoon-005",
+        "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Cartoon-005/"
       },
       {
-        "name": "Eng-Amer-Karim-Shamaa",
-        "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Shamaa/"
+        "name": "Eng-Amer-Karim-Cartoon-006",
+        "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Cartoon-006/"
       },
       {
-        "name": "mohamed-tarek-site",
-        "live": "https://amerkarim114-hab.github.io/mohamed-tarek-site/"
+        "name": "Eng-Amer-Karim-Cartoon-007",
+        "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Cartoon-007/"
+      },
+      {
+        "name": "Eng-Amer-Karim-Cartoon-021",
+        "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Cartoon-021/"
+      },
+      {
+        "name": "Eng-Amer-Karim-Cartoon-022",
+        "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Cartoon-022/"
+      },
+      {
+        "name": "Eng-Amer-Karim-Cartoon-023",
+        "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Cartoon-023/"
+      },
+      {
+        "name": "Eng-Amer-Karim-Chase",
+        "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Chase/"
+      },
+      {
+        "name": "Eng-Amer-Karim-City",
+        "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-City/"
+      },
+      {
+        "name": "Eng-Amer-Karim-Hajar",
+        "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Hajar/"
+      },
+      {
+        "name": "Eng-Amer-Karim-Khat",
+        "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Khat/"
+      },
+      {
+        "name": "Eng-Amer-Karim-Mawaweel",
+        "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Mawaweel/"
+      },
+      {
+        "name": "Eng-Amer-Karim-Ninja",
+        "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Ninja/"
+      },
+      {
+        "name": "Eng-Amer-Karim-Puzzle",
+        "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Puzzle/"
+      },
+      {
+        "name": "Eng-Amer-Karim-Raff",
+        "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Raff/"
+      },
+      {
+        "name": "Eng-Amer-Karim-Shams",
+        "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Shams/"
+      },
+      {
+        "name": "Eng-Amer-Karim-Space",
+        "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Space/"
+      },
+      {
+        "name": "Eng-Amer-Karim-Sunduq",
+        "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Sunduq/"
+      },
+      {
+        "name": "Eng-Amer-Karim-Swing",
+        "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Swing/"
+      },
+      {
+        "name": "Eng-Amer-Karim-Tars",
+        "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Tars/"
+      },
+      {
+        "name": "Eng-Amer-Karim-Telefon",
+        "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Telefon/"
+      },
+      {
+        "name": "Eng-Amer-Karim-Thallaja",
+        "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Thallaja/"
+      },
+      {
+        "name": "Eng-Amer-Karim-Warsha",
+        "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Warsha/"
       }
     ],
-    "broken": [
+    "broken": [],
+    "recovered": [
       {
         "name": "Bezier-Easing-Lab",
-        "live": "https://amerkarim114-hab.github.io/Bezier-Easing-Lab/",
-        "http": 503
+        "live": "https://amerkarim114-hab.github.io/Bezier-Easing-Lab/"
       }
     ],
-    "recovered": [],
     "missing": []
   },
   "changed": true

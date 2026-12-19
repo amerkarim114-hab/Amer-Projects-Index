@@ -1,8 +1,8 @@
 # فهرس مشاريع عامر كريم
 
-آخر تحديث: 2026-12-19 00:46 UTC
+آخر تحديث: 2026-12-19 23:56 UTC
 
-231 مشروع · 219 شغال · 1 واقف · 11 كود بس · 0 مش موجود
+260 مشروع · 249 شغال · 0 واقف · 11 كود بس · 0 مش موجود
 
 ## منصات ومواقع شخصية (10)
 
@@ -218,7 +218,7 @@
 | Animated-Login-Form | Animated login form pushed in by a character. | [GitHub Pages](https://amerkarim114-hab.github.io/Animated-Login-Form/) | شغال |
 | arabic-text-scene |  | [GitHub Pages](https://amerkarim114-hab.github.io/arabic-text-scene/) | شغال |
 | Ayah-Check | Find which Quran verses a text quotes: surah and verse, full or partial match, diacritics-insensitive. | [GitHub Pages](https://amerkarim114-hab.github.io/Ayah-Check/) | شغال |
-| Bezier-Easing-Lab | Drag a cubic-bezier curve and see the easing. | [GitHub Pages](https://amerkarim114-hab.github.io/Bezier-Easing-Lab/) | واقف (503) |
+| Bezier-Easing-Lab | Drag a cubic-bezier curve and see the easing. | [GitHub Pages](https://amerkarim114-hab.github.io/Bezier-Easing-Lab/) | شغال |
 | CSV-Lens | Client-side CSV data-quality profiler: types, missing values, duplicates, outliers. Pure JS. | [GitHub Pages](https://amerkarim114-hab.github.io/CSV-Lens/) | شغال |
 | DevDeck | A working index of AI developer tools in Slack Marketplace: search, filter, compare, stack planner. Static site | [GitHub Pages](https://amerkarim114-hab.github.io/DevDeck/) | شغال |
 | Flash-Recall | Spaced-repetition flashcards (Leitner boxes). | [GitHub Pages](https://amerkarim114-hab.github.io/Flash-Recall/) | شغال |
@@ -268,7 +268,7 @@
 | Amer-Karim-Vector-Library | TypeScript 3D vector library for statics and mechanics. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Vector-Library/) | شغال |
 | rafiq |  | [الكود](https://github.com/amerkarim114-hab/rafiq) | كود بس |
 
-## أخرى (22)
+## أخرى (51)
 
 | المشروع | الوصف | اللينك | الحالة |
 | --- | --- | --- | --- |
@@ -280,6 +280,7 @@
 | ak-mcp-hub |  | [الكود](https://github.com/amerkarim114-hab/ak-mcp-hub) | كود بس |
 | ak-site-doctor |  | [الكود](https://github.com/amerkarim114-hab/ak-site-doctor) | كود بس |
 | ak-snow-veil | ak-snow-veil - atmospheric piece by Eng. Amer Karim | [GitHub Pages](https://amerkarim114-hab.github.io/ak-snow-veil/) | شغال |
+| AK-Social-30 | 30 original Arabic social platforms - Eng Amer Karim AK125 | [GitHub Pages](https://amerkarim114-hab.github.io/AK-Social-30/) | شغال |
 | amer |  | [GitHub Pages](https://amerkarim114-hab.github.io/amer/) | شغال |
 | Amer-Karim-Exam-Item-Analysis | Exam item analysis in TypeScript: difficulty, discrimination, KR-20, distractors. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Exam-Item-Analysis/) | شغال |
 | Amer-Karim-Music-Romance |  | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Music-Romance/) | شغال |
@@ -290,7 +291,35 @@
 | amer-video-upload | صفحة رفع الفيديوهات إلى درايف | [GitHub Pages](https://amerkarim114-hab.github.io/amer-video-upload/) | شغال |
 | amerkarim114-hab.github.io |  | [GitHub Pages](https://amerkarim114-hab.github.io/amerkarim114-hab.github.io/) | شغال |
 | egypt-emergency-numbers | دليل أرقام الطوارئ والخدمات الرسمية في مصر — موقع ثابت بمصدر رسمي لكل رقم | [الكود](https://github.com/amerkarim114-hab/egypt-emergency-numbers) | كود بس |
+| Eng-Amer-Karim-Academy |  | [GitHub Pages](https://amerkarim114-hab.github.io/Eng-Amer-Karim-Academy/) | شغال |
+| Eng-Amer-Karim-Atlas |  | [GitHub Pages](https://amerkarim114-hab.github.io/Eng-Amer-Karim-Atlas/) | شغال |
+| Eng-Amer-Karim-Cartoon-001 | Eng Amer Karim - original cartoon game | [GitHub Pages](https://amerkarim114-hab.github.io/Eng-Amer-Karim-Cartoon-001/) | شغال |
+| Eng-Amer-Karim-Cartoon-002 | Eng Amer Karim - original cartoon game | [GitHub Pages](https://amerkarim114-hab.github.io/Eng-Amer-Karim-Cartoon-002/) | شغال |
+| Eng-Amer-Karim-Cartoon-003 | Eng Amer Karim - original cartoon game | [GitHub Pages](https://amerkarim114-hab.github.io/Eng-Amer-Karim-Cartoon-003/) | شغال |
+| Eng-Amer-Karim-Cartoon-004 | Eng Amer Karim - original cartoon game | [GitHub Pages](https://amerkarim114-hab.github.io/Eng-Amer-Karim-Cartoon-004/) | شغال |
+| Eng-Amer-Karim-Cartoon-005 | Eng Amer Karim - original cartoon game | [GitHub Pages](https://amerkarim114-hab.github.io/Eng-Amer-Karim-Cartoon-005/) | شغال |
+| Eng-Amer-Karim-Cartoon-006 | Eng Amer Karim - original cartoon game | [GitHub Pages](https://amerkarim114-hab.github.io/Eng-Amer-Karim-Cartoon-006/) | شغال |
+| Eng-Amer-Karim-Cartoon-007 | Eng Amer Karim - original cartoon game | [GitHub Pages](https://amerkarim114-hab.github.io/Eng-Amer-Karim-Cartoon-007/) | شغال |
+| Eng-Amer-Karim-Cartoon-021 | Eng Amer Karim - original cartoon game | [GitHub Pages](https://amerkarim114-hab.github.io/Eng-Amer-Karim-Cartoon-021/) | شغال |
+| Eng-Amer-Karim-Cartoon-022 | Eng Amer Karim - original cartoon game | [GitHub Pages](https://amerkarim114-hab.github.io/Eng-Amer-Karim-Cartoon-022/) | شغال |
+| Eng-Amer-Karim-Cartoon-023 | Eng Amer Karim - original cartoon game | [GitHub Pages](https://amerkarim114-hab.github.io/Eng-Amer-Karim-Cartoon-023/) | شغال |
+| Eng-Amer-Karim-Chase | Eng Amer Karim - original game | [GitHub Pages](https://amerkarim114-hab.github.io/Eng-Amer-Karim-Chase/) | شغال |
+| Eng-Amer-Karim-City | Eng Amer Karim - original game | [GitHub Pages](https://amerkarim114-hab.github.io/Eng-Amer-Karim-City/) | شغال |
+| Eng-Amer-Karim-Hajar |  | [GitHub Pages](https://amerkarim114-hab.github.io/Eng-Amer-Karim-Hajar/) | شغال |
+| Eng-Amer-Karim-Khat |  | [GitHub Pages](https://amerkarim114-hab.github.io/Eng-Amer-Karim-Khat/) | شغال |
+| Eng-Amer-Karim-Mawaweel |  | [GitHub Pages](https://amerkarim114-hab.github.io/Eng-Amer-Karim-Mawaweel/) | شغال |
+| Eng-Amer-Karim-Ninja | Eng Amer Karim - original game | [GitHub Pages](https://amerkarim114-hab.github.io/Eng-Amer-Karim-Ninja/) | شغال |
 | Eng-Amer-Karim-Portfolio | Eng Amer Karim - personal portfolio (Arabic / English) | [GitHub Pages](https://amerkarim114-hab.github.io/Eng-Amer-Karim-Portfolio/) | شغال |
+| Eng-Amer-Karim-Puzzle | Eng Amer Karim - original game | [GitHub Pages](https://amerkarim114-hab.github.io/Eng-Amer-Karim-Puzzle/) | شغال |
+| Eng-Amer-Karim-Raff |  | [GitHub Pages](https://amerkarim114-hab.github.io/Eng-Amer-Karim-Raff/) | شغال |
 | Eng-Amer-Karim-Shamaa | Shamaa — شمعة: اكتب على ضوء شمعة بتنطفّي في وقت تختاره. Eng Amer Karim | [GitHub Pages](https://amerkarim114-hab.github.io/Eng-Amer-Karim-Shamaa/) | شغال |
+| Eng-Amer-Karim-Shams |  | [GitHub Pages](https://amerkarim114-hab.github.io/Eng-Amer-Karim-Shams/) | شغال |
+| Eng-Amer-Karim-Space | Eng Amer Karim - original game | [GitHub Pages](https://amerkarim114-hab.github.io/Eng-Amer-Karim-Space/) | شغال |
+| Eng-Amer-Karim-Sunduq |  | [GitHub Pages](https://amerkarim114-hab.github.io/Eng-Amer-Karim-Sunduq/) | شغال |
+| Eng-Amer-Karim-Swing | Eng Amer Karim - original game | [GitHub Pages](https://amerkarim114-hab.github.io/Eng-Amer-Karim-Swing/) | شغال |
+| Eng-Amer-Karim-Tars |  | [GitHub Pages](https://amerkarim114-hab.github.io/Eng-Amer-Karim-Tars/) | شغال |
+| Eng-Amer-Karim-Telefon |  | [GitHub Pages](https://amerkarim114-hab.github.io/Eng-Amer-Karim-Telefon/) | شغال |
+| Eng-Amer-Karim-Thallaja |  | [GitHub Pages](https://amerkarim114-hab.github.io/Eng-Amer-Karim-Thallaja/) | شغال |
+| Eng-Amer-Karim-Warsha |  | [GitHub Pages](https://amerkarim114-hab.github.io/Eng-Amer-Karim-Warsha/) | شغال |
 | Ghuraf-La-Tughlaq | Ghuraf - Amer Karim archive: 56 works in one house | [الكود](https://github.com/amerkarim114-hab/Ghuraf-La-Tughlaq) | كود بس |
 | mohamed-tarek-site | Personal page for Mohamed Tarek (Qalyubia, Egypt). Static HTML, no build step. | [GitHub Pages](https://amerkarim114-hab.github.io/mohamed-tarek-site/) | شغال |
