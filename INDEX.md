@@ -1,8 +1,8 @@
 # فهرس مشاريع عامر كريم
 
-آخر تحديث: 2026-12-18 00:52 UTC
+آخر تحديث: 2026-12-19 00:46 UTC
 
-221 مشروع · 211 شغال · 0 واقف · 10 كود بس · 0 مش موجود
+231 مشروع · 219 شغال · 1 واقف · 11 كود بس · 0 مش موجود
 
 ## منصات ومواقع شخصية (10)
 
@@ -19,10 +19,11 @@
 | senior-2027 | Senior 2027 — منصة امتحانات ومتابعة لثانوية عامة (فيزياء ورياضيات): امتحانات بوقت، نتيجة فورية، مراجعة الأخطاء، تقدم وستريك. | [GitHub Pages](https://amerkarim114-hab.github.io/senior-2027/) | شغال |
 | Thanawiya-Lab | Thanawiya Lab - physics and chemistry exam practice for Egyptian Thanaweya Amma students, with worked solutions for every question. Built with HTML, CSS and JavaScript | [GitHub Pages](https://amerkarim114-hab.github.io/Thanawiya-Lab/) | شغال |
 
-## الفضاء والكون (6)
+## الفضاء والكون (7)
 
 | المشروع | الوصف | اللينك | الحالة |
 | --- | --- | --- | --- |
+| ak-two-orbits | ak-two-orbits - atmospheric piece by Eng. Amer Karim | [GitHub Pages](https://amerkarim114-hab.github.io/ak-two-orbits/) | شغال |
 | Amer-Karim-Gravitation-Orbits-Calculator | Gravitation and orbits calculator: Newton's law of gravitation, g at height, weight, orbital speed and period, escape speed, satellite energy and Kepler's third law. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Gravitation-Orbits-Calculator/) | شغال |
 | Amer-Karim-Space | رحلة في الفضاء — عامر كريم | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Space/) | شغال |
 | Gravity-Sandbox | A 3D N-body gravity sandbox with velocity Verlet integration: figure-eight three-body orbit, binary stars, disk galaxies and collisions. JavaScript, Three.js, WebGL. | [GitHub Pages](https://amerkarim114-hab.github.io/Gravity-Sandbox/) | شغال |
@@ -30,7 +31,7 @@
 | Orbit-Solar-System | Orbit - interactive solar system explorerBuilt with HTML, CSS and JavaScript. | [GitHub Pages](https://amerkarim114-hab.github.io/Orbit-Solar-System/) | شغال |
 | Orrery-3D | A 3D orrery from real J2000 orbital elements: eight planets on their true ellipses, Kepler solved every frame, a date you can scrub. JavaScript, Three.js, WebGL. | [GitHub Pages](https://amerkarim114-hab.github.io/Orrery-3D/) | شغال |
 
-## مختبرات الفيزياء (15)
+## مختبرات الفيزياء (16)
 
 | المشروع | الوصف | اللينك | الحالة |
 | --- | --- | --- | --- |
@@ -41,6 +42,7 @@
 | Circuit-Lab | Interactive 3D electric circuit lab: Ohm's law, series and parallel, Kirchhoff, solver and simulation. HTML, CSS, JavaScript, Three.js, Python. | [GitHub Pages](https://amerkarim114-hab.github.io/Circuit-Lab/) | شغال |
 | Electronics-Lab | Electronics lab: PN diode, transistor and logic gates with a step-by-step solver. HTML, CSS, JavaScript, Three.js and Python. | [GitHub Pages](https://amerkarim114-hab.github.io/Electronics-Lab/) | شغال |
 | Endless-Labs | 35 endless HTML5 canvas simulations (JS, Python) | [GitHub Pages](https://amerkarim114-hab.github.io/Endless-Labs/) | شغال |
+| Eng-Amer-Karim-UnitLab | UnitLab — محلل وحدات وأبعاد وحل قوانين الفيزياء بالتعويض خطوة بخطوة. Eng Amer Karim | [GitHub Pages](https://amerkarim114-hab.github.io/Eng-Amer-Karim-UnitLab/) | شغال |
 | Friction-Inclined-Plane-Lab | Friction on a flat surface, slopes, an Atwood machine and the cheapest pull angle, worked out step by step with a slope sketch. Thanawiya mechanics, | [GitHub Pages](https://amerkarim114-hab.github.io/Friction-Inclined-Plane-Lab/) | شغال |
 | Induction-Lab | Interactive 3D electromagnetic induction lab: magnet and coil, rod on rails, Faraday and Lenz with live traces, solver and simulation. HTML, CSS, JavaScript, Three.js, Python. | [GitHub Pages](https://amerkarim114-hab.github.io/Induction-Lab/) | شغال |
 | Laser-Lab | Laser lab: population inversion, cavity and beam spreading with a step-by-step solver. HTML, CSS, JavaScript, Three.js and Python. | [GitHub Pages](https://amerkarim114-hab.github.io/Laser-Lab/) | شغال |
@@ -202,10 +204,11 @@
 | Two-Hearts-Affine-Cipher | Two Hearts Affine Cipher: endless romantic HTML5 canvas page (JavaScript) with the same algorithm in Python, C++, Go, Java and JavaScript plus GitHub Actions, | [GitHub Pages](https://amerkarim114-hab.github.io/Two-Hearts-Affine-Cipher/) | شغال |
 | Valentine-Yes-No |  | [GitHub Pages](https://amerkarim114-hab.github.io/Valentine-Yes-No/) | شغال |
 
-## أدوات (28)
+## أدوات (29)
 
 | المشروع | الوصف | اللينك | الحالة |
 | --- | --- | --- | --- |
+| ak-breath-glass | ak-breath-glass - atmospheric piece by Eng. Amer Karim | [GitHub Pages](https://amerkarim114-hab.github.io/ak-breath-glass/) | شغال |
 | ak-cron-studio | AK Cron Studio - a VS Code extension that explains, validates and previews cron expressions in plain English. | [الكود](https://github.com/amerkarim114-hab/ak-cron-studio) | كود بس |
 | ak-csv-lens | Source of the CSV Lens VS Code extension: a table view for large CSV files with encoding detection and column profiles. | [الكود](https://github.com/amerkarim114-hab/ak-csv-lens) | كود بس |
 | Amer-Karim-Cron-Explainer | Explains 5-field cron expressions in plain English and lists next run times. Pure JS. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Cron-Explainer/) | شغال |
@@ -215,7 +218,7 @@
 | Animated-Login-Form | Animated login form pushed in by a character. | [GitHub Pages](https://amerkarim114-hab.github.io/Animated-Login-Form/) | شغال |
 | arabic-text-scene |  | [GitHub Pages](https://amerkarim114-hab.github.io/arabic-text-scene/) | شغال |
 | Ayah-Check | Find which Quran verses a text quotes: surah and verse, full or partial match, diacritics-insensitive. | [GitHub Pages](https://amerkarim114-hab.github.io/Ayah-Check/) | شغال |
-| Bezier-Easing-Lab | Drag a cubic-bezier curve and see the easing. | [GitHub Pages](https://amerkarim114-hab.github.io/Bezier-Easing-Lab/) | شغال |
+| Bezier-Easing-Lab | Drag a cubic-bezier curve and see the easing. | [GitHub Pages](https://amerkarim114-hab.github.io/Bezier-Easing-Lab/) | واقف (503) |
 | CSV-Lens | Client-side CSV data-quality profiler: types, missing values, duplicates, outliers. Pure JS. | [GitHub Pages](https://amerkarim114-hab.github.io/CSV-Lens/) | شغال |
 | DevDeck | A working index of AI developer tools in Slack Marketplace: search, filter, compare, stack planner. Static site | [GitHub Pages](https://amerkarim114-hab.github.io/DevDeck/) | شغال |
 | Flash-Recall | Spaced-repetition flashcards (Leitner boxes). | [GitHub Pages](https://amerkarim114-hab.github.io/Flash-Recall/) | شغال |
@@ -265,15 +268,19 @@
 | Amer-Karim-Vector-Library | TypeScript 3D vector library for statics and mechanics. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Vector-Library/) | شغال |
 | rafiq |  | [الكود](https://github.com/amerkarim114-hab/rafiq) | كود بس |
 
-## أخرى (15)
+## أخرى (22)
 
 | المشروع | الوصف | اللينك | الحالة |
 | --- | --- | --- | --- |
 | ak-ai-assistant |  | [الكود](https://github.com/amerkarim114-hab/ak-ai-assistant) | كود بس |
 | ak-app | تطبيق AK | [Vercel](https://ak-app-olive.vercel.app/) | شغال |
 | ak-arabic-dev |  | [الكود](https://github.com/amerkarim114-hab/ak-arabic-dev) | كود بس |
+| ak-first-flake | ak-first-flake - atmospheric piece by Eng. Amer Karim | [GitHub Pages](https://amerkarim114-hab.github.io/ak-first-flake/) | شغال |
+| ak-lanterns | ak-lanterns - atmospheric piece by Eng. Amer Karim | [GitHub Pages](https://amerkarim114-hab.github.io/ak-lanterns/) | شغال |
 | ak-mcp-hub |  | [الكود](https://github.com/amerkarim114-hab/ak-mcp-hub) | كود بس |
 | ak-site-doctor |  | [الكود](https://github.com/amerkarim114-hab/ak-site-doctor) | كود بس |
+| ak-snow-veil | ak-snow-veil - atmospheric piece by Eng. Amer Karim | [GitHub Pages](https://amerkarim114-hab.github.io/ak-snow-veil/) | شغال |
+| amer |  | [GitHub Pages](https://amerkarim114-hab.github.io/amer/) | شغال |
 | Amer-Karim-Exam-Item-Analysis | Exam item analysis in TypeScript: difficulty, discrimination, KR-20, distractors. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Exam-Item-Analysis/) | شغال |
 | Amer-Karim-Music-Romance |  | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Music-Romance/) | شغال |
 | Amer-Karim-Signal-Sampling | Sampling, aliasing, DFT spectra and sinc reconstruction in JavaScript. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Signal-Sampling/) | شغال |
@@ -282,5 +289,8 @@
 | Amer-Projects-Index | فهرس كل مشاريع عامر كريم — بيتفحص ويتحدّث كل ليلة | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Projects-Index/) | شغال |
 | amer-video-upload | صفحة رفع الفيديوهات إلى درايف | [GitHub Pages](https://amerkarim114-hab.github.io/amer-video-upload/) | شغال |
 | amerkarim114-hab.github.io |  | [GitHub Pages](https://amerkarim114-hab.github.io/amerkarim114-hab.github.io/) | شغال |
+| egypt-emergency-numbers | دليل أرقام الطوارئ والخدمات الرسمية في مصر — موقع ثابت بمصدر رسمي لكل رقم | [الكود](https://github.com/amerkarim114-hab/egypt-emergency-numbers) | كود بس |
 | Eng-Amer-Karim-Portfolio | Eng Amer Karim - personal portfolio (Arabic / English) | [GitHub Pages](https://amerkarim114-hab.github.io/Eng-Amer-Karim-Portfolio/) | شغال |
+| Eng-Amer-Karim-Shamaa | Shamaa — شمعة: اكتب على ضوء شمعة بتنطفّي في وقت تختاره. Eng Amer Karim | [GitHub Pages](https://amerkarim114-hab.github.io/Eng-Amer-Karim-Shamaa/) | شغال |
 | Ghuraf-La-Tughlaq | Ghuraf - Amer Karim archive: 56 works in one house | [الكود](https://github.com/amerkarim114-hab/Ghuraf-La-Tughlaq) | كود بس |
+| mohamed-tarek-site | Personal page for Mohamed Tarek (Qalyubia, Egypt). Static HTML, no build step. | [GitHub Pages](https://amerkarim114-hab.github.io/mohamed-tarek-site/) | شغال |

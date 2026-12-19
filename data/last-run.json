@@ -1,62 +1,76 @@
 {
-  "run_at": "2026-12-18T00:52:15.772Z",
+  "run_at": "2026-12-19T00:46:33.973Z",
   "counts": {
-    "total": 221,
-    "ok": 211,
-    "broken": 0,
-    "code": 10,
+    "total": 231,
+    "ok": 219,
+    "broken": 1,
+    "code": 11,
     "missing": 0,
     "by_category": {
       "منصات ومواقع شخصية": 10,
-      "الفضاء والكون": 6,
-      "مختبرات الفيزياء": 15,
+      "الفضاء والكون": 7,
+      "مختبرات الفيزياء": 16,
       "حاسبات الفيزياء": 31,
       "الرياضيات": 30,
       "الكيمياء والأحياء": 7,
       "محاكاة ثلاثية الأبعاد": 17,
       "عالم الصور": 42,
-      "أدوات": 28,
+      "أدوات": 29,
       "قوالب": 2,
       "أكواد ومكتبات": 18,
-      "أخرى": 15
+      "أخرى": 22
     }
   },
   "changes": {
     "added": [
       {
-        "name": "ak-cron-studio",
+        "name": "ak-two-orbits",
+        "live": "https://amerkarim114-hab.github.io/ak-two-orbits/"
+      },
+      {
+        "name": "Eng-Amer-Karim-UnitLab",
+        "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-UnitLab/"
+      },
+      {
+        "name": "ak-breath-glass",
+        "live": "https://amerkarim114-hab.github.io/ak-breath-glass/"
+      },
+      {
+        "name": "ak-first-flake",
+        "live": "https://amerkarim114-hab.github.io/ak-first-flake/"
+      },
+      {
+        "name": "ak-lanterns",
+        "live": "https://amerkarim114-hab.github.io/ak-lanterns/"
+      },
+      {
+        "name": "ak-snow-veil",
+        "live": "https://amerkarim114-hab.github.io/ak-snow-veil/"
+      },
+      {
+        "name": "amer",
+        "live": "https://amerkarim114-hab.github.io/amer/"
+      },
+      {
+        "name": "egypt-emergency-numbers",
         "live": null
       },
       {
-        "name": "ak-csv-lens",
-        "live": null
+        "name": "Eng-Amer-Karim-Shamaa",
+        "live": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Shamaa/"
       },
       {
-        "name": "rafiq",
-        "live": null
-      },
-      {
-        "name": "ak-ai-assistant",
-        "live": null
-      },
-      {
-        "name": "ak-arabic-dev",
-        "live": null
-      },
-      {
-        "name": "ak-mcp-hub",
-        "live": null
-      },
-      {
-        "name": "ak-site-doctor",
-        "live": null
-      },
-      {
-        "name": "amerkarim114-hab.github.io",
-        "live": "https://amerkarim114-hab.github.io/amerkarim114-hab.github.io/"
+        "name": "mohamed-tarek-site",
+        "live": "https://amerkarim114-hab.github.io/mohamed-tarek-site/"
       }
     ],
-    "broken": [],
+    "broken": [
+      {
+        "name": "Bezier-Easing-Lab",
+        "live": "https://amerkarim114-hab.github.io/Bezier-Easing-Lab/",
+        "http": 503
+      }
+    ],
     "recovered": [],
     "missing": []
   },
