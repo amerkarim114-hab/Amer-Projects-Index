@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent Playground — Docs | Eng Amer Karim</title>
+<meta name="author" content="Eng Amer Karim">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <img src="assets/amer.png" alt="Eng Amer Karim" class="avatar">
+    <div class="brand"><b>Agent Playground — Docs</b><span>Eng Amer Karim</span></div>
+    <div class="spacer"></div>
+    <a href="index.html"><button type="button">التطبيق</button></a>
+  </header>
+  <div class="eyebrow reveal">المعادلات</div>
+  <h1 class="reveal">الاحتمال <em>والتكلفة</em></h1>
+  <section class="panel reveal" style="margin-bottom:16px">
+    <h2>1 · النجاح داخل حد</h2>
+    <pre>P(نجاح داخل n) = 1 − (1 − p)^n
+P(يوصل للسقف ويفشل) = (1 − p)^n</pre>
+    <p class="hint">الاتنين بيساووا ١ مع بعض: يا بينجح في الحد، يا بيوصل للسقف.</p>
+  </section>
+  <section class="panel reveal" style="margin-bottom:16px">
+    <h2>2 · الخطوات المتوقعة</h2>
+    <pre>متوسط الخطوات = 1 ÷ p</pre>
+    <p class="hint">لو احتمال الخطوة ٢٠٪، فالمتوقع ٥ خطوات لحد أول نجاح. لو السقف أقل من كده، بتتقص.</p>
+  </section>
+  <section class="panel reveal" style="margin-bottom:16px">
+    <h2>3 · التوكنز والتكلفة</h2>
+    <pre>توكنز = الخطوات المستخدمة × توكنز الخطوة
+تكلفة = توكنز ÷ مليون × السعر</pre>
+  </section>
+  <section class="panel reveal" style="margin-bottom:16px">
+    <h2>4 · المحاولات</h2>
+    <pre>احتمال بعد r محاولة = 1 − (1 − p)^r
+توكنز الخطوة بيتضاعف بعدد المحاولات</pre>
+    <p class="hint">إعادة المحاولة بترفع الاحتمال بس بتزوّد تكلفة كل خطوة، فالفرق مش ببلاش.</p>
+  </section>
+  <section class="panel reveal">
+    <h2>5 · ثقة مطلوبة</h2>
+    <pre>الخطوات = ceil(ln(1 − الثقة) ÷ ln(1 − p))</pre>
+    <p class="hint">عشان توصل ٩٩٪ ثقة على احتمال ٢٠٪ محتاج ٢١ خطوة. ده اللي بيخلي الحد العالي مكلف.</p>
+  </section>
+  <footer><span>Agent Playground · Eng Amer Karim</span><a href="index.html">التطبيق</a></footer>
+  <div class="signature"><img src="assets/amer.png" alt="Eng Amer Karim"><span>مبني بالكامل بواسطة <b>Eng Amer Karim</b></span></div>
+</div>
+<script src="assets/motion.js"></script><script>Motion.reveal('.reveal');</script>
+</body>
+</html>

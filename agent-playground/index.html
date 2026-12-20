@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent Playground — Eng Amer Karim | احتمال النجاح وتكلفة الحلقة</title>
+<meta name="description" content="Agent Playground by Eng Amer Karim: chance of success within the step cap, expected steps, tokens and cost, retries, and the steps needed for a confidence level.">
+<meta name="author" content="Eng Amer Karim">
+<meta name="theme-color" content="#08080a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <img class="avatar" src="assets/amer.png" alt="Eng Amer Karim">
+    <div class="brand"><b>Agent Playground</b><span>Eng Amer Karim · وكلاء</span></div>
+    <div class="spacer"></div>
+    <button id="themeBtn" class="ghost" type="button">☾ / ☀</button>
+    <a href="docs.html"><button type="button">Docs</button></a>
+  </header>
+
+  <div class="eyebrow reveal">احتمال · خطوات · تكلفة</div>
+  <h1 class="reveal">الوكيل <em>بينجح بكام</em></h1>
+  <p class="lede reveal">حدد احتمال نجاح الخطوة الواحدة، وتوكنز كل خطوة، وأقصى عدد خطوات، وسعر المليون. الصفحة تحسب احتمال النجاح داخل الحد، ومتوسط الخطوات المتوقعة، والتوكنز والتكلفة، واحتمال إنك توصل للسقف وتفشل، وقيمة إعادة المحاولة، والخطوات اللي محتاجها لثقة معينة. من عمل Eng Amer Karim.</p>
+
+  <section class="stats">
+    <div class="stat reveal"><b id="sSuccess">0</b><span>% نجاح داخل الحد</span></div>
+    <div class="stat reveal"><b id="sSteps">0</b><span>خطوات متوقعة</span></div>
+    <div class="stat reveal"><b id="sTokens">0</b><span>توكنز</span></div>
+    <div class="stat reveal"><b id="sCost">0</b><span>تكلفة $</span></div>
+    <div class="stat reveal"><b id="sCap">0</b><span>% يوصل للسقف</span></div>
+  </section>
+
+  <div class="grid">
+    <section class="panel reveal">
+      <h2>إعدادات الحلقة</h2>
+      <div class="controls">
+        <div><label for="p">احتمال نجاح الخطوة</label><input id="p" type="number" value="0.2" step="0.05" min="0" max="1"></div>
+        <div><label for="tps">توكنز الخطوة</label><input id="tps" type="number" value="2000" step="500"></div>
+        <div><label for="max">أقصى خطوات</label><input id="max" type="number" value="10" step="1"></div>
+        <div><label for="price">سعر المليون $</label><input id="price" type="number" value="3" step="1"></div>
+        <div><label for="retries">محاولات لكل خطوة</label><input id="retries" type="number" value="1" step="1"></div>
+        <div><label for="conf">ثقة مطلوبة %</label><input id="conf" type="number" value="95" step="5"></div>
+      </div>
+      <div id="loopBox" style="margin-top:14px"></div>
+    </section>
+
+    <section class="panel reveal">
+      <h2>المنحنى</h2>
+      <svg class="chart" id="chart" viewBox="0 0 520 190" preserveAspectRatio="xMidYMid meet" role="img" aria-label="success curve"></svg>
+      <div class="legend"><span class="l1"><i></i>احتمال النجاح</span><span class="l2"><i></i>السقف</span></div>
+      <div id="curveBox" style="margin-top:10px"></div>
+    </section>
+  </div>
+
+  <footer>
+    <span>Agent Playground · Eng Amer Karim</span>
+    <a href="docs.html">المعادلات</a>
+    <a href="https://amerkarim114-hab.github.io/Amer-Projects-Index/agent-playground/">الصفحة الحية</a>
+  </footer>
+  <div class="signature"><img src="assets/amer.png" alt="Eng Amer Karim"><span>مبني بالكامل بواسطة <b>Eng Amer Karim</b></span></div>
+  <p class="foot-note">موديل احتمالي بسيط: كل خطوة مستقلة بنفس الاحتمال. الوكلاء الحقيقيين بيتعلموا من الأخطاء، فالاحتمال مش ثابت في الواقع.</p>
+</div>
+<script src="assets/agent.js"></script>
+<script src="assets/motion.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
