@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AppDeck - Eng Amer Karim | تحديثات الحزمة والتوزيع التدريجي</title>
+<meta name="description" content="AppDeck by Eng Amer Karim: suite versions, update payload, download time, rollout waves and disk headroom.">
+<meta name="author" content="Eng Amer Karim">
+<meta name="theme-color" content="#08080a">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <img class="avatar" src="assets/amer.png" alt="Eng Amer Karim">
+    <div class="brand"><b>AppDeck</b><span>Eng Amer Karim</span></div>
+    <div class="spacer"></div>
+    <button id="themeBtn" class="ghost" type="button">theme</button>
+    <a href="docs.html"><button type="button">Docs</button></a>
+  </header>
+  <div class="eyebrow reveal">إصدارات / حمل / توزيع</div>
+  <h1 class="reveal">الحزمة <em>تعرف مين متأخر</em></h1>
+  <p class="lede reveal">حط تطبيقات الحزمة بإصدارها المثبت وأحدث إصدار وحجم التحديث، والصفحة تقول مين متأخر ونوع التأخر، وتجمع حجم التحديث، وتحسب وقت التحميل على سرعة النت، وتخطط توزيع تدريجي بالنسب، وتشوف لو المساحة تكفي. من عمل Eng Amer Karim.</p>
+  <section class="stats">
+    <div class="stat reveal"><b id="sBehind">0</b><span>متأخر</span></div>
+    <div class="stat reveal"><b id="sPayload">0</b><span>حجم التحديث MB</span></div>
+    <div class="stat reveal"><b id="sTime">0</b><span>وقت التحميل ث</span></div>
+    <div class="stat reveal"><b id="sWave">0</b><span>% آخر موجة</span></div>
+    <div class="stat reveal"><b id="sDisk">-</b><span>المساحة</span></div>
+  </section>
+  <div class="grid">
+    <section class="panel reveal">
+      <h2>تطبيقات الحزمة</h2>
+      <label for="apps">كل سطر: الاسم المثبت الأحدث حجم-التحديث-KB</label>
+      <textarea id="apps" rows="6">Photo 1.2.0 1.3.0 20000
+Film 2.0.0 3.0.0 60000
+Sound 1.0.0 1.0.0 10000
+Vector 0.9.5 1.0.0 35000
+Deck 3.1.0 3.2.1 12000</textarea>
+      <div class="controls" style="margin-top:12px">
+        <div><label for="speed">سرعة النت (Mbit/s)</label><input id="speed" type="number" value="50" step="5"></div>
+        <div><label for="free">مساحة فاضية (GB)</label><input id="free" type="number" value="0.1" step="0.1"></div>
+      </div>
+    </section>
+    <section class="panel reveal">
+      <h2>التوزيع التدريجي</h2>
+      <div class="controls">
+        <div><label for="users">عدد المستخدمين</label><input id="users" type="number" value="1000" step="100"></div>
+        <div><label for="waves">عدد الموجات</label><input id="waves" type="number" value="4" step="1"></div>
+        <div><label for="first">نسبة أول موجة</label><input id="first" type="number" value="5" step="1"></div>
+      </div>
+      <div style="overflow:auto;max-height:240px;margin-top:12px">
+        <table id="wtbl"><thead><tr><th>الموجة</th><th>النسبة</th><th>مستخدمين</th><th>فاضل</th></tr></thead><tbody></tbody></table>
+      </div>
+      <div id="diskBox" style="margin-top:12px"></div>
+    </section>
+    <section class="panel reveal" style="grid-column:1/-1">
+      <h2>مين متأخر</h2>
+      <div style="overflow:auto;max-height:320px">
+        <table id="tbl"><thead><tr><th>التطبيق</th><th>المثبت</th><th>الأحدث</th><th>نوع التأخر</th><th>حجم التحديث</th></tr></thead><tbody></tbody></table>
+      </div>
+    </section>
+  </div>
+  <footer>
+    <span>AppDeck - Eng Amer Karim</span>
+    <a href="docs.html">المعادلات</a>
+    <a href="https://amerkarim114-hab.github.io/Amer-Projects-Index/app-deck/">الصفحة الحية</a>
+  </footer>
+  <div class="signature"><img src="assets/amer.png" alt="Eng Amer Karim"><span>مبني بالكامل بواسطة <b>Eng Amer Karim</b></span></div>
+  <p class="foot-note">حساب على الأرقام اللي بتكتبها. مفيش تحميل ولا تثبيت ولا اتصال بأي متجر من الصفحة.</p>
+</div>
+<script src="assets/deck.js"></script>
+<script src="assets/motion.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
