@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Governance Desk — Docs | Eng Amer Karim</title>
+<meta name="author" content="Eng Amer Karim">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <img class="avatar" src="assets/amer.png" alt="Eng Amer Karim">
+    <div class="brand"><b>Governance Desk — Docs</b><span>Eng Amer Karim</span></div>
+    <div class="spacer"></div>
+    <a href="index.html"><button type="button">التطبيق</button></a>
+  </header>
+  <div class="eyebrow reveal">الخوارزمية</div>
+  <h1 class="reveal">التفويض <em>بيتحل إزاي</em></h1>
+  <section class="panel reveal" style="margin-bottom:16px">
+    <h2>1 · حلّ سلسلة التفويض</h2>
+    <p class="hint">لكل ناخب: بنمشي ورا التفويض خطوة بخطوة لحد ما نوصل لناخب مالوش مفوَّض (أو مفوَّضه مش موجود). وزن الناخب بيتحول للآخر في السلسلة. لو التفويض بيشاور على ناخب مش موجود، الوزن بيفضل مع صاحبه بدل ما يضيع.</p>
+    <pre>a(10)→b, b(5)→c, c(1)   ⇒   power(c) = 16</pre>
+  </section>
+  <section class="panel reveal" style="margin-bottom:16px">
+    <h2>2 · كشف الدورات</h2>
+    <p class="hint">لو المشي رجع لناخب زاره قبل كده (a→b→a)، ده تفويض دائري: بنوقفه، بنسجّل الدورة، ووزن اللي فيها مش بيتحسب. ده أهم حماية — من غيرها أي حساب بيتعلّق.</p>
+  </section>
+  <section class="panel reveal" style="margin-bottom:16px">
+    <h2>3 · التجميع</h2>
+    <pre>counts[choice] += power(voter)
+cast = Σ أوزان المصوّتين اللي أصواتهم معروفة
+turnout = cast ÷ إجمالي الوزن × 100
+share   = أعلى خيار ÷ cast × 100</pre>
+    <p class="hint">الوزن اللي اتحوّل بالتفويض بيتحسب مرة واحدة بس — عند آخر واحد في السلسلة. الناخب المفوِّض مش بيصوّت بنفسه، ولو صوّت صوتُه مش هيتحسب لأن وزنه اتنقل.</p>
+  </section>
+  <section class="panel reveal" style="margin-bottom:16px">
+    <h2>4 · النصاب والحكم</h2>
+    <pre>quorumMet = turnout ≥ النصاب
+passed    = quorumMet و share > حد الفوز</pre>
+    <p class="hint">شرط «أكبر من» مش «أكبر أو يساوي»: ٥٠٪ بالظبط مع حد ٥٠٪ مش فوز، وده متعمّد عشان الحالات الحرجة متعدّيش بصمت.</p>
+  </section>
+  <section class="panel reveal">
+    <h2>5 · حدود</h2>
+    <p class="hint">الأوزان والأصوات من عندك؛ الصفحة مش بتقرأ محفظة ولا شبكة. مفيش هنا حماية من التصويت المزدوج لو حطيت نفس الشخص مرتين — بس فيه رفض لمعرّف مكرر، ومفيش تحقق تشفيري من ملكية الوزن.</p>
+  </section>
+  <footer><span>Governance Desk · Eng Amer Karim</span><a href="index.html">التطبيق</a><a href="https://github.com/amerkarim114-hab/Governance-Desk">GitHub</a></footer>
+  <div class="signature"><img src="assets/amer.png" alt="Eng Amer Karim"><span>مبني بالكامل بواسطة <b>Eng Amer Karim</b></span></div>
+</div>
+<script src="assets/motion.js"></script><script>Motion.reveal('.reveal');</script>
+</body>
+</html>
