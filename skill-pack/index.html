@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skill Pack — Eng Amer Karim | تغطية المهارات وقرار الأرشفة</title>
+<meta name="description" content="Skill Pack by Eng Amer Karim: category coverage, stale skills, a keep score that decays with time, thin categories and an archive plan.">
+<meta name="author" content="Eng Amer Karim">
+<meta name="theme-color" content="#08080a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <img class="avatar" src="assets/amer.png" alt="Eng Amer Karim">
+    <div class="brand"><b>Skill Pack</b><span>Eng Amer Karim · مهارات</span></div>
+    <div class="spacer"></div>
+    <button id="themeBtn" class="ghost" type="button">☾ / ☀</button>
+    <a href="docs.html"><button type="button">Docs</button></a>
+  </header>
+
+  <div class="eyebrow reveal">تغطية · قدم · أرشفة</div>
+  <h1 class="reveal">مهاراتك <em>مين يستاهل يفضل</em></h1>
+  <p class="lede reveal">حط مهاراتك بتصنيفها وعدد استخداماتها وآخر استخدام من كام يوم. الصفحة تحسب تغطية التصنيفات، وتكشف المهارات الميتة، وتدي كل مهارة درجة استحقاق بتقل مع الوقت، وتوضح التصنيفات اللي قايمة على مهارة واحدة، وتقترح خطة أرشفة. من عمل Eng Amer Karim.</p>
+
+  <section class="stats">
+    <div class="stat reveal"><b id="sCount">0</b><span>مهارات</span></div>
+    <div class="stat reveal"><b id="sCats">0</b><span>تصنيفات</span></div>
+    <div class="stat reveal"><b id="sStale">0</b><span>ميتة</span></div>
+    <div class="stat reveal"><b id="sArchive">0</b><span>للأرشفة</span></div>
+    <div class="stat reveal"><b id="sKept">0</b><span>% هتفضل</span></div>
+  </section>
+
+  <div class="grid">
+    <section class="panel reveal">
+      <h2>المهارات</h2>
+      <label for="skills">كل سطر: الاسم | التصنيف | عدد الاستخدامات | آخر استخدام من كام يوم</label>
+      <textarea id="skills" rows="7">Deploy | ops | 20 | 3
+Backup | ops | 2 | 120
+Notes | writing | 12 | 10
+Outline | writing | 1 | 200
+Poster | design | 6 | 30
+Checklist | ops | 9 | 25</textarea>
+      <div class="controls" style="margin-top:12px">
+        <div><label for="hl">نصف العمر (يوم)</label><input id="hl" type="number" value="45" step="5"></div>
+        <div><label for="cut">حد الأرشفة</label><input id="cut" type="number" value="1" step="0.5"></div>
+        <div><label for="days">حد القدم (يوم)</label><input id="days" type="number" value="90" step="10"></div>
+      </div>
+    </section>
+
+    <section class="panel reveal">
+      <h2>التغطية والخطة</h2>
+      <div id="planBox"></div>
+      <div style="overflow:auto;max-height:240px;margin-top:12px">
+        <table id="tbl"><thead><tr><th>المهارة</th><th>التصنيف</th><th>آخر استخدام</th><th>الدرجة</th><th>القرار</th></tr></thead><tbody></tbody></table>
+      </div>
+    </section>
+
+    <section class="panel reveal" style="grid-column:1/-1">
+      <h2>التصنيفات</h2>
+      <div id="catBox"></div>
+    </section>
+  </div>
+
+  <footer>
+    <span>Skill Pack · Eng Amer Karim</span>
+    <a href="docs.html">المعادلات</a>
+    <a href="https://amerkarim114-hab.github.io/Amer-Projects-Index/skill-pack/">الصفحة الحية</a>
+  </footer>
+  <div class="signature"><img src="assets/amer.png" alt="Eng Amer Karim"><span>مبني بالكامل بواسطة <b>Eng Amer Karim</b></span></div>
+  <p class="foot-note">حساب على أرقامك أنت. القرار النهائي إيه اللي تستاهل تفضل بإيدك، الصفحة بس بتوضح الصورة.</p>
+</div>
+<script src="assets/skill.js"></script>
+<script src="assets/motion.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
