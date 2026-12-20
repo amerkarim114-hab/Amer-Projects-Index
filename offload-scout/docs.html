@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Offload Scout — Docs | Eng Amer Karim</title>
+<meta name="author" content="Eng Amer Karim">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <img class="avatar" src="assets/amer.png" alt="Eng Amer Karim">
+    <div class="brand"><b>Offload Scout — Docs</b><span>Eng Amer Karim</span></div>
+    <div class="spacer"></div>
+    <a href="index.html"><button type="button">التطبيق</button></a>
+  </header>
+  <div class="eyebrow reveal">الحساب</div>
+  <h1 class="reveal">من السطر <em>للقرار</em></h1>
+  <section class="panel reveal" style="margin-bottom:16px">
+    <h2>1 · الفكّ</h2>
+    <p class="hint">كل سطر <code>date,device,offload_gb</code>. بنرفض التاريخ غير المفهوم، الجهاز الفاضي، والقيمة السالبة أو غير الرقمية، وأي تكرار لنفس (تاريخ + جهاز). بعد كده بنرتّب زمنيًا.</p>
+  </section>
+  <section class="panel reveal" style="margin-bottom:16px">
+    <h2>2 · لكل جهاز</h2>
+    <pre>total = Σ offload
+mean  = total ÷ عدد الأيام
+sd    = √( Σ(x − mean)² ÷ n )
+اتجاه = انحدار خطي بالمرّات الصغرى (y = offload، x = اليوم)
+R²    = 1 − (متبقي ÷ كلي)</pre>
+    <p class="hint">R² قريب من ١ معناه الاتجاه بيوصف البيانات فعلاً؛ قريب من ٠ معناه البيانات متذبذبة والانحدار مش بيفسّرها.</p>
+  </section>
+  <section class="panel reveal" style="margin-bottom:16px">
+    <h2>3 · الشذوذ</h2>
+    <pre>z = (x − mean) ÷ sd   →  |z| ≥ 2 = شذوذ</pre>
+    <p class="hint">يعني القيمة بعيدة عن معدل الجهاز بضعف الانحراف. لو الانحراف صفر (كل القيم متساوية) مفيش شذوذ بيتحسب.</p>
+  </section>
+  <section class="panel reveal" style="margin-bottom:16px">
+    <h2>4 · الأيام الناقصة</h2>
+    <p class="hint">بنرتّب التواريخ الفريدة ونقيس الفرق بين كل تاريخين متتاليين؛ أي فرق أكبر من يوم = أيام ناقصة. ده اللي بيبيّن إن الـscraper فاته تشغيل.</p>
+  </section>
+  <section class="panel reveal" style="margin-bottom:16px">
+    <h2>5 · فرق الإدخال</h2>
+    <p class="hint">مقارنة المفتاح (تاريخ + جهاز): موجود؟ مفيش → إضافة. موجود وبنفس القيمة → بدون تغيير. موجود بقيمة مختلفة → تحديث بالقيمة القديمة والجديدة. ده بالظبط اللي الـupsert بيعمله، بس بتشوفه قبل ما تكتب.</p>
+  </section>
+  <section class="panel reveal">
+    <h2>6 · حدود</h2>
+    <p class="hint">الصفحة مش بتسحب من أي بورتال ومش بتكتب في أي قاعدة بيانات. الشذوذ إحصائي مش حكم — ممكن يكون ترقية جهاز أو عطل. والأيام الناقصة بتتحسب من التواريخ الموجودة، فلو الجهاز نفسه مش شغال تمامًا اليوم مش هيبان ناقص.</p>
+  </section>
+  <footer><span>Offload Scout · Eng Amer Karim</span><a href="index.html">التطبيق</a><a href="https://github.com/amerkarim114-hab/Offload-Scout">GitHub</a></footer>
+  <div class="signature"><img src="assets/amer.png" alt="Eng Amer Karim"><span>مبني بالكامل بواسطة <b>Eng Amer Karim</b></span></div>
+</div>
+<script src="assets/motion.js"></script><script>Motion.reveal('.reveal');</script>
+</body>
+</html>

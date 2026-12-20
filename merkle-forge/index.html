@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Merkle Forge — Eng Amer Karim | شجرة ميركل وإثباتات التوزيع</title>
+<meta name="description" content="Merkle Forge by Eng Amer Karim: build a real SHA-256 Merkle tree from a distribution list, generate a proof per address, verify it in the page, and watch a tampered amount fail.">
+<meta name="author" content="Eng Amer Karim">
+<meta name="theme-color" content="#08080a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div class="wrap">
+
+  <header class="topbar">
+    <img class="avatar" src="assets/amer.png" alt="Eng Amer Karim">
+    <div class="brand"><b>Merkle Forge</b><span>Eng Amer Karim · توزيع بالجذر مش بالقايمة</span></div>
+    <div class="spacer"></div>
+    <button id="themeBtn" class="ghost" type="button" aria-label="theme">☾ / ☀</button>
+    <a href="docs.html"><button type="button">Docs</button></a>
+  </header>
+
+  <div class="eyebrow reveal">SHA-256 · Merkle proofs · صفر مكتبات</div>
+  <h1 class="reveal">جذر واحد يثبت <em>كل توزيع</em></h1>
+  <p class="lede reveal">
+    الصق قايمة المستحقين، والصفحة بتبني شجرة ميركل حقيقية بـSHA-256 مكتوب من الصفر: جذر واحد يمثّل القايمة كلها،
+    وإثبات لكل عنوان تقدر تتحقق منه هنا. جرّب تغيّر مبلغ وتشوف الإثبات بيفشل.
+  </p>
+
+  <section class="stats">
+    <div class="stat reveal"><b id="sRec">0</b><span>مستحقين</span></div>
+    <div class="stat reveal"><b id="sTotal">0</b><span>إجمالي التوزيع</span></div>
+    <div class="stat reveal"><b id="sDepth">0</b><span>عمق الشجرة / نودز</span></div>
+    <div class="stat reveal"><b id="sTime">0</b><span>زمن البناء (ms)</span></div>
+  </section>
+
+  <div class="grid">
+    <section class="panel reveal">
+      <h2>قايمة التوزيع</h2>
+      <p class="hint">كل سطر: <code>address,amount</code> — بيتشال الهيدر والتكرار وبيتفحص كل مبلغ.</p>
+      <textarea id="csv" spellcheck="false" style="min-height:180px"></textarea>
+      <div class="row" style="margin-top:12px">
+        <button class="primary" id="buildBtn" type="button">ابنِ الشجرة</button>
+        <button id="sampleBtn" type="button">عينة ٨ عناوين</button>
+        <button id="exportBtn" class="ghost" type="button">نزّل JSON</button>
+      </div>
+      <div id="csvReport" style="margin-top:12px"></div>
+      <label>الجذر / Merkle root</label>
+      <div class="out" id="root">—</div>
+    </section>
+
+    <section class="panel reveal">
+      <h2>الشجرة</h2>
+      <p class="hint">كل صف مستوى. دوس على أي ورقة (بنفسجي) تشوف إثباتها.</p>
+      <div id="tree" style="max-height:290px;overflow:auto"></div>
+      <div class="row" style="margin-top:8px"><span class="tag" id="selTag">اختار ورقة</span></div>
+    </section>
+
+    <section class="panel reveal">
+      <h2>الإثبات والتحقق</h2>
+      <p class="hint">الإثبات بيتحسب من الورقة لحد الجذر. جرّب «عدّل المبلغ» وشوف التحقق بيفشل.</p>
+      <div id="proofBox"></div>
+      <div class="row" style="margin-top:10px">
+        <button id="verifyBtn" type="button">تحقّق</button>
+        <button id="tamperBtn" type="button">عدّل المبلغ</button>
+        <span class="tag" id="verifyTag">—</span>
+      </div>
+      <pre id="proofJson" style="margin-top:10px;max-height:170px"></pre>
+    </section>
+
+    <section class="panel reveal">
+      <h2>الأرقام</h2>
+      <div id="stats2"></div>
+    </section>
+  </div>
+
+  <footer>
+    <span>Merkle Forge · Eng Amer Karim</span>
+    <a href="docs.html">إزاي الشجرة بتتبني</a>
+    <a href="https://github.com/amerkarim114-hab/Merkle-Forge">GitHub</a>
+  </footer>
+  <div class="signature"><img src="assets/amer.png" alt="Eng Amer Karim"><span>مبني بالكامل بواسطة <b>Eng Amer Karim</b> — الكود والحساب والتصميم</span></div>
+  <p class="foot-note">SHA-256 متحقَّق منه على متجهات FIPS 180-4، والشجرة بتستخدم ترتيب الأزواج (sorted pairs) عشان تمنع هجوم التمديد. كل الحساب في المتصفح، مفيش أي طلب لسيرفر.</p>
+</div>
+<script src="assets/sha256.js"></script>
+<script src="assets/merkle.js"></script>
+<script src="assets/motion.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

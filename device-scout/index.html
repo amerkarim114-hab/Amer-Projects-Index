@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Device Scout — Eng Amer Karim | تجميع الأجهزة تحت الأب</title>
+<meta name="description" content="Device Scout by Eng Amer Karim: roll device rows up into parents, compute each device's share, concentration (HHI) and how complete the daily reporting really is.">
+<meta name="author" content="Eng Amer Karim">
+<meta name="theme-color" content="#08080a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <img class="avatar" src="assets/amer.png" alt="Eng Amer Karim">
+    <div class="brand"><b>Device Scout</b><span>Eng Amer Karim · أب ← أجهزة</span></div>
+    <div class="spacer"></div>
+    <button id="themeBtn" class="ghost" type="button" aria-label="theme">☾ / ☀</button>
+    <a href="docs.html"><button type="button">Docs</button></a>
+  </header>
+
+  <div class="eyebrow reveal">تجميع هرمي · حصة · تركيز · اكتمال</div>
+  <h1 class="reveal">كل جهاز <em>وتحت مين</em></h1>
+  <p class="lede reveal">
+    صفوف الأجهزة اليومية بتتجمّع تحت الأب (الموقع/المركز)، وكل جهاز بياخد حصته،
+    وبنقيس تركيز التوزيع بمؤشر HHI، ونسبة اكتمال التقارير اليومية. من عمل Eng Amer Karim.
+  </p>
+
+  <section class="stats">
+    <div class="stat reveal"><b id="sParents">0</b><span>آباء</span></div>
+    <div class="stat reveal"><b id="sDevices">0</b><span>أجهزة</span></div>
+    <div class="stat reveal"><b id="sTotal">0</b><span>إجمالي GB</span></div>
+    <div class="stat reveal"><b id="sComplete">0</b><span>% اكتمال</span></div>
+    <div class="stat reveal"><b id="sHhi">0</b><span>تركيز HHI</span></div>
+  </section>
+
+  <div class="grid">
+    <section class="panel reveal">
+      <h2>البيانات</h2>
+      <p class="hint">كل سطر: <code>date,parent,device,gb</code></p>
+      <textarea id="input" spellcheck="false" style="min-height:190px"></textarea>
+      <div class="row" style="margin-top:12px">
+        <button class="primary" id="calcBtn" type="button">جمّع</button>
+        <button id="sampleBtn" type="button">حمّل العينة</button>
+      </div>
+      <div id="report" style="margin-top:12px"></div>
+    </section>
+
+    <section class="panel reveal">
+      <h2>الأب والأجهزة</h2>
+      <div id="parents" style="max-height:340px;overflow:auto"></div>
+    </section>
+
+    <section class="panel reveal">
+      <h2>الاكتمال اليومي</h2>
+      <p class="hint">كل مربع = يوم. لو النهاردة ناقص جهاز، المربع بيفضل فاضي.</p>
+      <div id="matrix" class="grid-mini" style="margin-bottom:12px"></div>
+      <div id="perday"></div>
+    </section>
+
+    <section class="panel reveal">
+      <h2>قراءة</h2>
+      <div id="read"></div>
+    </section>
+  </div>
+
+  <footer>
+    <span>Device Scout · Eng Amer Karim</span>
+    <a href="docs.html">إزاي التجميع بيتم</a>
+    <a href="https://github.com/amerkarim114-hab/Device-Scout">GitHub</a>
+  </footer>
+  <div class="signature"><img src="assets/amer.png" alt="Eng Amer Karim"><span>مبني بالكامل بواسطة <b>Eng Amer Karim</b></span></div>
+  <p class="foot-note">الحساب كله على الملف اللي بتلصقه — مفيش اتصال بأي قاعدة بيانات من الصفحة دي.</p>
+</div>
+<script src="assets/devices.js"></script>
+<script src="assets/motion.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

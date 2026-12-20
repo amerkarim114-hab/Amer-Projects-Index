@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Supply Radar — Docs | Eng Amer Karim</title>
+<meta name="author" content="Eng Amer Karim">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <img class="avatar" src="assets/amer.png" alt="Eng Amer Karim">
+    <div class="brand"><b>Supply Radar — Docs</b><span>Eng Amer Karim</span></div>
+    <div class="spacer"></div>
+    <a href="index.html"><button type="button">التطبيق</button></a>
+  </header>
+  <div class="eyebrow reveal">المعادلات</div>
+  <h1 class="reveal">كل رقم <em>له معادلة</em></h1>
+
+  <section class="panel reveal" style="margin-bottom:16px">
+    <h2>1 · المعروض المتداول</h2>
+    <pre>circulating(m) = max(0, float + emitted(m) + vested(m) − burned(m))</pre>
+    <p class="hint">حيث m هو رقم الشهر من بداية المشروع.</p>
+  </section>
+  <section class="panel reveal" style="margin-bottom:16px">
+    <h2>2 · الإصدار بالنصف</h2>
+    <pre>emitted(m) = Σ عبر العصور: عدد شهور العصر × (perMonth ÷ 2^رقم العصر)
+العصر = floor(m ÷ halvingMonths)</pre>
+    <p class="hint">لو الإصدار ٥ مليون شهريًا والنصف كل ٢٤ شهر: أول ٢٤ شهر = ١٢٠ مليون، الـ٢٤ اللي بعدهم = ٦٠ مليون، وهكذا. الحساب بيقطع الشهر اللي على الحدود صح بدل ما يقرّب.</p>
+  </section>
+  <section class="panel reveal" style="margin-bottom:16px">
+    <h2>3 · الاستحقاق</h2>
+    <pre>vested(b,m) = 0                                  لو m < cliff
+            = amount × min(1, (m − cliff) ÷ duration)  غير كده</pre>
+    <p class="hint">قفل كامل قبل الـcliff، وبعدها خط مستقيم لحد ما المبلغ كله يستحق.</p>
+  </section>
+  <section class="panel reveal" style="margin-bottom:16px">
+    <h2>4 · الإحراق</h2>
+    <p class="hint">كل إحراق بيخصم مرة واحدة من الشهر المحدد ويفضل مخصوم بعده — مش بيتكرر.</p>
+  </section>
+  <section class="panel reveal" style="margin-bottom:16px">
+    <h2>5 · التضخم الشهري</h2>
+    <pre>inflation = (circulating(m) − circulating(m−1)) ÷ circulating(m−1) × 100</pre>
+    <p class="hint">ده اللي بيهم الناس فعلًا: مش نسبة الإصدار من الحد الأقصى، لكن نسبة الزيادة فوق الموجود حاليًا.</p>
+  </section>
+  <section class="panel reveal">
+    <h2>6 · حدود</h2>
+    <p class="hint">الموديل شهري ومش بيعمل تنبؤ سعر. لو الجدول الحقيقي فيه إصدار يومي أو إحراق بالمعاملات، النتيجة تقريبية — والغرض إنك تشوف أثر التغيير على المنحنى قبل ما تعتمده.</p>
+  </section>
+  <footer><span>Supply Radar · Eng Amer Karim</span><a href="index.html">التطبيق</a><a href="https://github.com/amerkarim114-hab/Supply-Radar">GitHub</a></footer>
+  <div class="signature"><img src="assets/amer.png" alt="Eng Amer Karim"><span>مبني بالكامل بواسطة <b>Eng Amer Karim</b></span></div>
+</div>
+<script src="assets/motion.js"></script><script>Motion.reveal('.reveal');</script>
+</body>
+</html>

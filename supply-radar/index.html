@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Supply Radar — Eng Amer Karim | المعروض المتداول بجدول إصدار</title>
+<meta name="description" content="Supply Radar by Eng Amer Karim: model circulating supply with halving emissions, vesting cliffs and token burns, then read the curve, the inflation rate and the next halving.">
+<meta name="author" content="Eng Amer Karim">
+<meta name="theme-color" content="#08080a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <img class="avatar" src="assets/amer.png" alt="Eng Amer Karim">
+    <div class="brand"><b>Supply Radar</b><span>Eng Amer Karim · المعروض المتداول</span></div>
+    <div class="spacer"></div>
+    <button id="themeBtn" class="ghost" type="button" aria-label="theme">☾ / ☀</button>
+    <a href="docs.html"><button type="button">Docs</button></a>
+  </header>
+
+  <div class="eyebrow reveal">إصدار بنصفين · استحقاق · إحراق</div>
+  <h1 class="reveal">المعروض المتداول <em>مش رقم في تويتة</em></h1>
+  <p class="lede reveal">
+    حطّ جدول الإصدار والاستحقاق والإحراق، والصفحة بتحسب المعروض المتداول شهر بشهر، وترسم المنحنى،
+    وتطلع نسبة التضخم الشهري وميعاد النصف الجاي. من عمل Eng Amer Karim.
+  </p>
+
+  <section class="stats">
+    <div class="stat reveal"><b id="sCirc">0</b><span>متداول الآن</span></div>
+    <div class="stat reveal"><b id="sPct">0</b><span>% من الحد الأقصى</span></div>
+    <div class="stat reveal"><b id="sInfl">0</b><span>تضخم شهري %</span></div>
+    <div class="stat reveal"><b id="sGrowth">0</b><span>نمو من الشهر ٠</span></div>
+  </section>
+
+  <div class="grid">
+    <section class="panel reveal">
+      <h2>جدول الإصدار</h2>
+      <p class="hint">غيّر أي رقم والمنحنى بيتحدّث فورًا — الحساب كله محلي.</p>
+      <div class="controls">
+        <div><label for="max">الحد الأقصى</label><input id="max" type="number" value="1000000000"></div>
+        <div><label for="float">المتداول عند البداية</label><input id="float" type="number" value="120000000"></div>
+        <div><label for="per">إصدار شهري (أول عصر)</label><input id="per" type="number" value="5000000"></div>
+        <div><label for="half">النصف كل كام شهر</label><input id="half" type="number" value="24"></div>
+        <div><label for="months">عدد الشهور</label><input id="months" type="number" value="60" min="6" max="240"></div>
+        <div><label for="genesis">بداية المشروع</label><input id="genesis" type="date" value="2024-01-01"></div>
+      </div>
+      <div class="row" style="margin-top:12px">
+        <button class="primary" id="calcBtn" type="button">احسب</button>
+        <button id="csvBtn" class="ghost" type="button">نزّل CSV</button>
+        <span class="tag" id="halveTag">—</span>
+      </div>
+      <div id="buckets" style="margin-top:14px"></div>
+    </section>
+
+    <section class="panel reveal">
+      <h2>المنحنى</h2>
+      <p class="hint">المتداول الكلي فوق، ومكوّناته تحت: إصدار واستحقاق.</p>
+      <svg class="chart" id="chart" viewBox="0 0 520 260" preserveAspectRatio="none" role="img" aria-label="supply curve"></svg>
+      <div class="legend"><span class="l1"><i></i>المتداول</span><span class="l2"><i></i>الاستحقاق</span><span class="l3"><i></i>الإصدار</span></div>
+    </section>
+
+    <section class="panel reveal">
+      <h2>لقطات شهرية</h2>
+      <div style="overflow:auto;max-height:300px">
+        <table id="tbl"><thead><tr><th>شهر</th><th>تاريخ</th><th>إصدار</th><th>استحقاق</th><th>محرق</th><th>متداول</th><th>%</th></tr></thead><tbody></tbody></table>
+      </div>
+    </section>
+
+    <section class="panel reveal">
+      <h2>قراءة الأرقام</h2>
+      <div id="read"></div>
+    </section>
+  </div>
+
+  <footer>
+    <span>Supply Radar · Eng Amer Karim</span>
+    <a href="docs.html">إزاي الحساب بيتم</a>
+    <a href="https://github.com/amerkarim114-hab/Supply-Radar">GitHub</a>
+  </footer>
+  <div class="signature"><img src="assets/amer.png" alt="Eng Amer Karim"><span>مبني بالكامل بواسطة <b>Eng Amer Karim</b></span></div>
+  <p class="foot-note">ده موديل حسابي للجدول اللي بتدخله، مش تنبؤ سعر ولا نصيحة استثمارية. المعادلات كلها في صفحة الـdocs.</p>
+</div>
+<script src="assets/supply.js"></script>
+<script src="assets/motion.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
