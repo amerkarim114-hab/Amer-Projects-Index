@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Energy Game Kit — Docs | Eng Amer Karim</title>
+<meta name="author" content="Eng Amer Karim">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <img class="avatar" src="assets/amer.png" alt="Eng Amer Karim">
+    <div class="brand"><b>Energy Game Kit — Docs</b><span>Eng Amer Karim</span></div>
+    <div class="spacer"></div>
+    <a href="index.html"><button type="button">التطبيق</button></a>
+  </header>
+  <div class="eyebrow reveal">المعادلات</div>
+  <h1 class="reveal">الطاقة <em>والسقف</em></h1>
+  <section class="panel reveal" style="margin-bottom:16px">
+    <h2>1 · التجديد</h2>
+    <pre>gained = floor(الثواني ÷ ثواني لكل طاقة)
+usable = min(gained, السقف)</pre>
+    <p class="hint">التجديد بعدد صحيح: مش بيتحسب كسر طاقة، والباقي بيفضل في العداد.</p>
+  </section>
+  <section class="panel reveal" style="margin-bottom:16px">
+    <h2>2 · الضايع</h2>
+    <pre>room  = السقف − طاقتك وقت الخروج
+filled = min(room, usable)
+wasted = usable − filled</pre>
+    <p class="hint">ده أهم رقم في اقتصاد أي لعبة: لو البار بيمتلئ وأنت مش بتلعب، الطاقة دي اتحرقت من غير ما حد يستخدمها.</p>
+  </section>
+  <section class="panel reveal" style="margin-bottom:16px">
+    <h2>3 · الطاقة اليومية</h2>
+    <pre>energyPerDay = floor(86400 ÷ ثواني لكل طاقة)
+matches/day  = floor(energyPerDay ÷ كلفة الماتش)
+ساعات/ماتش    = (ثواني لكل طاقة × كلفة الماتش) ÷ 3600</pre>
+  </section>
+  <section class="panel reveal" style="margin-bottom:16px">
+    <h2>4 · كلفة الشراء</h2>
+    <pre>costPerEnergy = سعر التعبئة ÷ السقف
+costPerMatch  = costPerEnergy × كلفة الماتش
+breakEven     = سعر التعبئة ÷ costPerMatch</pre>
+    <p class="hint">«breakEven» بالساعات = قد إيه اللعبة كانت هتديك نفس الطاقة ببلاش لو استنيت التجديد بدل ما تدفع.</p>
+  </section>
+  <section class="panel reveal">
+    <h2>5 · حدود</h2>
+    <p class="hint">الحساب على أرقامك أنت. أي لعبة ممكن يكون عندها حدود إضافية (سقف يومي، مضاعفات، عروض) مش داخلة في الموديل.</p>
+  </section>
+  <footer><span>Energy Game Kit · Eng Amer Karim</span><a href="index.html">التطبيق</a><a href="https://github.com/amerkarim114-hab/Energy-Game-Kit">GitHub</a></footer>
+  <div class="signature"><img src="assets/amer.png" alt="Eng Amer Karim"><span>مبني بالكامل بواسطة <b>Eng Amer Karim</b></span></div>
+</div>
+<script src="assets/motion.js"></script><script>Motion.reveal('.reveal');</script>
+</body>
+</html>

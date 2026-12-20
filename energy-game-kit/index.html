@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Energy Game Kit — Eng Amer Karim | محاكي طاقة اللعبة</title>
+<meta name="description" content="Energy Game Kit by Eng Amer Karim: simulate game energy regen, cap waste, matches per day, refill cost per match and whether a play rate is sustainable.">
+<meta name="author" content="Eng Amer Karim">
+<meta name="theme-color" content="#08080a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <img class="avatar" src="assets/amer.png" alt="Eng Amer Karim">
+    <div class="brand"><b>Energy Game Kit</b><span>Eng Amer Karim · اقتصاد اللعبة</span></div>
+    <div class="spacer"></div>
+    <button id="themeBtn" class="ghost" type="button" aria-label="theme">☾ / ☀</button>
+    <a href="docs.html"><button type="button">Docs</button></a>
+  </header>
+
+  <div class="eyebrow reveal">تجديد · سقف · تكلفة</div>
+  <h1 class="reveal">الطاقة <em>بتحسب كل حاجة</em></h1>
+  <p class="lede reveal">حدد سقف الطاقة وسرعة التجديد وكلفة الماتش، والصفحة تحسب اللي هتلاقيه لما ترجع بعد ساعات، وقد إيه بتضيع لما تخلص، وقد إيه ماتش في اليوم تقدر تلعبه من غير ما تشتري، وكلفة الماتش الواحد لو اشتريت تعبئة. من عمل Eng Amer Karim.</p>
+
+  <section class="stats">
+    <div class="stat reveal"><b id="sEnergy">0</b><span>طاقة بعد الغياب</span></div>
+    <div class="stat reveal"><b id="sWaste">0</b><span>طاقة ضاعت</span></div>
+    <div class="stat reveal"><b id="sMatches">0</b><span>ماتش / يوم</span></div>
+    <div class="stat reveal"><b id="sCost">0</b><span>كلفة الماتش</span></div>
+    <div class="stat reveal"><b id="sEnd">0</b><span>طاقة آخر اليوم</span></div>
+  </section>
+
+  <div class="grid">
+    <section class="panel reveal">
+      <h2>إعدادات اللعبة</h2>
+      <div class="controls">
+        <div><label for="max">سقف الطاقة</label><input id="max" type="number" value="100" step="1"></div>
+        <div><label for="spe">ثواني لكل طاقة</label><input id="spe" type="number" value="360" step="1"></div>
+        <div><label for="cost">كلفة الماتش</label><input id="cost" type="number" value="5" step="1"></div>
+        <div><label for="price">سعر التعبئة الكاملة</label><input id="price" type="number" value="0.5" step="0.01"></div>
+      </div>
+      <div id="cfgBox" style="margin-top:14px"></div>
+    </section>
+
+    <section class="panel reveal">
+      <h2>لما ترجع</h2>
+      <div class="controls">
+        <div><label for="cur">طاقتك وقت الخروج</label><input id="cur" type="number" value="40" step="1"></div>
+        <div><label for="hours">ساعات الغياب</label><input id="hours" type="number" value="2" step="0.5"></div>
+        <div><label for="matches">ماتشات في اليوم</label><input id="matches" type="number" value="40" step="1"></div>
+      </div>
+      <div id="backBox" style="margin-top:14px"></div>
+      <label>الطاقة عبر اليوم</label>
+      <svg class="chart" id="chart" viewBox="0 0 520 200" preserveAspectRatio="xMidYMid meet" role="img" aria-label="energy curve"></svg>
+      <div class="legend"><span class="l1"><i></i>الطاقة المتاحة</span><span class="l2"><i></i>السقف</span></div>
+      <div class="axis-note"><span>ساعات اليوم ←</span><span>الطاقة ↑</span></div>
+    </section>
+
+    <section class="panel reveal" style="grid-column:1/-1">
+      <h2>قرار الشراء</h2>
+      <div id="buyBox"></div>
+      <div style="overflow:auto;max-height:260px;margin-top:12px">
+        <table id="tbl"><thead><tr><th>ماتشات/يوم</th><th>الطاقة المطلوبة</th><th>العجز</th><th>الحالة</th></tr></thead><tbody></tbody></table>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <span>Energy Game Kit · Eng Amer Karim</span>
+    <a href="docs.html">المعادلات</a>
+    <a href="https://github.com/amerkarim114-hab/Energy-Game-Kit">GitHub</a>
+  </footer>
+  <div class="signature"><img src="assets/amer.png" alt="Eng Amer Karim"><span>مبني بالكامل بواسطة <b>Eng Amer Karim</b></span></div>
+  <p class="foot-note">حساب تقديري على أرقامك أنت. مفيش لعبة حقيقية ولا حساب ولا شراء من الصفحة.</p>
+</div>
+<script src="assets/energy.js"></script>
+<script src="assets/motion.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

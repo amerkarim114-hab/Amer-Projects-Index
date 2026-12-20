@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rewards Lens — Docs | Eng Amer Karim</title>
+<meta name="author" content="Eng Amer Karim">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <img class="avatar" src="assets/amer.png" alt="Eng Amer Karim">
+    <div class="brand"><b>Rewards Lens — Docs</b><span>Eng Amer Karim</span></div>
+    <div class="spacer"></div>
+    <a href="index.html"><button type="button">التطبيق</button></a>
+  </header>
+  <div class="eyebrow reveal">المعادلات</div>
+  <h1 class="reveal">الوزن <em>والحصة</em></h1>
+  <section class="panel reveal" style="margin-bottom:16px">
+    <h2>1 · الوزن</h2>
+    <pre>weight = وزن الأساس + min(عدد الشهود، السقف)</pre>
+    <p class="hint">السقف بيمنع نقطة واحدة إنها تسحب البركة كلها بشهود كتير. الوزن الأساسي بيدي كل نقطة حد أدنى حتى لو مفيش شهود.</p>
+  </section>
+  <section class="panel reveal" style="margin-bottom:16px">
+    <h2>2 · الحصة</h2>
+    <pre>share  = وزنك ÷ مجموع أوزان الشبكة
+reward = البركة × share</pre>
+    <p class="hint">التوزيع تناسبي: مجموع الحصص بيرجع للبركة بالظبط، مفيش وحدة ضايعة.</p>
+  </section>
+  <section class="panel reveal" style="margin-bottom:16px">
+    <h2>3 · الدخل</h2>
+    <pre>perDay  = reward × حقبات في اليوم
+total   = perDay × عدد الأيام
+usd     = total × السعر</pre>
+  </section>
+  <section class="panel reveal" style="margin-bottom:16px">
+    <h2>4 · التخفيف وقيمة الشاهد</h2>
+    <pre>dilution = reward(قبل نقطة جديدة) − reward(بعدها)
+witness  = reward(شهودك + 1) − reward(شهودك)</pre>
+    <p class="hint">الشاهد الزيادة عند السقف قيمته صفر — عشان كده الجدول بيبين الفرق بيقل وبيقف.</p>
+  </section>
+  <section class="panel reveal">
+    <h2>5 · حدود</h2>
+    <p class="hint">ده موديل تناسبي شفاف على أرقامك أنت، مش محاكاة لبروتوكول معيّن ولا تنبؤ بأرباح. الشبكة الحقيقية فيها عوامل تانية كتير.</p>
+  </section>
+  <footer><span>Rewards Lens · Eng Amer Karim</span><a href="index.html">التطبيق</a><a href="https://github.com/amerkarim114-hab/Rewards-Lens">GitHub</a></footer>
+  <div class="signature"><img src="assets/amer.png" alt="Eng Amer Karim"><span>مبني بالكامل بواسطة <b>Eng Amer Karim</b></span></div>
+</div>
+<script src="assets/motion.js"></script><script>Motion.reveal('.reveal');</script>
+</body>
+</html>

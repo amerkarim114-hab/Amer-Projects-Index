@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TicketBridge — Eng Amer Karim | توجيه التذاكر ومواعيد الرد</title>
+<meta name="description" content="TicketBridge by Eng Amer Karim: route tickets by label to channels, score the queue, watch the SLA window and pick the least loaded assignee.">
+<meta name="author" content="Eng Amer Karim">
+<meta name="theme-color" content="#08080a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <img class="avatar" src="assets/amer.png" alt="Eng Amer Karim">
+    <div class="brand"><b>TicketBridge</b><span>Eng Amer Karim · تذاكر ومواعيد</span></div>
+    <div class="spacer"></div>
+    <button id="themeBtn" class="ghost" type="button" aria-label="theme">☾ / ☀</button>
+    <a href="docs.html"><button type="button">Docs</button></a>
+  </header>
+  <div class="eyebrow reveal">توجيه · ترتيب · موعد</div>
+  <h1 class="reveal">كل تذكرة <em>تعرف مكانها وموعدها</em></h1>
+  <p class="lede reveal">قواعد التوجيه بلابل التذاكر، وقايمة التذاكر بعمرها، والصفحة توزّع كل تذكرة على قناتها بأولوية وموعد رد، وترتب الطابور (المتأخرة الأول)، وتقول مين أنسب واحد ياخد التذكرة الجديدة على حسب حمله. من عمل Eng Amer Karim.</p>
+  <section class="stats">
+    <div class="stat reveal"><b id="sTotal">0</b><span>تذاكر</span></div>
+    <div class="stat reveal"><b id="sBreach">0</b><span>متأخرة</span></div>
+    <div class="stat reveal"><b id="sRisk">0</b><span>قرب الموعد</span></div>
+    <div class="stat reveal"><b id="sChannels">0</b><span>قنوات</span></div>
+    <div class="stat reveal"><b id="sNext">—</b><span>الأنسب للتذكرة</span></div>
+  </section>
+  <div class="grid">
+    <section class="panel reveal">
+      <h2>قواعد التوجيه</h2>
+      <label for="rules">كل سطر: اللابل=#القناة:الأولوية:الدقائق</label>
+      <textarea id="rules" rows="5">security=#sec:0:15
+bug=#bugs:1:60
+feature=#ideas:4:1440</textarea>
+      <div class="controls" style="margin-top:12px">
+        <div><label for="fallback">قناة الافتراضي</label><input id="fallback" type="text" value="#triage"></div>
+      </div>
+    </section>
+    <section class="panel reveal">
+      <h2>التذاكر</h2>
+      <label for="tickets">كل سطر: المعرف اللابل(بفاصلة) عمر-بالدقايق</label>
+      <textarea id="tickets" rows="6">T-101 security,bug 45
+T-102 bug 70
+T-103 docs 10
+T-104 feature 200
+T-105 bug,feature 20</textarea>
+      <div class="controls" style="margin-top:12px">
+        <div><label for="people">الفريق (بفاصلة)</label><input id="people" type="text" value="sara,omar,nada"></div>
+        <div><label for="loads">الحمل (بفاصلة)</label><input id="loads" type="text" value="4,2,2"></div>
+      </div>
+    </section>
+    <section class="panel reveal" style="grid-column:1/-1">
+      <h2>الطابور المرتب</h2>
+      <div style="overflow:auto;max-height:340px">
+        <table id="tbl"><thead><tr><th>#</th><th>التذكرة</th><th>القناة</th><th>الأولوية</th><th>باقي</th><th>الحالة</th><th>النقاط</th></tr></thead><tbody></tbody></table>
+      </div>
+    </section>
+    <section class="panel reveal" style="grid-column:1/-1">
+      <h2>التوزيع على القنوات</h2>
+      <div id="chanBox"></div>
+    </section>
+  </div>
+  <footer>
+    <span>TicketBridge · Eng Amer Karim</span>
+    <a href="docs.html">المعادلات</a>
+    <a href="https://github.com/amerkarim114-hab/TicketBridge">GitHub</a>
+  </footer>
+  <div class="signature"><img src="assets/amer.png" alt="Eng Amer Karim"><span>مبني بالكامل بواسطة <b>Eng Amer Karim</b></span></div>
+  <p class="foot-note">حساب على القواعد والتذاكر اللي بتكتبها أنت. مفيش اتصال بـDiscord ولا GitHub من الصفحة، ومفيش إرسال أي رسالة.</p>
+</div>
+<script src="assets/bridge.js"></script>
+<script src="assets/motion.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

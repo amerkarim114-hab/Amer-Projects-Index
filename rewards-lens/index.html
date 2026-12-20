@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rewards Lens — Eng Amer Karim | حصة المكافآت والتخفيف</title>
+<meta name="description" content="Rewards Lens by Eng Amer Karim: split an epoch reward pool by witness weight, see your share, your daily and monthly income, and what one more hotspot costs you.">
+<meta name="author" content="Eng Amer Karim">
+<meta name="theme-color" content="#08080a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <img class="avatar" src="assets/amer.png" alt="Eng Amer Karim">
+    <div class="brand"><b>Rewards Lens</b><span>Eng Amer Karim · حصة المكافآت</span></div>
+    <div class="spacer"></div>
+    <button id="themeBtn" class="ghost" type="button" aria-label="theme">☾ / ☀</button>
+    <a href="docs.html"><button type="button">Docs</button></a>
+  </header>
+
+  <div class="eyebrow reveal">وزن · حصة · تخفيف</div>
+  <h1 class="reveal">حصة المكافأة <em>بتتحدد بالوزن</em></h1>
+  <p class="lede reveal">كل نقطة شبكة بتاخد من البركة بنسبة وزنها: أساس + عدد الشهود لحد سقف. الصفحة تحسب وزنك، وحصتك من البركة كل حقبة، ودخلك اليومي والشهري، وقد إيه نقطة جديدة في الشبكة بتاكل من حصتك، وقيمة شاهد زيادة عليك. من عمل Eng Amer Karim.</p>
+
+  <section class="stats">
+    <div class="stat reveal"><b id="sWeight">0</b><span>وزنك</span></div>
+    <div class="stat reveal"><b id="sShare">0</b><span>حصتك %</span></div>
+    <div class="stat reveal"><b id="sEpoch">0</b><span>مكافأة الحقبة</span></div>
+    <div class="stat reveal"><b id="sMonth">0</b><span>في الشهر</span></div>
+    <div class="stat reveal"><b id="sUsd">0</b><span>دولار / يوم</span></div>
+  </section>
+
+  <div class="grid">
+    <section class="panel reveal">
+      <h2>إعدادات البركة</h2>
+      <div class="controls">
+        <div><label for="pool">بركة الحقبة</label><input id="pool" type="number" value="1100" step="10"></div>
+        <div><label for="epochs">حقبات في اليوم</label><input id="epochs" type="number" value="24" step="1"></div>
+        <div><label for="price">السعر بالدولار</label><input id="price" type="number" value="2" step="0.1"></div>
+        <div><label for="days">عدد الأيام</label><input id="days" type="number" value="30" step="1"></div>
+      </div>
+      <div id="poolBox" style="margin-top:14px"></div>
+    </section>
+
+    <section class="panel reveal">
+      <h2>نقطتك</h2>
+      <div class="controls">
+        <div><label for="own">عدد شهودك</label><input id="own" type="number" value="5" step="1"></div>
+        <div><label for="cap">سقف الشهود</label><input id="cap" type="number" value="14" step="1"></div>
+        <div><label for="base">وزن الأساس</label><input id="base" type="number" value="1" step="1"></div>
+      </div>
+      <label for="others">شهود باقي الشبكة (رقم في كل سطر)</label>
+      <textarea id="others" rows="5">1
+2
+0
+3
+1
+0
+2</textarea>
+      <div id="ownBox" style="margin-top:12px"></div>
+    </section>
+
+    <section class="panel reveal">
+      <h2>تخفيف وقيمة</h2>
+      <div id="dilBox"></div>
+      <label style="margin-top:14px">حصص الشبكة</label>
+      <svg class="chart" id="chart" viewBox="0 0 520 190" preserveAspectRatio="xMidYMid meet" role="img" aria-label="shares"></svg>
+      <div class="legend"><span class="l1"><i></i>حصتك</span><span class="l2"><i></i>باقي الشبكة</span></div>
+    </section>
+
+    <section class="panel reveal">
+      <h2>سيناريوهات</h2>
+      <div style="overflow:auto;max-height:400px">
+        <table id="tbl"><thead><tr><th>شهودك</th><th>وزنك</th><th>حصتك %</th><th>مكافأة الحقبة</th></tr></thead><tbody></tbody></table>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <span>Rewards Lens · Eng Amer Karim</span>
+    <a href="docs.html">المعادلات</a>
+    <a href="https://github.com/amerkarim114-hab/Rewards-Lens">GitHub</a>
+  </footer>
+  <div class="signature"><img src="assets/amer.png" alt="Eng Amer Karim"><span>مبني بالكامل بواسطة <b>Eng Amer Karim</b></span></div>
+  <p class="foot-note">موديل تناسبي شفاف على أرقامك أنت، مش تنبؤ بأرباح حقيقية ولا نصيحة مالية. مفيش اتصال بأي شبكة من الصفحة.</p>
+</div>
+<script src="assets/rewards.js"></script>
+<script src="assets/motion.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TokenWrap Lab — Eng Amer Karim | رسوم التحويل والفائدة على التوكن</title>
+<meta name="description" content="TokenWrap Lab by Eng Amer Karim: Token-2022 transfer fees with a maximum-fee cap and truncation, interest-bearing accrual, and how a fee decays a balance over repeated transfers.">
+<meta name="author" content="Eng Amer Karim">
+<meta name="theme-color" content="#08080a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <img class="avatar" src="assets/amer.png" alt="Eng Amer Karim">
+    <div class="brand"><b>TokenWrap Lab</b><span>Eng Amer Karim · رسوم وفائدة</span></div>
+    <div class="spacer"></div>
+    <button id="themeBtn" class="ghost" type="button" aria-label="theme">☾ / ☀</button>
+    <a href="docs.html"><button type="button">Docs</button></a>
+  </header>
+
+  <div class="eyebrow reveal">نقاط أساس · سقف · اقتطاع</div>
+  <h1 class="reveal">الرسوم <em>بتتاكل من الرصيد</em></h1>
+  <p class="lede reveal">امتداد رسوم التحويل في Token-2022 بيتحسب بنقاط الأساس مع سقف مطلق، والاقتطاع (مش التقريب) بيغيّر الرقم. الصفحة تحسب الرسوم الصافية، وتشوف الرصيد بيتآكل إزاي مع كل تحويل، وتحسب الفائدة على نفس التوكن. من عمل Eng Amer Karim.</p>
+
+  <section class="stats">
+    <div class="stat reveal"><b id="sFee">0</b><span>رسوم التحويل</span></div>
+    <div class="stat reveal"><b id="sNet">0</b><span>الصافي المستلم</span></div>
+    <div class="stat reveal"><b id="sCap">0</b><span>% من السقف</span></div>
+    <div class="stat reveal"><b id="sInterest">0</b><span>قيمة بعد سنة</span></div>
+    <div class="stat reveal"><b id="sAfter">0</b><span>بعد ٥ تحويلات</span></div>
+  </section>
+
+  <div class="grid">
+    <section class="panel reveal">
+      <h2>رسوم التحويل</h2>
+      <div class="controls">
+        <div><label for="amount">المبلغ</label><input id="amount" type="number" value="1000" step="1"></div>
+        <div><label for="bps">نقاط الأساس (bps)</label><input id="bps" type="number" value="50" step="1"></div>
+        <div><label for="cap">السقف المطلق</label><input id="cap" type="number" value="0" step="1"></div>
+        <div><label for="dec">الكسور العشرية</label><input id="dec" type="number" value="2" min="0" max="9"></div>
+      </div>
+      <div id="feeBox" style="margin-top:14px"></div>
+      <label>تآكل الرصيد عبر ٥ تحويلات</label>
+      <svg class="chart" id="chart" viewBox="0 0 520 200" preserveAspectRatio="xMidYMid meet" role="img" aria-label="fee decay"></svg>
+      <div class="legend"><span class="l1"><i></i>الصافي بعد كل تحويل</span><span class="l2"><i></i>الرسوم التراكمية</span></div>
+      <div class="axis-note"><span>عدد التحويلات ←</span><span>الرصيد المتبقي ↑</span></div>
+    </section>
+
+    <section class="panel reveal">
+      <h2>الفائدة</h2>
+      <div class="controls">
+        <div><label for="principal">رأس المال</label><input id="principal" type="number" value="1000" step="1"></div>
+        <div><label for="rate">المعدل السنوي (bps)</label><input id="rate" type="number" value="1200" step="10"></div>
+        <div><label for="days">عدد الأيام</label><input id="days" type="number" value="365" step="1"></div>
+        <div><label for="mode">طريقة الحساب</label><select id="mode"><option value="simple">بسيط</option><option value="monthly">شهري</option><option value="daily">يومي</option></select></div>
+      </div>
+      <div id="intBox" style="margin-top:14px"></div>
+    </section>
+
+    <section class="panel reveal" style="grid-column:1/-1">
+      <h2>سلسلة التحويلات</h2>
+      <div style="overflow:auto;max-height:300px">
+        <table id="tbl"><thead><tr><th>#</th><th>الرسوم</th><th>الصافي</th><th>الرسوم التراكمية</th></tr></thead><tbody></tbody></table>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <span>TokenWrap Lab · Eng Amer Karim</span>
+    <a href="docs.html">المعادلات</a>
+    <a href="https://github.com/amerkarim114-hab/TokenWrap-Lab">GitHub</a>
+  </footer>
+  <div class="signature"><img src="assets/amer.png" alt="Eng Amer Karim"><span>مبني بالكامل بواسطة <b>Eng Amer Karim</b></span></div>
+  <p class="foot-note">حساب تقديري على قواعد امتداد الرسوم والفائدة المعلنة. مفيش اتصال بشبكة ولا محفظة، ومفيش إصدار أي توكن من هنا.</p>
+</div>
+<script src="assets/wrap.js"></script>
+<script src="assets/motion.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

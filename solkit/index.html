@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SolKit — Eng Amer Karim | إيجار وحسابات رسوم سولانا</title>
+<meta name="description" content="SolKit by Eng Amer Karim: compute the rent-exempt reserve, the exact fee per transaction with priority fees, and how many transactions a balance can actually afford.">
+<meta name="author" content="Eng Amer Karim">
+<meta name="theme-color" content="#08080a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <img class="avatar" src="assets/amer.png" alt="Eng Amer Karim">
+    <div class="brand"><b>SolKit</b><span>Eng Amer Karim · إيجار ورسوم</span></div>
+    <div class="spacer"></div>
+    <button id="themeBtn" class="ghost" type="button" aria-label="theme">☾ / ☀</button>
+    <a href="docs.html"><button type="button">Docs</button></a>
+  </header>
+
+  <div class="eyebrow reveal">لامبورت · إيجار معفى · أولوية</div>
+  <h1 class="reveal">الرصيد اللي <em>بتقدر تصرفه فعلاً</em></h1>
+  <p class="lede reveal">
+    مش كل رصيدك متاح: جزء لازم يفضل لتغطية الإيجار المعفى، وكل معاملة عليها رسوم أساسية + أولوية.
+    الصفحة تحسب الاحتياطي، وتكلفة المعاملة باللامبورت، وكام معاملة رصيدك يحتملها. من عمل Eng Amer Karim.
+  </p>
+
+  <section class="stats">
+    <div class="stat reveal"><b id="sFee">0</b><span>رسوم/معاملة (لامبورت)</span></div>
+    <div class="stat reveal"><b id="sMax">0</b><span>معاملات ممكنة</span></div>
+    <div class="stat reveal"><b id="sReserve">0</b><span>احتياطي الإيجار</span></div>
+    <div class="stat reveal"><b id="sSpend">0</b><span>المتاح للصرف</span></div>
+    <div class="stat reveal"><b id="sPct">0</b><span>% من الرصيد/معاملة</span></div>
+  </section>
+
+  <div class="grid">
+    <section class="panel reveal">
+      <h2>المدخلات</h2>
+      <div class="controls">
+        <div><label for="balance">الرصيد (SOL)</label><input id="balance" type="number" value="1" step="0.01"></div>
+        <div><label for="size">حجم البيانات (بايت)</label><input id="size" type="number" value="165"></div>
+        <div><label for="sigs">عدد التوقيعات</label><input id="sigs" type="number" value="1" min="1"></div>
+        <div><label for="micro">أولوية (micro-lamport/CU)</label><input id="micro" type="number" value="1000" step="100"></div>
+        <div><label for="cu">وحدات الحساب (CU)</label><input id="cu" type="number" value="200000" step="1000"></div>
+      </div>
+      <div class="row" style="margin-top:12px">
+        <button class="primary" id="calcBtn" type="button">احسب</button>
+        <button id="resetBtn" class="ghost" type="button">رجّع الافتراضي</button>
+      </div>
+      <div id="warn" style="margin-top:14px"></div>
+      <label>نسبة الرسوم من الرصيد</label>
+      <div class="bar"><i id="bar"></i></div>
+      <div id="read" style="margin-top:10px"></div>
+    </section>
+
+    <section class="panel reveal">
+      <h2>سلّم الأولوية</h2>
+      <p class="hint">نفس المعاملة بمستويات أولوية مختلفة: الرسوم وكام معاملة تقدر تعمل.</p>
+      <div style="overflow:auto;max-height:320px">
+        <table id="ladder"><thead><tr><th>micro-lamport/CU</th><th>رسوم (لامبورت)</th><th>معاملات ممكنة</th></tr></thead><tbody></tbody></table>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <span>SolKit · Eng Amer Karim</span>
+    <a href="docs.html">المعادلات</a>
+    <a href="https://github.com/amerkarim114-hab/SolKit">GitHub</a>
+  </footer>
+  <div class="signature"><img src="assets/amer.png" alt="Eng Amer Karim"><span>مبني بالكامل بواسطة <b>Eng Amer Karim</b></span></div>
+  <p class="foot-note">حاسبة تقديرية بناءً على معادلات الإيجار والرسوم المعلنة. مفيش اتصال بشبكة ولا محفظة، والأرقام للخطة والتقدير مش ضمانة تنفيذ.</p>
+</div>
+<script src="assets/sol.js"></script>
+<script src="assets/motion.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
