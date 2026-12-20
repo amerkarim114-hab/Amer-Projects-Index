@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VoiceBits — Docs | Eng Amer Karim</title>
+<meta name="author" content="Eng Amer Karim">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <img class="avatar" src="assets/amer.png" alt="Eng Amer Karim">
+    <div class="brand"><b>VoiceBits — Docs</b><span>Eng Amer Karim</span></div>
+    <div class="spacer"></div>
+    <a href="index.html"><button type="button">التطبيق</button></a>
+  </header>
+  <div class="eyebrow reveal">المعادلات</div>
+  <h1 class="reveal">المدة <em>والحجم</em></h1>
+  <section class="panel reveal" style="margin-bottom:16px">
+    <h2>1 · المدة</h2>
+    <pre>words    = عدد الكلمات في النص
+seconds  = (words ÷ سرعة الكلام) × 60</pre>
+    <p class="hint">سرعة الكلام بالكلمة في الدقيقة: 150 مناسبة للقراءة الهادية، 180 للإعلانات السريعة.</p>
+  </section>
+  <section class="panel reveal" style="margin-bottom:16px">
+    <h2>2 · الحجم</h2>
+    <pre>bytes = (seconds × kbps × 1000) ÷ 8
+mb    = bytes ÷ 1,000,000</pre>
+    <p class="hint">الكيلوبت = 1000 بت (مش 1024)، والميجا هنا 10^6 بايت زي ما شركات الاستضافة بتحسب.</p>
+  </section>
+  <section class="panel reveal" style="margin-bottom:16px">
+    <h2>3 · التقسيم</h2>
+    <pre>امشي كلمة كلمة، ضيف على المقطع الحالي
+لو المقطع هيزيد عن الحد → اقفل المقطع وابدأ واحد جديد
+لو كلمة أطول من الحد نفسه → تتقطع بحد أقصى</pre>
+    <p class="hint">مفيش كلمة بتتقطع في نصها إلا لو الكلمة نفسها أطول من الحد كله.</p>
+  </section>
+  <section class="panel reveal" style="margin-bottom:16px">
+    <h2>4 · توقيت الترجمة</h2>
+    <pre>seconds للجملة = (حروف الجملة ÷ حرف في الثانية) + توقف</pre>
+    <p class="hint">الجمل بتتقسم على علامات الترقيم (. ! ? ؟) عشان كل سطر ترجمة يبقى جملة كاملة.</p>
+  </section>
+  <section class="panel reveal">
+    <h2>5 · الميزانية</h2>
+    <pre>seconds = (الميجابايت × 1,000,000) ÷ ((kbps × 1000) ÷ 8)</pre>
+    <p class="hint">بيقولك الـ10 ميجا بتجيب كام دقيقة صوت بالجودة اللي اخترتها.</p>
+  </section>
+  <footer><span>VoiceBits · Eng Amer Karim</span><a href="index.html">التطبيق</a><a href="https://github.com/amerkarim114-hab/VoiceBits">GitHub</a></footer>
+  <div class="signature"><img src="assets/amer.png" alt="Eng Amer Karim"><span>مبني بالكامل بواسطة <b>Eng Amer Karim</b></span></div>
+</div>
+<script src="assets/motion.js"></script><script>Motion.reveal('.reveal');</script>
+</body>
+</html>

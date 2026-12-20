@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VoiceBits — Eng Amer Karim | مدة الصوت وحجمه وتقسيمه</title>
+<meta name="description" content="VoiceBits by Eng Amer Karim: estimate speech duration from words per minute, audio file size at a bitrate, chunk long text without splitting words, and plan subtitle cues.">
+<meta name="author" content="Eng Amer Karim">
+<meta name="theme-color" content="#08080a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <img class="avatar" src="assets/amer.png" alt="Eng Amer Karim">
+    <div class="brand"><b>VoiceBits</b><span>Eng Amer Karim · صوت ونص</span></div>
+    <div class="spacer"></div>
+    <button id="themeBtn" class="ghost" type="button" aria-label="theme">☾ / ☀</button>
+    <a href="docs.html"><button type="button">Docs</button></a>
+  </header>
+
+  <div class="eyebrow reveal">كلمات · دقيقة · ميجابايت</div>
+  <h1 class="reveal">قبل ما تسجّل <em>اعرف المدة والحجم</em></h1>
+  <p class="lede reveal">اكتب النص، وحدد سرعة الكلام وجودة الصوت وحد أقصى للحروف في الطلب: الصفحة تحسب المدة المتوقعة وحجم الملف، وتقسّم النص لمقاطع من غير ما تقطع كلمة، وتخطط توقيت الترجمة لكل جملة، وتقول لك الميجابايت بتجيب كام دقيقة. من عمل Eng Amer Karim.</p>
+
+  <section class="stats">
+    <div class="stat reveal"><b id="sWords">0</b><span>كلمة</span></div>
+    <div class="stat reveal"><b id="sDur">0</b><span>مدة (دقيقة)</span></div>
+    <div class="stat reveal"><b id="sSize">0</b><span>حجم (ميجا)</span></div>
+    <div class="stat reveal"><b id="sChunks">0</b><span>مقاطع</span></div>
+    <div class="stat reveal"><b id="sBudget">0</b><span>دقيقة / 10 ميجا</span></div>
+  </section>
+
+  <div class="grid">
+    <section class="panel reveal">
+      <h2>النص</h2>
+      <label for="text">النص اللي هيتقرأ</label>
+      <textarea id="text" rows="7">مرحبا بكم في VoiceBits. الصفحة دي بتحسب مدة الصوت قبل ما تسجله. اكتب نصك هنا وشوف المدة والحجم والتقسيم. كل رقم بيتحدث مع كل حرف.</textarea>
+      <div class="controls" style="margin-top:12px">
+        <div><label for="wpm">سرعة الكلام (كلمة/دقيقة)</label><input id="wpm" type="number" value="150" step="5"></div>
+        <div><label for="kbps">الجودة (kbps)</label><input id="kbps" type="number" value="128" step="16"></div>
+        <div><label for="maxc">حد الحروف للطلب</label><input id="maxc" type="number" value="180" step="10"></div>
+      </div>
+    </section>
+
+    <section class="panel reveal">
+      <h2>النتيجة</h2>
+      <div id="outBox"></div>
+      <label style="margin-top:14px">توقيت الترجمة</label>
+      <div class="controls">
+        <div><label for="cps">حرف / ثانية</label><input id="cps" type="number" value="15" step="1"></div>
+        <div><label for="pause">توقف بعد الجملة (ث)</label><input id="pause" type="number" value="0.4" step="0.1"></div>
+      </div>
+      <div id="cueBox" style="margin-top:12px"></div>
+    </section>
+
+    <section class="panel reveal">
+      <h2>المقاطع</h2>
+      <div style="overflow:auto;max-height:340px">
+        <table id="ctbl"><thead><tr><th>#</th><th>الحروف</th><th>الكلمات</th><th>المدة</th><th>المقطع</th></tr></thead><tbody></tbody></table>
+      </div>
+    </section>
+
+    <section class="panel reveal">
+      <h2>الجمل</h2>
+      <div style="overflow:auto;max-height:340px">
+        <table id="stbl"><thead><tr><th>#</th><th>الحروف</th><th>الثواني</th><th>الجملة</th></tr></thead><tbody></tbody></table>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <span>VoiceBits · Eng Amer Karim</span>
+    <a href="docs.html">المعادلات</a>
+    <a href="https://github.com/amerkarim114-hab/VoiceBits">GitHub</a>
+  </footer>
+  <div class="signature"><img src="assets/amer.png" alt="Eng Amer Karim"><span>مبني بالكامل بواسطة <b>Eng Amer Karim</b></span></div>
+  <p class="foot-note">تقديرات على سرعة كلام وجودة بتحددها أنت. الصوت الحقيقي بيختلف حسب اللهجة والوقفات، ومفيش تسجيل أو رفع من الصفحة.</p>
+</div>
+<script src="assets/voice.js"></script>
+<script src="assets/motion.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
