@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harness Hub — Eng Amer Karim | ميزانية ذاكرة النماذج</title>
+<meta name="description" content="Harness Hub by Eng Amer Karim: weights by precision, KV cache size, whether a model fits your machine, max parameters and what quantising saves.">
+<meta name="author" content="Eng Amer Karim">
+<meta name="theme-color" content="#08080a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <img class="avatar" src="assets/amer.png" alt="Eng Amer Karim">
+    <div class="brand"><b>Harness Hub</b><span>Eng Amer Karim · ذاكرة النماذج</span></div>
+    <div class="spacer"></div>
+    <button id="themeBtn" class="ghost" type="button" aria-label="theme">☾ / ☀</button>
+    <a href="docs.html"><button type="button">Docs</button></a>
+  </header>
+  <div class="eyebrow reveal">أوزان · كاش · رام</div>
+  <h1 class="reveal">النموذج <em>يتركب على جهازك ولا لأ</em></h1>
+  <p class="lede reveal">حدد حجم النموذج ودقته والرام المتاحة، والصفحة تحسب حجم الأوزان وحجم كاش السياق، وهل النموذج يتحمل على الجهاز ولا لأ، وأكبر عدد بارامترات يدخل، وأقصى سياق تقدر تفتحه، وقد إيه التكميم بيوفر. من عمل Eng Amer Karim.</p>
+  <section class="stats">
+    <div class="stat reveal"><b id="sWeights">0</b><span>الأوزان GB</span></div>
+    <div class="stat reveal"><b id="sKv">0</b><span>الكاش GB</span></div>
+    <div class="stat reveal"><b id="sFits">—</b><span>الحكم</span></div>
+    <div class="stat reveal"><b id="sFill">0</b><span>% من المتاح</span></div>
+    <div class="stat reveal"><b id="sMaxP">0</b><span>أقصى بارامترات B</span></div>
+  </section>
+  <div class="grid">
+    <section class="panel reveal">
+      <h2>النموذج والجهاز</h2>
+      <div class="controls">
+        <div><label for="params">حجم النموذج (B)</label><input id="params" type="number" value="7" step="1"></div>
+        <div><label for="prec">الدقة</label><select id="prec"><option value="fp32">fp32</option><option value="fp16" selected>fp16</option><option value="int8">int8</option><option value="int4">int4</option></select></div>
+        <div><label for="overhead">زيادة %</label><input id="overhead" type="number" value="0" step="5"></div>
+        <div><label for="machine">رام الجهاز (GB)</label><input id="machine" type="number" value="24" step="4"></div>
+        <div><label for="reserve">محجوز للنظام (GB)</label><input id="reserve" type="number" value="4" step="1"></div>
+      </div>
+      <div id="fitBox" style="margin-top:14px"></div>
+      <label style="margin-top:12px">التكميم</label>
+      <div id="quantBox"></div>
+    </section>
+    <section class="panel reveal">
+      <h2>السياق (KV cache)</h2>
+      <div class="controls">
+        <div><label for="layers">الطبقات</label><input id="layers" type="number" value="32" step="1"></div>
+        <div><label for="heads">الرؤوس</label><input id="heads" type="number" value="32" step="1"></div>
+        <div><label for="dim">بُعد الرأس</label><input id="dim" type="number" value="128" step="16"></div>
+        <div><label for="tokens">عدد التوكنز</label><input id="tokens" type="number" value="4096" step="512"></div>
+        <div><label for="kprec">دقة الكاش</label><select id="kprec"><option value="fp16" selected>fp16</option><option value="int8">int8</option><option value="int4">int4</option></select></div>
+      </div>
+      <div id="ctxBox" style="margin-top:14px"></div>
+      <p class="hint" style="margin-top:10px">قلّل دقة الكاش لتوفير الذاكرة، بس الدقة الأقل بتأثر على جودة الاسترجاع في السياق الطويل.</p>
+    </section>
+  </div>
+  <footer>
+    <span>Harness Hub · Eng Amer Karim</span>
+    <a href="docs.html">المعادلات</a>
+    <a href="https://amerkarim114-hab.github.io/Harness-Hub/">الصفحة الحية</a>
+  </footer>
+  <div class="signature"><img src="assets/amer.png" alt="Eng Amer Karim"><span>مبني بالكامل بواسطة <b>Eng Amer Karim</b></span></div>
+  <p class="foot-note">تقديرات على معادلات الحجم والكاش. التشغيل الحقيقي بيتأثر بالمحرك والتحسينات وتخصيص الذاكرة، فخد الأرقام كحد أدنى معقول مش ضمان.</p>
+</div>
+<script src="assets/harness.js"></script>
+<script src="assets/motion.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
