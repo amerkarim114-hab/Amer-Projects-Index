@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cardboard Viewer — Eng Amer Karim | زاوية النظر وحدة الصورة</title>
+<meta name="description" content="Cardboard Viewer by Eng Amer Karim: field of view from screen height and focal length, pixels per degree, the resolution needed for sharpness, and IPD matching.">
+<meta name="author" content="Eng Amer Karim">
+<meta name="theme-color" content="#08080a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <img class="avatar" src="assets/amer.png" alt="Eng Amer Karim">
+    <div class="brand"><b>Cardboard Viewer</b><span>Eng Amer Karim · نظارة كرتون</span></div>
+    <div class="spacer"></div>
+    <button id="themeBtn" class="ghost" type="button">☾ / ☀</button>
+    <a href="docs.html"><button type="button">Docs</button></a>
+  </header>
+
+  <div class="eyebrow reveal">زاوية · بكسل · مسافة</div>
+  <h1 class="reveal">النظارة <em>بتحتاج شاشة قد إيه</em></h1>
+  <p class="lede reveal">حط ارتفاع شاشة الموبايل والبُعد البؤري للعدسة، والصفحة تحسب زاوية النظر، وحدة الصورة (بكسل لكل درجة)، والدقة اللي الموبايل لازم يوصلها عشان الصورة تبان حادة، ونصيب كل عين، ومطابقة المسافة بين العدستين لعينك. من عمل Eng Amer Karim.</p>
+
+  <section class="stats">
+    <div class="stat reveal"><b id="sFov">0</b><span>زاوية النظر °</span></div>
+    <div class="stat reveal"><b id="sPpd">0</b><span>بكسل/درجة</span></div>
+    <div class="stat reveal"><b id="sNeed">0</b><span>دقة مطلوبة px</span></div>
+    <div class="stat reveal"><b id="sEye">0</b><span>لكل عين px</span></div>
+    <div class="stat reveal"><b id="sIpd">—</b><span>المسافة بين العدستين</span></div>
+  </section>
+
+  <div class="grid">
+    <section class="panel reveal">
+      <h2>الشاشة والعدسة</h2>
+      <div class="controls">
+        <div><label for="hmm">ارتفاع الشاشة (مم)</label><input id="hmm" type="number" value="130" step="5"></div>
+        <div><label for="focal">البُعد البؤري (مم)</label><input id="focal" type="number" value="45" step="1"></div>
+        <div><label for="hpx">ارتفاع الشاشة (بكسل)</label><input id="hpx" type="number" value="1440" step="120"></div>
+        <div><label for="wpx">عرض الشاشة (بكسل)</label><input id="wpx" type="number" value="3040" step="120"></div>
+        <div><label for="target">الهدف بكسل/درجة</label><input id="target" type="number" value="30" step="5"></div>
+        <div><label for="ipdmm">المسافة بين عينيك (مم)</label><input id="ipdmm" type="number" value="63" step="0.5"></div>
+        <div><label for="lensmm">المسافة بين العدستين (مم)</label><input id="lensmm" type="number" value="63" step="0.5"></div>
+      </div>
+      <div id="outBox" style="margin-top:14px"></div>
+    </section>
+
+    <section class="panel reveal">
+      <h2>الحدة</h2>
+      <div id="sharpBox"></div>
+      <svg class="chart" id="chart" viewBox="0 0 520 170" preserveAspectRatio="xMidYMid meet" role="img" aria-label="sharpness by resolution"></svg>
+      <div class="legend"><span class="l1"><i></i>بكسل/درجة</span><span class="l2"><i></i>هدفك</span></div>
+    </section>
+  </div>
+
+  <footer>
+    <span>Cardboard Viewer · Eng Amer Karim</span>
+    <a href="docs.html">المعادلات</a>
+    <a href="https://amerkarim114-hab.github.io/Amer-Projects-Index/cardboard-viewer/">الصفحة الحية</a>
+  </footer>
+  <div class="signature"><img src="assets/amer.png" alt="Eng Amer Karim"><span>مبني بالكامل بواسطة <b>Eng Amer Karim</b></span></div>
+  <p class="foot-note">حساب هندسي على أبعاد الشاشة والعدسة. الراحة الحقيقية بتعتمد كمان على العدسة نفسها ومسافة النظارة من عينك.</p>
+</div>
+<script src="assets/viewer.js"></script>
+<script src="assets/motion.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

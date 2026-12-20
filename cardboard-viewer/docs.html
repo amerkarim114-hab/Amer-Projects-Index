@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cardboard Viewer — Docs | Eng Amer Karim</title>
+<meta name="author" content="Eng Amer Karim">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <img class="avatar" src="assets/amer.png" alt="Eng Amer Karim">
+    <div class="brand"><b>Cardboard Viewer — Docs</b><span>Eng Amer Karim</span></div>
+    <div class="spacer"></div>
+    <a href="index.html"><button type="button">التطبيق</button></a>
+  </header>
+  <div class="eyebrow reveal">المعادلات</div>
+  <h1 class="reveal">الزاوية <em>والحدة</em></h1>
+  <section class="panel reveal" style="margin-bottom:16px">
+    <h2>1 · زاوية النظر</h2>
+    <pre>FOV = 2 × atan((ارتفاع الشاشة ÷ 2) ÷ البُعد البؤري)</pre>
+    <p class="hint">بُعد بؤري أقصر = زاوية أوسع = إحساس غمر أكتر، بس الحواف بتتشوه أكتر.</p>
+  </section>
+  <section class="panel reveal" style="margin-bottom:16px">
+    <h2>2 · وحدة الصورة</h2>
+    <pre>بكسل/درجة = ارتفاع الشاشة بالبكسل ÷ الزاوية</pre>
+    <p class="hint">٢٠ بكسل/درجة حاد، ٣٠ حاد جداً. أقل من ١٢ بيبان مكسّر.</p>
+  </section>
+  <section class="panel reveal" style="margin-bottom:16px">
+    <h2>3 · الدقة المطلوبة</h2>
+    <pre>ارتفاع البكسل = الهدف × الزاوية</pre>
+  </section>
+  <section class="panel reveal" style="margin-bottom:16px">
+    <h2>4 · العين الواحدة</h2>
+    <pre>عرض العين = عرض الشاشة ÷ 2</pre>
+    <p class="hint">النظارة بتقسم الشاشة نصين، فكل عين بتشوف نص العرض بنفس الارتفاع.</p>
+  </section>
+  <section class="panel reveal">
+    <h2>5 · المسافة بين العدستين</h2>
+    <pre>الفرق = |مسافة العدستين − المسافة بين عينيك|
+مطابق لو الفرق ≤ 2 مم، محتاج تعديل لحد 6 مم، غير كده مش مريح</pre>
+    <p class="hint">فرق كبير بيخلي العين تحاول تعدّل طول الوقت، وده أسرع طريق لصداع بعد دقايق.</p>
+  </section>
+  <footer><span>Cardboard Viewer · Eng Amer Karim</span><a href="index.html">التطبيق</a></footer>
+  <div class="signature"><img src="assets/amer.png" alt="Eng Amer Karim"><span>مبني بالكامل بواسطة <b>Eng Amer Karim</b></span></div>
+</div>
+<script src="assets/motion.js"></script><script>Motion.reveal('.reveal');</script>
+</body>
+</html>
