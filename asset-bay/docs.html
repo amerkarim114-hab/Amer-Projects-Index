@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asset Bay — Docs | Eng Amer Karim</title>
+<meta name="author" content="Eng Amer Karim">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <img class="avatar" src="assets/amer.png" alt="Eng Amer Karim">
+    <div class="brand"><b>Asset Bay — Docs</b><span>Eng Amer Karim</span></div>
+    <div class="spacer"></div>
+    <a href="index.html"><button type="button">التطبيق</button></a>
+  </header>
+  <div class="eyebrow reveal">المعادلات</div>
+  <h1 class="reveal">العرض <em>والوزن</em></h1>
+  <section class="panel reveal" style="margin-bottom:16px">
+    <h2>1 · حجم عند عرض تاني</h2>
+    <pre>bytes = حجم الأصل × (العرض المطلوب ÷ عرض الأصل)²</pre>
+    <p class="hint">عدد البكسلات بيتناسب مع مربع العرض، فنص العرض = ربع الحجم تقريباً.</p>
+  </section>
+  <section class="panel reveal" style="margin-bottom:16px">
+    <h2>2 · سلّم الأحجام</h2>
+    <pre>1x للشاشة العادية، 2x لدقة أعلى، 4x لأعلى دقة
+بنوقف عند عرض الأصل</pre>
+  </section>
+  <section class="panel reveal" style="margin-bottom:16px">
+    <h2>3 · الوفر</h2>
+    <pre>الموفّر = حجم الأصل − الحجم المخدوم
+النسبة = الموفّر ÷ حجم الأصل</pre>
+  </section>
+  <section class="panel reveal" style="margin-bottom:16px">
+    <h2>4 · الصيغ</h2>
+    <pre>تكلفة الصيغة = الحجم المخدوم × معامل الصيغة
+JPEG 1.0 · WebP 0.62 · AVIF 0.45 · PNG 1.6</pre>
+    <p class="hint">المعاملات تقديرات شائعة للصور الفوتوغرافية. الرسومات المسطحة بتتصرف بشكل مختلف.</p>
+  </section>
+  <section class="panel reveal">
+    <h2>5 · وزن الصفحة</h2>
+    <p class="hint">بنجمع الحجم المخدوم لكل صورة عند عرضها الفعلي ونقارنه بوزن الأصل، وده الفرق اللي بيحس بيه اللي فاتح الصفحة على نت ضعيف.</p>
+  </section>
+  <footer><span>Asset Bay · Eng Amer Karim</span><a href="index.html">التطبيق</a></footer>
+  <div class="signature"><img src="assets/amer.png" alt="Eng Amer Karim"><span>مبني بالكامل بواسطة <b>Eng Amer Karim</b></span></div>
+</div>
+<script src="assets/motion.js"></script><script>Motion.reveal('.reveal');</script>
+</body>
+</html>
