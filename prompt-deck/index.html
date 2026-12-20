@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PromptDeck — Eng Amer Karim | ميزانية البرومبتات والتخزين المؤقت</title>
+<meta name="description" content="PromptDeck by Eng Amer Karim: token budget per prompt, cache coverage, daily and monthly cost, and how much of the context window each prompt takes.">
+<meta name="author" content="Eng Amer Karim">
+<meta name="theme-color" content="#08080a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <img class="avatar" src="assets/amer.png" alt="Eng Amer Karim">
+    <div class="brand"><b>PromptDeck</b><span>Eng Amer Karim · برومبتات</span></div>
+    <div class="spacer"></div>
+    <button id="themeBtn" class="ghost" type="button">☾ / ☀</button>
+    <a href="docs.html"><button type="button">Docs</button></a>
+  </header>
+
+  <div class="eyebrow reveal">توكنز · كاش · تكلفة</div>
+  <h1 class="reveal">البرومبت <em>بيكلف كام في اليوم</em></h1>
+  <p class="lede reveal">حط مكتبة البرومبتات بعدد استخداماتها، والصفحة تحسب التوكنز والتكلفة اليومية، وتقول قد إيه منها قابل للتخزين المؤقت وقد إيه بيوفر، وترتبهم باللي بياكل أكتر، وتشوف كل واحد بياخد قد إيه من نافذة السياق. من عمل Eng Amer Karim.</p>
+
+  <section class="stats">
+    <div class="stat reveal"><b id="sTokens">0</b><span>توكنز دخل</span></div>
+    <div class="stat reveal"><b id="sCache">0</b><span>% قابل للتخزين</span></div>
+    <div class="stat reveal"><b id="sCost">0</b><span>تكلفة اليوم $</span></div>
+    <div class="stat reveal"><b id="sSaved">0</b><span>وفر $</span></div>
+    <div class="stat reveal"><b id="sBig">0</b><span>أكبر برومبت</span></div>
+  </section>
+
+  <div class="grid">
+    <section class="panel reveal">
+      <h2>مكتبة البرومبتات</h2>
+      <label for="lib">كل سطر: الاسم | البرومبت | عدد الاستخدامات | قابل للتخزين (yes/no)</label>
+      <textarea id="lib" rows="6">Reviewer | You are a careful code reviewer. | 10 | yes
+Docs | Write short docs. | 5 | no
+Explainer | Explain the change to a beginner. | 8 | yes</textarea>
+      <div class="controls" style="margin-top:12px">
+        <div><label for="out">توكنز الخرج للنداء</label><input id="out" type="number" value="100" step="50"></div>
+        <div><label for="ip">سعر المليون دخل $</label><input id="ip" type="number" value="3" step="0.5"></div>
+      </div>
+    </section>
+
+    <section class="panel reveal">
+      <h2>التكلفة والتخزين المؤقت</h2>
+      <div class="controls">
+        <div><label for="op">سعر المليون خرج $</label><input id="op" type="number" value="15" step="1"></div>
+        <div><label for="disc">خصم التخزين %</label><input id="disc" type="number" value="90" step="5"></div>
+        <div><label for="win">نافذة السياق</label><input id="win" type="number" value="128000" step="1000"></div>
+      </div>
+      <div id="costBox" style="margin-top:12px"></div>
+    </section>
+
+    <section class="panel reveal" style="grid-column:1/-1">
+      <h2>ترتيب البرومبتات بالتكلفة</h2>
+      <div style="overflow:auto;max-height:320px">
+        <table id="tbl"><thead><tr><th>البرومبت</th><th>توكنز</th><th>استخدامات</th><th>توكنز/يوم</th><th>قابل للتخزين</th><th>% من السياق</th></tr></thead><tbody></tbody></table>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <span>PromptDeck · Eng Amer Karim</span>
+    <a href="docs.html">المعادلات</a>
+    <a href="https://amerkarim114-hab.github.io/Amer-Projects-Index/prompt-deck/">الصفحة الحية</a>
+  </footer>
+  <div class="signature"><img src="assets/amer.png" alt="Eng Amer Karim"><span>مبني بالكامل بواسطة <b>Eng Amer Karim</b></span></div>
+  <p class="foot-note">تقديرات على تقدير التوكنز (حوالي ٤ حروف للتوكن) وأسعار بتحددها أنت. الاستهلاك الحقيقي بيفرق حسب الموديل والتوكنزر.</p>
+</div>
+<script src="assets/prompt.js"></script>
+<script src="assets/motion.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

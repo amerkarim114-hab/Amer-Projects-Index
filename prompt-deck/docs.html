@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PromptDeck — Docs | Eng Amer Karim</title>
+<meta name="author" content="Eng Amer Karim">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <img class="avatar" src="assets/amer.png" alt="Eng Amer Karim">
+    <div class="brand"><b>PromptDeck — Docs</b><span>Eng Amer Karim</span></div>
+    <div class="spacer"></div>
+    <a href="index.html"><button type="button">التطبيق</button></a>
+  </header>
+  <div class="eyebrow reveal">المعادلات</div>
+  <h1 class="reveal">التوكنز <em>والتكلفة</em></h1>
+  <section class="panel reveal" style="margin-bottom:16px">
+    <h2>1 · تقدير التوكنز</h2>
+    <pre>byChars = ceil(الحروف ÷ 4)
+tokens  = max(byChars, min(الكلمات, byChars))</pre>
+    <p class="hint">قاعدة عملية: حوالي ٤ حروف للتوكن في النص المختلط. الأرقام والرموز بتاكل توكنز أكتر، فخد الرقم كتقدير مش قياس.</p>
+  </section>
+  <section class="panel reveal" style="margin-bottom:16px">
+    <h2>2 · الاستهلاك اليومي</h2>
+    <pre>توكنز الدخل = مجموع (توكنز البرومبت × عدد استخداماته)
+توكنز الخرج = توكنز الخرج للنداء × عدد النداءات
+الإجمالي = الدخل + الخرج</pre>
+  </section>
+  <section class="panel reveal" style="margin-bottom:16px">
+    <h2>3 · التخزين المؤقت</h2>
+    <pre>نسبة التخزين = توكنز البرومبتات القابلة للتخزين ÷ توكنز الدخل
+تكلفة الدخل = (الطازج ÷ مليون × السعر) + (المخزّن ÷ مليون × السعر × (1 − الخصم))</pre>
+  </section>
+  <section class="panel reveal" style="margin-bottom:16px">
+    <h2>4 · الوفر</h2>
+    <pre>الوفر = تكلفة من غير تخزين − تكلفة مع التخزين</pre>
+    <p class="hint">التوفير بيكبر مع البرومبتات الطويلة اللي بتتكرر كتير، لأن الجزء الثابت هو اللي بيتخزن.</p>
+  </section>
+  <section class="panel reveal">
+    <h2>5 · نافذة السياق</h2>
+    <pre>النسبة = توكنز البرومبت ÷ حجم النافذة × 100</pre>
+    <p class="hint">لو النسبة كبرت، البرومبت بيسيب مساحة أقل للسياق والخرج، وده بيأثر على جودة الإجابة.</p>
+  </section>
+  <footer><span>PromptDeck · Eng Amer Karim</span><a href="index.html">التطبيق</a></footer>
+  <div class="signature"><img src="assets/amer.png" alt="Eng Amer Karim"><span>مبني بالكامل بواسطة <b>Eng Amer Karim</b></span></div>
+</div>
+<script src="assets/motion.js"></script><script>Motion.reveal('.reveal');</script>
+</body>
+</html>

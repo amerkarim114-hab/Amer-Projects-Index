@@ -1,0 +1,40 @@
+import { createRequire } from 'module';
+const require = createRequire(import.meta.url);
+const P = require('./assets/prompt.js');
+let fails = 0;
+const ck = (n, c, x) => { if (!c) { fails++; console.log('FAIL', n, x === undefined ? '' : JSON.stringify(x)); } };
+ck('8 chars 2 tokens', P.tokens('abcdefgh') === 2, P.tokens('abcdefgh'));
+ck('empty 0', P.tokens('') === 0, P.tokens(''));
+ck('16 chars 4', P.tokens('abcdefghijklmnop') === 4, P.tokens('abcdefghijklmnop'));
+const lib = P.parseLibrary('Code | You are a careful code reviewer | 10 | yes\nDocs | Write short docs | 5 | no\n');
+ck('2 rows', lib.length === 2, lib.length);
+ck('cacheable yes', lib[0].cacheable === true, lib[0]);
+ck('uses 10', lib[0].uses === 10, lib[0].uses);
+ck('tokens counted', lib[0].tokens === P.tokens('You are a careful code reviewer'), lib[0].tokens);
+const rows = [
+  { name: 'Code', prompt: 'You are a careful code reviewer', tokens: 9, uses: 10, cacheable: true },
+  { name: 'Docs', prompt: 'Write short docs', tokens: 4, uses: 5, cacheable: false }
+];
+const b = P.budget(rows, 100);
+ck('input 110', b.inputTokens === 110, b);
+ck('cached 90', b.cachedTokens === 90, b);
+ck('cache 81.8%', b.cachePct === 81.8, b.cachePct);
+ck('output 1500', b.outputTokens === 1500, b);
+ck('calls 15', b.calls === 15, b.calls);
+ck('total 1610', b.total === 1610, b);
+const c = P.cost(b, 3, 15, 90);
+ck('input cost', c.inputCost === 0.000087, c.inputCost);
+ck('output cost', c.outputCost === 0.0225, c.outputCost);
+ck('total', c.total === 0.022587, c.total);
+ck('without cache', c.withoutCache === 0.02283, c.withoutCache);
+ck('saved', c.saved === 0.000243, c.saved);
+const r = P.rank(rows);
+ck('rank top Code', r[0].name === 'Code', r[0]);
+ck('spend 90', r[0].spend === 90, r[0].spend);
+const w = P.windowShare(9, 1000);
+ck('0.9%', w.pct === 0.9, w);
+ck('fits', w.fits === true, w);
+ck('does not fit', P.windowShare(2000, 1000).fits === false);
+console.log('tokens', lib[0].tokens, 'cache', b.cachePct + '%', 'cost', c.total, 'saved', c.saved);
+console.log(fails === 0 ? 'OK' : 'FAILURES ' + fails);
+process.exit(fails === 0 ? 0 : 1);
