@@ -5,7 +5,9 @@
   function el(t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; }
   function n(v, d) { return Number(v).toLocaleString('en-US', { maximumFractionDigits: d == null ? 1 : d }); }
   function kv(parent, label, value) {
-    var row = el('div', 'kv'); row.appendChild(el('span', null, label)); row.appendChild(el('b', null, value)); parent.appendChild(row);
+    var row = el('div', 'kv'); row.appendChild(el('span', null, label));
+    var bb = el('b', null, value); bb.setAttribute('dir', 'ltr'); row.appendChild(bb);
+    parent.appendChild(row);
   }
   var FORMATS = [['JPEG', 1], ['WebP', 0.62], ['AVIF', 0.45], ['PNG', 1.6]];
   function calc() {
