@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Key PDA Lab — Eng Amer Karim | اشتقاق العناوين والتصادم</title>
+<meta name="description" content="Key PDA Lab by Eng Amer Karim: derive a program address from seeds with a bump search, see how many tries it takes, and the collision odds at scale.">
+<meta name="author" content="Eng Amer Karim">
+<meta name="theme-color" content="#08080a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <img class="avatar" src="assets/amer.png" alt="Eng Amer Karim">
+    <div class="brand"><b>Key PDA Lab</b><span>Eng Amer Karim · عناوين</span></div>
+    <div class="spacer"></div>
+    <button id="themeBtn" class="ghost" type="button">☾ / ☀</button>
+    <a href="docs.html"><button type="button">Docs</button></a>
+  </header>
+
+  <div class="eyebrow reveal">بذور · تصادم · محاولات</div>
+  <h1 class="reveal">العنوان <em>بيتولّد من بذور</em></h1>
+  <p class="lede reveal">اكتب بذور الحساب، والصفحة تشتق عنوان من البذور مع بحث عن «bump» يخلي الناتج مقبول، وتقول كام محاولة أخدت، وتحسب احتمال التصادم لما العدد يكبر، وتوريك تكلفة البذور بالبايت. من عمل Eng Amer Karim.</p>
+
+  <section class="stats">
+    <div class="stat reveal"><b id="sAddr">—</b><span>العنوان</span></div>
+    <div class="stat reveal"><b id="sBump">0</b><span>bump</span></div>
+    <div class="stat reveal"><b id="sTries">0</b><span>محاولات</span></div>
+    <div class="stat reveal"><b id="sBytes">0</b><span>بايت بذور</span></div>
+    <div class="stat reveal"><b id="sColl">0</b><span>% تصادم</span></div>
+  </section>
+
+  <div class="grid">
+    <section class="panel reveal">
+      <h2>البذور</h2>
+      <label for="seeds">بذرة في كل سطر</label>
+      <textarea id="seeds" rows="4">user
+vault
+main</textarea>
+      <div class="controls" style="margin-top:12px">
+        <div><label for="mod">شرط القبول (باقي القسمة)</label><input id="mod" type="number" value="2" step="1" min="1"></div>
+        <div><label for="count">عدد العناوين</label><input id="count" type="number" value="100000" step="10000"></div>
+        <div><label for="bits">حجم الفضاء (بت)</label><input id="bits" type="number" value="32" step="8"></div>
+      </div>
+    </section>
+
+    <section class="panel reveal">
+      <h2>المحاولات</h2>
+      <div id="tryBox"></div>
+      <div style="overflow:auto;max-height:240px;margin-top:12px">
+        <table id="tbl"><thead><tr><th>#</th><th>bump</th><th>الناتج</th><th>مقبول</th></tr></thead><tbody></tbody></table>
+      </div>
+    </section>
+
+    <section class="panel reveal" style="grid-column:1/-1">
+      <h2>التصادم</h2>
+      <div id="collBox"></div>
+    </section>
+  </div>
+
+  <footer>
+    <span>Key PDA Lab · Eng Amer Karim</span>
+    <a href="docs.html">المعادلات</a>
+    <a href="https://amerkarim114-hab.github.io/Amer-Projects-Index/key-pda-lab/">الصفحة الحية</a>
+  </footer>
+  <div class="signature"><img src="assets/amer.png" alt="Eng Amer Karim"><span>مبني بالكامل بواسطة <b>Eng Amer Karim</b></span></div>
+  <p class="foot-note">ده موديل تعليمي: الهاش هنا FNV-1a مش ed25519، فالعنوان اللي بيطلع مش عنوان حقيقي على الشبكة. الأرقام بتوضح الفكرة والاحتمالات بس.</p>
+</div>
+<script src="assets/pda.js"></script>
+<script src="assets/motion.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
