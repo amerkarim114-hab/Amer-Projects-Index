@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-19T23:56:42.085Z",
+  "generated_at": "2026-12-21T00:33:37.470Z",
   "owner": "amerkarim114-hab",
   "counts": {
-    "total": 260,
-    "ok": 249,
-    "broken": 0,
-    "code": 11,
+    "total": 301,
+    "ok": 299,
+    "broken": 1,
+    "code": 1,
     "missing": 0,
     "by_category": {
       "منصات ومواقع شخصية": 10,
       "الفضاء والكون": 7,
-      "مختبرات الفيزياء": 16,
+      "مختبرات الفيزياء": 20,
       "حاسبات الفيزياء": 31,
-      "الرياضيات": 30,
-      "الكيمياء والأحياء": 7,
+      "الرياضيات": 31,
+      "الكيمياء والأحياء": 8,
       "محاكاة ثلاثية الأبعاد": 17,
       "عالم الصور": 42,
-      "أدوات": 29,
+      "أدوات": 33,
       "قوالب": 2,
       "أكواد ومكتبات": 18,
-      "أخرى": 51
+      "أخرى": 82
     }
   },
   "projects": [
@@ -38,7 +38,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/AMER-KARIM/",
       "title": "AMER KARIM — Personal Digital Ecosystem",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-CV",
@@ -55,7 +55,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-CV/",
       "title": "Amer Karim | Student Engineer and Web Builder | CV",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "cf:amer-karim-projects",
@@ -72,7 +72,7 @@
       "http": 200,
       "final": "https://amer-karim-projects.pages.dev/",
       "title": "مشاريع عامر كريم — Eng. Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z",
+      "last_checked": "2026-12-21T00:33:37.470Z",
       "mirror_of": null
     },
     {
@@ -90,7 +90,7 @@
       "http": 200,
       "final": "https://amer-space.pages.dev/",
       "title": "رحلة في الفضاء | عامر كريم · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z",
+      "last_checked": "2026-12-21T00:33:37.470Z",
       "mirror_of": null
     },
     {
@@ -125,7 +125,7 @@
       "http": 200,
       "final": "https://amerkarim7.wordpress.com/",
       "title": "Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z",
+      "last_checked": "2026-12-21T00:33:37.470Z",
       "mirror_of": null
     },
     {
@@ -143,7 +143,7 @@
       "http": 200,
       "final": "https://eng-amer-karim.vercel.app/",
       "title": "Eng. Amer Karim | بشمهندس عامر كريم | الموقع الشخصي",
-      "last_checked": "2026-12-19T23:56:42.085Z",
+      "last_checked": "2026-12-21T00:33:37.470Z",
       "mirror_of": null
     },
     {
@@ -161,7 +161,7 @@
       "http": 200,
       "final": "https://sites.google.com/view/engamerkarim",
       "title": "Eng. Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z",
+      "last_checked": "2026-12-21T00:33:37.470Z",
       "mirror_of": null
     },
     {
@@ -179,14 +179,14 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/senior-2027/",
       "title": "Senior 2027 — منصة امتحانات ومتابعة لثانوية عامة",
-      "last_checked": "2026-12-19T23:56:42.085Z",
+      "last_checked": "2026-12-21T00:33:37.470Z",
       "mirrors": [
         {
           "host": "Vercel",
           "live": "https://senior-2027-zeta.vercel.app/",
           "status": "ok",
           "http": 200,
-          "last_checked": "2026-12-19T23:56:42.085Z"
+          "last_checked": "2026-12-21T00:33:37.470Z"
         }
       ]
     },
@@ -205,7 +205,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Thanawiya-Lab/",
       "title": "Thanawiya Lab — Physics &amp; Chemistry Exam Practice | Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:ak-two-orbits",
@@ -222,7 +222,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/ak-two-orbits/",
       "title": "مدارين — Eng. Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Gravitation-Orbits-Calculator",
@@ -239,7 +239,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Gravitation-Orbits-Calculator/",
       "title": "Amer Karim — Gravitation and Orbits Calculator",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Space",
@@ -256,7 +256,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Space/",
       "title": "رحلة في الفضاء | عامر كريم",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Gravity-Sandbox",
@@ -273,7 +273,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Gravity-Sandbox/",
       "title": "GRAVITY — N-body sandbox, Newton gravity lab and solver · Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Kepler-Lab",
@@ -290,14 +290,14 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Kepler-Lab/",
       "title": "KEPLER LAB: the three laws of planetary motion, simulator and solver · Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z",
+      "last_checked": "2026-12-21T00:33:37.470Z",
       "mirrors": [
         {
           "host": "Vercel",
           "live": "https://kepler-lab-five.vercel.app/",
           "status": "ok",
           "http": 200,
-          "last_checked": "2026-12-19T23:56:42.085Z"
+          "last_checked": "2026-12-21T00:33:37.470Z"
         }
       ]
     },
@@ -316,7 +316,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Orbit-Solar-System/",
       "title": "Orbit — Solar System Explorer",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Orrery-3D",
@@ -333,7 +333,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Orrery-3D/",
       "title": "ORRERY — the solar system, orbits and planets you can enter · Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:AC-Lab",
@@ -350,7 +350,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/AC-Lab/",
       "title": "AC LAB — RLC circuits, reactance and resonance in 3D · Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Pathfinder-Lab",
@@ -367,7 +367,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Pathfinder-Lab/",
       "title": "معمل المسارات — عامر كريم",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Pendulum-SHM-Lab",
@@ -384,7 +384,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Pendulum-SHM-Lab/",
       "title": "Amer Karim Pendulum and SHM Lab",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Projectile-Motion-Lab",
@@ -400,15 +400,15 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Projectile-Motion-Lab/",
-      "title": "Amer Karim Projectile Motion Lab · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z",
+      "title": "Amer Karim Projectile Motion Lab",
+      "last_checked": "2026-12-21T00:33:37.470Z",
       "mirrors": [
         {
           "host": "Vercel",
           "live": "https://amer-karim-projectile-motion-lab.vercel.app/",
           "status": "ok",
           "http": 200,
-          "last_checked": "2026-12-19T23:56:42.085Z"
+          "last_checked": "2026-12-21T00:33:37.470Z"
         }
       ]
     },
@@ -427,7 +427,24 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Circuit-Lab/",
       "title": "CIRCUIT LAB — Ohm's law, series and parallel in 3D · Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
+    },
+    {
+      "id": "gh:Contract-Lab",
+      "name": "Contract-Lab",
+      "desc": "",
+      "category": "مختبرات الفيزياء",
+      "host": "GitHub Pages",
+      "live": "https://amerkarim114-hab.github.io/Contract-Lab/",
+      "repo": "https://github.com/amerkarim114-hab/Contract-Lab",
+      "language": "JavaScript",
+      "repo_updated": "2026-12-20T20:57:56Z",
+      "first_seen": "2026-12-21T00:33:37.470Z",
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/Contract-Lab/",
+      "title": "Contract Lab — Eng Amer Karim | تركيز المحافظ وصلاحيات العقد",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Electronics-Lab",
@@ -444,7 +461,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Electronics-Lab/",
       "title": "ELECTRONICS LAB — diode, transistor and logic gates in 3D · Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Endless-Labs",
@@ -461,7 +478,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Endless-Labs/",
       "title": "Endless Labs | Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Eng-Amer-Karim-UnitLab",
@@ -478,7 +495,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-UnitLab/",
       "title": "Eng Amer Karim — UnitLab | مختبر الوحدات وحل القوانين",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Friction-Inclined-Plane-Lab",
@@ -495,7 +512,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Friction-Inclined-Plane-Lab/",
       "title": "Amer Karim — Friction and Inclined Plane Lab",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Induction-Lab",
@@ -512,7 +529,24 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Induction-Lab/",
       "title": "INDUCTION LAB — Faraday, Lenz and motional emf in 3D · Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
+    },
+    {
+      "id": "gh:Key-PDA-Lab",
+      "name": "Key-PDA-Lab",
+      "desc": "",
+      "category": "مختبرات الفيزياء",
+      "host": "GitHub Pages",
+      "live": "https://amerkarim114-hab.github.io/Key-PDA-Lab/",
+      "repo": "https://github.com/amerkarim114-hab/Key-PDA-Lab",
+      "language": "CSS",
+      "repo_updated": "2026-12-20T21:28:33Z",
+      "first_seen": "2026-12-21T00:33:37.470Z",
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/Key-PDA-Lab/",
+      "title": "Key PDA Lab — Eng Amer Karim | اشتقاق العناوين والتصادم",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Laser-Lab",
@@ -529,7 +563,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Laser-Lab/",
       "title": "LASER LAB — population inversion, cavity and beam in 3D · Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Magnet-Lab",
@@ -546,7 +580,24 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Magnet-Lab/",
       "title": "MAGNET LAB — magnetic effects of electric current in 3D · Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
+    },
+    {
+      "id": "gh:PDA-Lab",
+      "name": "PDA-Lab",
+      "desc": "PDA Lab — rewrite an email, see the word diff, readability, tone and the exact prompt cost. By Eng Amer Karim.",
+      "category": "مختبرات الفيزياء",
+      "host": "GitHub Pages",
+      "live": "https://amerkarim114-hab.github.io/PDA-Lab/",
+      "repo": "https://github.com/amerkarim114-hab/PDA-Lab",
+      "language": "JavaScript",
+      "repo_updated": "2026-12-20T18:54:23Z",
+      "first_seen": "2026-12-21T00:33:37.470Z",
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/PDA-Lab/",
+      "title": "PDA Lab — Eng Amer Karim | مختبر صياغة الإيميل بالأرقام",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Photoelectric-Lab",
@@ -563,7 +614,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Photoelectric-Lab/",
       "title": "PHOTOELECTRIC LAB — photons, electrons and matter waves in 3D · Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Projectile-Lab",
@@ -580,7 +631,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Projectile-Lab/",
       "title": "Projectile Lab in 6 Languages | Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Ripple-Tank",
@@ -596,8 +647,8 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Ripple-Tank/",
-      "title": "Ripple Tank | AMER KARIM · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "Ripple Tank | AMER KARIM",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Spectra-Lab",
@@ -614,7 +665,24 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Spectra-Lab/",
       "title": "SPECTRA LAB — hydrogen levels and spectral lines in 3D · Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
+    },
+    {
+      "id": "gh:TokenWrap-Lab",
+      "name": "TokenWrap-Lab",
+      "desc": "TokenWrap-Lab by Eng Amer Karim",
+      "category": "مختبرات الفيزياء",
+      "host": "GitHub Pages",
+      "live": "https://amerkarim114-hab.github.io/TokenWrap-Lab/",
+      "repo": "https://github.com/amerkarim114-hab/TokenWrap-Lab",
+      "language": "CSS",
+      "repo_updated": "2026-12-20T20:17:14Z",
+      "first_seen": "2026-12-21T00:33:37.470Z",
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/TokenWrap-Lab/",
+      "title": "TokenWrap Lab — Eng Amer Karim | رسوم التحويل والفائدة على التوكن",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-AC-Circuits-Calculator",
@@ -631,7 +699,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-AC-Circuits-Calculator/",
       "title": "Amer Karim &mdash; AC Circuits and Transformers Calculator",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Circuit-Solver",
@@ -648,7 +716,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Circuit-Solver/",
       "title": "Amer Karim Circuit Solver",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Circular-Motion-Calculator",
@@ -665,7 +733,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Circular-Motion-Calculator/",
       "title": "Amer Karim Circular Motion Calculator",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Collisions-Calculator",
@@ -678,11 +746,11 @@
       "language": "JavaScript",
       "repo_updated": "2026-12-11T13:03:35Z",
       "first_seen": "2026-12-07T14:09:23.803Z",
-      "status": "ok",
-      "http": 200,
+      "status": "broken",
+      "http": 503,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Collisions-Calculator/",
-      "title": "Amer Karim Collisions Calculator",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "Unicorn! &middot; GitHub",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-DC-Circuits-Calculator",
@@ -699,7 +767,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-DC-Circuits-Calculator/",
       "title": "Amer Karim DC Circuits Calculator",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Electricity-Calculator",
@@ -716,7 +784,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Electricity-Calculator/",
       "title": "Amer Karim Electricity Calculator",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Electricity-Cost",
@@ -733,7 +801,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Electricity-Cost/",
       "title": "Amer Karim | Electricity Cost Calculator",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Error-Propagation",
@@ -750,7 +818,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Error-Propagation/",
       "title": "Amer Karim &mdash; Error Propagation Calculator",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Fluids-Calculator",
@@ -767,7 +835,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Fluids-Calculator/",
       "title": "Amer Karim Pressure and Fluids Calculator",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Formula-Unit-Checker",
@@ -784,7 +852,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Formula-Unit-Checker/",
       "title": "Amer Karim — Formula Unit Checker",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Hookes-Law-Elasticity",
@@ -801,7 +869,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Hookes-Law-Elasticity/",
       "title": "Amer Karim | Hooke's Law and Elasticity",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Kinematics-Solver",
@@ -817,15 +885,15 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Kinematics-Solver/",
-      "title": "Amer Karim Kinematics Solver · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z",
+      "title": "Amer Karim Kinematics Solver",
+      "last_checked": "2026-12-21T00:33:37.470Z",
       "mirrors": [
         {
           "host": "Vercel",
           "live": "https://amer-karim-kinematics-solver.vercel.app/",
           "status": "ok",
           "http": 200,
-          "last_checked": "2026-12-19T23:56:42.085Z"
+          "last_checked": "2026-12-21T00:33:37.470Z"
         }
       ]
     },
@@ -844,7 +912,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Lab-Data-Analyzer/",
       "title": "Amer Karim Lab Data Analyzer",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Lab-Graph-Plotter",
@@ -861,7 +929,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Lab-Graph-Plotter/",
       "title": "Amer Karim — Lab Graph Plotter",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Linear-System-Solver",
@@ -878,7 +946,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Linear-System-Solver/",
       "title": "Amer Karim Linear System Solver",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Magnetism-Calculator",
@@ -888,14 +956,14 @@
       "host": "GitHub Pages",
       "live": "https://amerkarim114-hab.github.io/Amer-Karim-Magnetism-Calculator/",
       "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Magnetism-Calculator",
-      "language": "JavaScript",
-      "repo_updated": "2026-12-11T17:28:49Z",
+      "language": "HTML",
+      "repo_updated": "2026-12-20T17:38:19Z",
       "first_seen": "2026-12-07T14:09:23.803Z",
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Magnetism-Calculator/",
       "title": "Amer Karim Magnetism and Induction Calculator",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Modern-Physics-Calculator",
@@ -912,7 +980,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Modern-Physics-Calculator/",
       "title": "Amer Karim Modern Physics Calculator",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Moments-Equilibrium",
@@ -929,7 +997,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Moments-Equilibrium/",
       "title": "Amer Karim — Moments and Equilibrium Tool",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Motion-Graph-Reader",
@@ -946,7 +1014,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Motion-Graph-Reader/",
       "title": "Amer Karim — Motion Graph Reader",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Optics-Calculator",
@@ -963,7 +1031,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Optics-Calculator/",
       "title": "Amer Karim Optics Calculator",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Physics-Constants",
@@ -980,7 +1048,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Physics-Constants/",
       "title": "Amer Karim — Physics Constants and Data",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Physics-Formula-Sheet",
@@ -997,7 +1065,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Physics-Formula-Sheet/",
       "title": "Amer Karim — Physics Formula Sheet and Quiz",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Relative-Velocity",
@@ -1014,7 +1082,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Relative-Velocity/",
       "title": "Amer Karim | Relative Velocity and River Crossings",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Rotational-Dynamics",
@@ -1031,7 +1099,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Rotational-Dynamics/",
       "title": "Amer Karim Rotational Dynamics Calculator",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Sig-Fig-Rounder",
@@ -1048,7 +1116,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Sig-Fig-Rounder/",
       "title": "Amer Karim | Significant Figures",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Thermal-Physics-Calculator",
@@ -1065,7 +1133,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Thermal-Physics-Calculator/",
       "title": "Amer Karim Thermal Physics Calculator",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Units-Prefixes-Lab",
@@ -1082,7 +1150,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Units-Prefixes-Lab/",
       "title": "Amer Karim — Units and Prefixes for Lab Work",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Vernier-Micrometer",
@@ -1099,7 +1167,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Vernier-Micrometer/",
       "title": "Amer Karim — Vernier Caliper and Micrometer",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Waves-Calculator",
@@ -1116,7 +1184,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Waves-Calculator/",
       "title": "Amer Karim Waves and Sound Calculator",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Work-Energy-Power-Calculator",
@@ -1133,7 +1201,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Work-Energy-Power-Calculator/",
       "title": "Amer Karim — Work, Energy and Power Calculator",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Dimensio",
@@ -1149,15 +1217,15 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Dimensio/",
-      "title": "Dimensio | Eng Amer Karim · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z",
+      "title": "Dimensio | Eng Amer Karim",
+      "last_checked": "2026-12-21T00:33:37.470Z",
       "mirrors": [
         {
           "host": "Vercel",
           "live": "https://dimensio-chi.vercel.app/",
           "status": "ok",
           "http": 200,
-          "last_checked": "2026-12-19T23:56:42.085Z"
+          "last_checked": "2026-12-21T00:33:37.470Z"
         }
       ]
     },
@@ -1175,8 +1243,8 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Algebra-Project/",
-      "title": "Amer Karim Algebra Project | مشروع الجبر - عامر كريم · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "Amer Karim Algebra Project | مشروع الجبر - عامر كريم",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Binomial-Counting",
@@ -1186,14 +1254,14 @@
       "host": "GitHub Pages",
       "live": "https://amerkarim114-hab.github.io/Amer-Karim-Binomial-Counting/",
       "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Binomial-Counting",
-      "language": "JavaScript",
-      "repo_updated": "2026-12-11T12:56:01Z",
+      "language": "HTML",
+      "repo_updated": "2026-12-20T17:08:35Z",
       "first_seen": "2026-12-07T14:09:23.803Z",
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Binomial-Counting/",
       "title": "Amer Karim — Binomial Expansion and Counting",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Calculus-Project",
@@ -1209,8 +1277,8 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Calculus-Project/",
-      "title": "Amer Karim Calculus Project | مشروع التفاضل - عامر كريم · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "Amer Karim Calculus Project | مشروع التفاضل - عامر كريم",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Circle-Theorems",
@@ -1227,7 +1295,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Circle-Theorems/",
       "title": "Amer Karim | Circle Theorems Helper",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Complex-Numbers",
@@ -1244,7 +1312,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Complex-Numbers/",
       "title": "Amer Karim &mdash; Complex Numbers Calculator",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Coordinate-Geometry-Calculator",
@@ -1261,7 +1329,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Coordinate-Geometry-Calculator/",
       "title": "Amer Karim — Coordinate Geometry Calculator",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Function-Analyzer",
@@ -1278,7 +1346,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Function-Analyzer/",
       "title": "Amer Karim — Function Analyzer",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Gear-Train",
@@ -1295,7 +1363,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Gear-Train/",
       "title": "Amer Karim Gear Train",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Inequalities-Solver",
@@ -1312,7 +1380,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Inequalities-Solver/",
       "title": "Amer Karim — Inequalities and Absolute Value Solver",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Logarithm-Exponential-Calculator",
@@ -1322,14 +1390,14 @@
       "host": "GitHub Pages",
       "live": "https://amerkarim114-hab.github.io/Amer-Karim-Logarithm-Exponential-Calculator/",
       "repo": "https://github.com/amerkarim114-hab/Amer-Karim-Logarithm-Exponential-Calculator",
-      "language": "JavaScript",
-      "repo_updated": "2026-12-11T18:02:50Z",
+      "language": "HTML",
+      "repo_updated": "2026-12-20T17:38:03Z",
       "first_seen": "2026-12-07T14:09:23.803Z",
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Logarithm-Exponential-Calculator/",
       "title": "Amer Karim — Logarithm and Exponential Calculator",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Maths-Lab",
@@ -1345,15 +1413,15 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Maths-Lab/",
-      "title": "Amer Karim Maths Lab | معمل الرياضيات - عامر كريم · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z",
+      "title": "Amer Karim Maths Lab | معمل الرياضيات - عامر كريم",
+      "last_checked": "2026-12-21T00:33:37.470Z",
       "mirrors": [
         {
           "host": "Vercel",
           "live": "https://amer-karim-maths-lab.vercel.app/",
           "status": "ok",
           "http": 200,
-          "last_checked": "2026-12-19T23:56:42.085Z"
+          "last_checked": "2026-12-21T00:33:37.470Z"
         }
       ]
     },
@@ -1372,7 +1440,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Matrix-Calculator/",
       "title": "Amer Karim Matrix Calculator",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Number-Bases",
@@ -1389,7 +1457,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Number-Bases/",
       "title": "Amer Karim — Number Bases and Binary",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Partial-Fractions",
@@ -1406,7 +1474,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Partial-Fractions/",
       "title": "Amer Karim — Partial Fractions Splitter",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Polynomial-Tools",
@@ -1423,7 +1491,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Polynomial-Tools/",
       "title": "Amer Karim — Polynomial Tools",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Probability-Calculator",
@@ -1440,7 +1508,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Probability-Calculator/",
       "title": "Amer Karim Probability and Counting Calculator",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Quadratic-Solver",
@@ -1457,7 +1525,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Quadratic-Solver/",
       "title": "Amer Karim — Quadratic Equation Solver",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Sequences-Calculator",
@@ -1474,7 +1542,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Sequences-Calculator/",
       "title": "Amer Karim Sequences and Series Calculator",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Sets-Venn",
@@ -1491,7 +1559,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Sets-Venn/",
       "title": "Amer Karim — Sets and Venn Diagrams",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Space-Geometry-Project",
@@ -1507,8 +1575,8 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Space-Geometry-Project/",
-      "title": "Amer Karim Space Geometry Project | مشروع الهندسة الفراغية - عامر كريم · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "Amer Karim Space Geometry Project | مشروع الهندسة الفراغية - عامر كريم",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Statistics-Calculator",
@@ -1525,7 +1593,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Statistics-Calculator/",
       "title": "Amer Karim — Statistics for Lab Data",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Triangle-Solver",
@@ -1542,7 +1610,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Triangle-Solver/",
       "title": "Amer Karim Triangle Solver",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Trigonometry-Calculator",
@@ -1559,7 +1627,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Trigonometry-Calculator/",
       "title": "Amer Karim — Trigonometry Calculator",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Trigonometry-Practice",
@@ -1576,7 +1644,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Trigonometry-Practice/",
       "title": "Amer Karim — Trigonometry Practice Drill",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Truth-Tables",
@@ -1593,7 +1661,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Truth-Tables/",
       "title": "Amer Karim — Truth Tables and Logic",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Unit-Circle-Explorer",
@@ -1610,7 +1678,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Unit-Circle-Explorer/",
       "title": "Amer Karim — Unit Circle Explorer",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Vectors-Calculator",
@@ -1627,7 +1695,24 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Vectors-Calculator/",
       "title": "Amer Karim Vectors Calculator",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
+    },
+    {
+      "id": "gh:CalDeck",
+      "name": "CalDeck",
+      "desc": "CalDeck — a browser calendar by Eng Amer Karim with real recurrence maths, ICS export and a TV mode.",
+      "category": "الرياضيات",
+      "host": "GitHub Pages",
+      "live": "https://amerkarim114-hab.github.io/CalDeck/",
+      "repo": "https://github.com/amerkarim114-hab/CalDeck",
+      "language": "JavaScript",
+      "repo_updated": "2026-12-20T18:28:52Z",
+      "first_seen": "2026-12-21T00:33:37.470Z",
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/CalDeck/",
+      "title": "CalDeck — Eng Amer Karim | تقويم بمواعيد متكرّرة",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Linear-Programming-Solver",
@@ -1644,7 +1729,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Linear-Programming-Solver/",
       "title": "Amer Karim — Linear Programming Solver (two variables)",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Prime-Spiral-Explorer",
@@ -1661,7 +1746,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Prime-Spiral-Explorer/",
       "title": "Prime Spiral Explorer | Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Series-Sigma-Calculator",
@@ -1678,7 +1763,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Series-Sigma-Calculator/",
       "title": "Amer Karim — Series and Sigma Summation",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Acid-Lab",
@@ -1695,7 +1780,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Acid-Lab/",
       "title": "ACID LAB — virtual titration, pH and solver · Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Body-Lab",
@@ -1712,7 +1797,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Body-Lab/",
       "title": "BODY LAB — skeleton, organs and body numbers · Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:chem-quiz-lab",
@@ -1729,7 +1814,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/chem-quiz-lab/",
       "title": "معمل الكيمياء — كويز الثانوية العامة",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:DNA-Helix",
@@ -1746,7 +1831,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/DNA-Helix/",
       "title": "HELIX — DNA in 3D · Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Electrochemistry-Lab",
@@ -1763,7 +1848,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Electrochemistry-Lab/",
       "title": "ELECTROCHEMISTRY LAB — galvanic cells and electrolysis in 3D · Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Equilibrium-Lab",
@@ -1780,7 +1865,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Equilibrium-Lab/",
       "title": "EQUILIBRIUM LAB — chemical equilibrium and kinetics in 3D · Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Molecular-Geometry",
@@ -1797,7 +1882,24 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Molecular-Geometry/",
       "title": "MOLECULE — real molecular geometry in 3D · Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
+    },
+    {
+      "id": "gh:PoolLab",
+      "name": "PoolLab",
+      "desc": "PoolLab — pool water chemistry by Eng Amer Karim: Langelier saturation index, range checks and volume-scaled dosing.",
+      "category": "الكيمياء والأحياء",
+      "host": "GitHub Pages",
+      "live": "https://amerkarim114-hab.github.io/PoolLab/",
+      "repo": "https://github.com/amerkarim114-hab/PoolLab",
+      "language": "JavaScript",
+      "repo_updated": "2026-12-20T18:22:44Z",
+      "first_seen": "2026-12-21T00:33:37.470Z",
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/PoolLab/",
+      "title": "PoolLab — Eng Amer Karim | كيمياء حمامات السباحة",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Atom-Orbitals",
@@ -1814,7 +1916,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Atom-Orbitals/",
       "title": "ATOM — hydrogen orbitals in 3D, energy levels and solver · Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Chladni-Plate",
@@ -1831,7 +1933,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Chladni-Plate/",
       "title": "WAVE — Chladni figures, plate frequency and solver · Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Clock-3D",
@@ -1848,7 +1950,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Clock-3D/",
       "title": "CLOCK — a 3D escapement you can wind · Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Cloth-Simulation",
@@ -1865,7 +1967,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Cloth-Simulation/",
       "title": "DRAPE — cloth simulation in 3D · Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Double-Pendulum",
@@ -1882,7 +1984,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Double-Pendulum/",
       "title": "CHAOS — the double pendulum · Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Effects-3D-Studio",
@@ -1898,8 +2000,8 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Effects-3D-Studio/",
-      "title": "3D Effects Studio | AMER KARIM · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "3D Effects Studio | AMER KARIM",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Flow-Field-Studio",
@@ -1915,8 +2017,8 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Flow-Field-Studio/",
-      "title": "Flow Field Studio | AMER KARIM · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "Flow Field Studio | AMER KARIM",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Fourier-Sketch",
@@ -1932,8 +2034,8 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Fourier-Sketch/",
-      "title": "Fourier Sketch | AMER KARIM · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "Fourier Sketch | AMER KARIM",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Fractal-Explorer",
@@ -1950,7 +2052,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Fractal-Explorer/",
       "title": "FRACTAL — 3D fractals, dimension and solver · Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Knot-Explorer",
@@ -1967,7 +2069,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Knot-Explorer/",
       "title": "KNOT — torus knots, genus, crossings and solver · Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Maze-3D",
@@ -1984,7 +2086,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Maze-3D/",
       "title": "LABYRINTH — a 3D maze you can solve · Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Murmuration",
@@ -2001,7 +2103,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Murmuration/",
       "title": "MURMURATION — flocking in 3D · Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:particle-text-lab",
@@ -2018,7 +2120,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/particle-text-lab/",
       "title": "Particle Text Lab",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Particle-Text-Morph",
@@ -2034,8 +2136,8 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Particle-Text-Morph/",
-      "title": "Morphing Particles To Text · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "Morphing Particles To Text",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Procedural-Terrain",
@@ -2052,7 +2154,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Procedural-Terrain/",
       "title": "TERRAIN — procedural landscapes in 3D · Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Tesseract-4D",
@@ -2069,7 +2171,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Tesseract-4D/",
       "title": "TESSERACT — n-cubes, 4D counts and solver · Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:World-Explorer",
@@ -2086,7 +2188,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/World-Explorer/",
       "title": "WORLD EXPLORER — a 3D globe of every region · Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Broken-Mirror",
@@ -2103,7 +2205,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Broken-Mirror/",
       "title": "مرايا مكسورة — عامر كريم",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Cold-Cup",
@@ -2120,7 +2222,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Cold-Cup/",
       "title": "فنجان بارد — عامر كريم",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Dust-In-Light",
@@ -2137,7 +2239,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Dust-In-Light/",
       "title": "غبار في الضوء | عامر كريم",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Empty-Chair",
@@ -2154,7 +2256,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Empty-Chair/",
       "title": "كرسي فاضي — عامر كريم",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Film-8mm",
@@ -2171,7 +2273,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Film-8mm/",
       "title": "فيلم ٨ مللي — عامر كريم",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Last-Rain",
@@ -2188,7 +2290,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Last-Rain/",
       "title": "آخر مطر — عامر كريم",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Light-Portrait",
@@ -2205,7 +2307,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Light-Portrait/",
       "title": "بورتريه بالضوء — عامر كريم",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Memory-Flight",
@@ -2222,7 +2324,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Memory-Flight/",
       "title": "رحلة في الذاكرة | عامر كريم",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Missed-Call",
@@ -2239,7 +2341,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Missed-Call/",
       "title": "مكالمة فائتة — عامر كريم",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Night-Train",
@@ -2256,7 +2358,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Night-Train/",
       "title": "قطار الليل — عامر كريم",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Particle-Memory",
@@ -2273,7 +2375,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Particle-Memory/",
       "title": "ذاكرة الجزيئات — عامر كريم",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Rain-Memory",
@@ -2290,7 +2392,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Rain-Memory/",
       "title": "مطر على الصورة — عامر كريم",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Salt-Window",
@@ -2307,7 +2409,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Salt-Window/",
       "title": "نافذة مالحة — عامر كريم",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Streetlight",
@@ -2324,7 +2426,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Streetlight/",
       "title": "ضوء الشارع — عامر كريم",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Unread-Message",
@@ -2341,7 +2443,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Unread-Message/",
       "title": "رسالة لم تُقرأ — عامر كريم",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Wall-Shadow",
@@ -2358,7 +2460,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Wall-Shadow/",
       "title": "ظل على الحائط — عامر كريم",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "cf:amer-karim-worlds",
@@ -2375,7 +2477,7 @@
       "http": 200,
       "final": "https://amer-karim-worlds.pages.dev/",
       "title": "عالم الصور — عامر كريم",
-      "last_checked": "2026-12-19T23:56:42.085Z",
+      "last_checked": "2026-12-21T00:33:37.470Z",
       "mirror_of": null
     },
     {
@@ -2393,7 +2495,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/cairo-sunrise-study/",
       "title": "Cairo Sunrise - AI Video Study",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Codewithayansh-Rebuilds",
@@ -2410,14 +2512,14 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Codewithayansh-Rebuilds/",
       "title": "Eng. Amer Karim | بشمهندس عامر كريم | الموقع الشخصي",
-      "last_checked": "2026-12-19T23:56:42.085Z",
+      "last_checked": "2026-12-21T00:33:37.470Z",
       "mirrors": [
         {
           "host": "Vercel",
           "live": "https://codewithayansh-rebuilds.vercel.app/",
           "status": "ok",
           "http": 200,
-          "last_checked": "2026-12-19T23:56:42.085Z"
+          "last_checked": "2026-12-21T00:33:37.470Z"
         }
       ]
     },
@@ -2436,7 +2538,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Days-Together-Counter/",
       "title": "Days Together Counter | Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "vc:evening-piece",
@@ -2453,7 +2555,7 @@
       "http": 200,
       "final": "https://evening-piece-9tskv.vercel.app/",
       "title": "مساءٌ لم يُكمل نهاره · Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z",
+      "last_checked": "2026-12-21T00:33:37.470Z",
       "mirror_of": null
     },
     {
@@ -2470,8 +2572,8 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Flower-Animation/",
-      "title": "Flower Animation · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "Flower Animation",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:for-mariam-m4t8w3",
@@ -2488,7 +2590,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/for-mariam-m4t8w3/",
       "title": "For Mariam",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:for-mariam-q7k2x9",
@@ -2505,7 +2607,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/for-mariam-q7k2x9/",
       "title": "For Mariam",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Glowing-Flower",
@@ -2521,8 +2623,8 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Glowing-Flower/",
-      "title": "Glowing Flower Animation | AMER KARIM · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "Glowing Flower Animation | AMER KARIM",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Golden-Rose-Spiral",
@@ -2539,7 +2641,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Golden-Rose-Spiral/",
       "title": "Golden Rose Spiral | Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Heart-Rain",
@@ -2555,8 +2657,8 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Heart-Rain/",
-      "title": "Heart Rain | AMER KARIM · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "Heart Rain | AMER KARIM",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Heart-Star-Pattern",
@@ -2572,8 +2674,8 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Heart-Star-Pattern/",
-      "title": "Heart Star Pattern in Python · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "Heart Star Pattern in Python",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Heart-Text-Plotter",
@@ -2590,7 +2692,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Heart-Text-Plotter/",
       "title": "Heart Text Plotter | Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:last-minute-pov",
@@ -2607,7 +2709,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/last-minute-pov/",
       "title": "89:59 - a black and white POV page",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Moon-Phase-Anniversary",
@@ -2624,7 +2726,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Moon-Phase-Anniversary/",
       "title": "Moon Phase Anniversary | Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Morse-Heartbeat",
@@ -2641,7 +2743,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Morse-Heartbeat/",
       "title": "Morse Heartbeat | Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Neon-Heart",
@@ -2657,8 +2759,8 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Neon-Heart/",
-      "title": "Neon Heart · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "Neon Heart",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:orange-skies-study",
@@ -2675,7 +2777,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/orange-skies-study/",
       "title": "Orange Skies - A Generated Sky Study",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Pisano-Love-Loop",
@@ -2692,7 +2794,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Pisano-Love-Loop/",
       "title": "Pisano Love Loop | Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Rail-Fence-Love-Notes",
@@ -2709,7 +2811,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Rail-Fence-Love-Notes/",
       "title": "Rail Fence Love Notes | Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Secret-Letters-Cipher",
@@ -2726,7 +2828,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Secret-Letters-Cipher/",
       "title": "Secret Letters Cipher | Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:selfie-frame",
@@ -2743,7 +2845,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/selfie-frame/",
       "title": "Selfie Frame - plan a POV shot before you film it",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Stable-Hearts-Matcher",
@@ -2760,7 +2862,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Stable-Hearts-Matcher/",
       "title": "Stable Hearts Matcher | Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Time-Capsule-Letter",
@@ -2777,7 +2879,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Time-Capsule-Letter/",
       "title": "Time Capsule Letter | Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Two-Hearts-Affine-Cipher",
@@ -2794,7 +2896,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Two-Hearts-Affine-Cipher/",
       "title": "Two Hearts Affine Cipher | Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Valentine-Yes-No",
@@ -2810,8 +2912,8 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Valentine-Yes-No/",
-      "title": "Will you be my Valentine? · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "Will you be my Valentine?",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:ak-breath-glass",
@@ -2828,7 +2930,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/ak-breath-glass/",
       "title": "نَفَس على الزجاج — Eng. Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:ak-cron-studio",
@@ -2836,16 +2938,16 @@
       "desc": "AK Cron Studio - a VS Code extension that explains, validates and previews cron expressions in plain English.",
       "category": "أدوات",
       "host": "GitHub Pages",
-      "live": null,
+      "live": "https://amerkarim114-hab.github.io/ak-cron-studio/",
       "repo": "https://github.com/amerkarim114-hab/ak-cron-studio",
       "language": "TypeScript",
       "repo_updated": "2026-12-17T12:41:43Z",
       "first_seen": "2026-12-18T00:52:15.772Z",
-      "status": "code",
-      "http": null,
-      "final": null,
-      "title": "",
-      "last_checked": null
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/ak-cron-studio/",
+      "title": "AK Cron Studio &mdash; Eng. Amer Karim",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:ak-csv-lens",
@@ -2853,16 +2955,16 @@
       "desc": "Source of the CSV Lens VS Code extension: a table view for large CSV files with encoding detection and column profiles.",
       "category": "أدوات",
       "host": "GitHub Pages",
-      "live": null,
+      "live": "https://amerkarim114-hab.github.io/ak-csv-lens/",
       "repo": "https://github.com/amerkarim114-hab/ak-csv-lens",
       "language": "TypeScript",
       "repo_updated": "2026-12-17T13:42:43Z",
       "first_seen": "2026-12-18T00:52:15.772Z",
-      "status": "code",
-      "http": null,
-      "final": null,
-      "title": "",
-      "last_checked": null
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/ak-csv-lens/",
+      "title": "CSV Lens &mdash; Eng. Amer Karim",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Cron-Explainer",
@@ -2878,15 +2980,15 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Cron-Explainer/",
-      "title": "Amer Karim Cron Explainer · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z",
+      "title": "Amer Karim Cron Explainer",
+      "last_checked": "2026-12-21T00:33:37.470Z",
       "mirrors": [
         {
           "host": "Vercel",
           "live": "https://amer-karim-cron-explainer.vercel.app/",
           "status": "ok",
           "http": 200,
-          "last_checked": "2026-12-19T23:56:42.085Z"
+          "last_checked": "2026-12-21T00:33:37.470Z"
         }
       ]
     },
@@ -2904,8 +3006,8 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Study-Planner/",
-      "title": "Amer Karim Study Planner | Thanawiya exam schedule · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "Amer Karim Study Planner | Thanawiya exam schedule",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Team-Streak",
@@ -2921,8 +3023,8 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Team-Streak/",
-      "title": "Amer Karim Team Streak | سجل المذاكرة اليومي · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "Amer Karim Team Streak | سجل المذاكرة اليومي",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Timed-Quiz",
@@ -2938,8 +3040,8 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Timed-Quiz/",
-      "title": "Amer Karim Timed Quiz | تدريب على اختبار بوقت · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "Amer Karim Timed Quiz | تدريب على اختبار بوقت",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Animated-Login-Form",
@@ -2955,8 +3057,25 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Animated-Login-Form/",
-      "title": "Animated Login Form | AMER KARIM · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "Animated Login Form | AMER KARIM",
+      "last_checked": "2026-12-21T00:33:37.470Z"
+    },
+    {
+      "id": "gh:AppDeck",
+      "name": "AppDeck",
+      "desc": "",
+      "category": "أدوات",
+      "host": "GitHub Pages",
+      "live": "https://amerkarim114-hab.github.io/AppDeck/",
+      "repo": "https://github.com/amerkarim114-hab/AppDeck",
+      "language": "CSS",
+      "repo_updated": "2026-12-20T20:57:07Z",
+      "first_seen": "2026-12-21T00:33:37.470Z",
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/AppDeck/",
+      "title": "AppDeck - Eng Amer Karim | تحديثات الحزمة والتوزيع التدريجي",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:arabic-text-scene",
@@ -2973,7 +3092,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/arabic-text-scene/",
       "title": "نص على منظر - صفحة عربية",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Ayah-Check",
@@ -2990,7 +3109,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Ayah-Check/",
       "title": "تحقق الآيات | Ayah Check",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Bezier-Easing-Lab",
@@ -3006,8 +3125,8 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Bezier-Easing-Lab/",
-      "title": "Bezier Easing Lab | AMER KARIM · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "Bezier Easing Lab | AMER KARIM",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:CSV-Lens",
@@ -3023,15 +3142,15 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/CSV-Lens/",
-      "title": "CSV Lens | Eng Amer Karim · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z",
+      "title": "CSV Lens | Eng Amer Karim",
+      "last_checked": "2026-12-21T00:33:37.470Z",
       "mirrors": [
         {
           "host": "Vercel",
           "live": "https://csv-lens.vercel.app/",
           "status": "ok",
           "http": 200,
-          "last_checked": "2026-12-19T23:56:42.085Z"
+          "last_checked": "2026-12-21T00:33:37.470Z"
         }
       ]
     },
@@ -3049,8 +3168,8 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/DevDeck/",
-      "title": "DevDeck - AI dev tool index by AMER KARIM · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "DevDeck - AI dev tool index by AMER KARIM",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Flash-Recall",
@@ -3066,8 +3185,8 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Flash-Recall/",
-      "title": "Flash-Recall | Amer Karim · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "Flash-Recall | Amer Karim",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Glass-Studio",
@@ -3083,8 +3202,8 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Glass-Studio/",
-      "title": "Glass Studio | AMER KARIM · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "Glass Studio | AMER KARIM",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Habit-Streak",
@@ -3100,8 +3219,25 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Habit-Streak/",
-      "title": "Habit-Streak | Amer Karim · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "Habit-Streak | Amer Karim",
+      "last_checked": "2026-12-21T00:33:37.470Z"
+    },
+    {
+      "id": "gh:KeepAlive-AK",
+      "name": "KeepAlive-AK",
+      "desc": "KeepAlive AK — compute the next keep-alive ping, the pause date and the real gap a cron produces. By Eng Amer Karim.",
+      "category": "أدوات",
+      "host": "GitHub Pages",
+      "live": "https://amerkarim114-hab.github.io/KeepAlive-AK/",
+      "repo": "https://github.com/amerkarim114-hab/KeepAlive-AK",
+      "language": "JavaScript",
+      "repo_updated": "2026-12-20T18:52:21Z",
+      "first_seen": "2026-12-21T00:33:37.470Z",
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/KeepAlive-AK/",
+      "title": "KeepAlive AK — Eng Amer Karim | حساب نبض قاعدة البيانات قبل الإيقاف",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Liquid-Button",
@@ -3117,8 +3253,8 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Liquid-Button/",
-      "title": "Liquid Button | AMER KARIM · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "Liquid Button | AMER KARIM",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Loader-Lab",
@@ -3134,8 +3270,8 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Loader-Lab/",
-      "title": "Loader Lab | AMER KARIM · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "Loader Lab | AMER KARIM",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Login-Form-Animation",
@@ -3151,8 +3287,25 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Login-Form-Animation/",
-      "title": "Login Form Animation | AMER KARIM · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "Login Form Animation | AMER KARIM",
+      "last_checked": "2026-12-21T00:33:37.470Z"
+    },
+    {
+      "id": "gh:MacroDeck",
+      "name": "MacroDeck",
+      "desc": "MacroDeck by Eng Amer Karim",
+      "category": "أدوات",
+      "host": "GitHub Pages",
+      "live": "https://amerkarim114-hab.github.io/MacroDeck/",
+      "repo": "https://github.com/amerkarim114-hab/MacroDeck",
+      "language": "CSS",
+      "repo_updated": "2026-12-20T20:17:54Z",
+      "first_seen": "2026-12-21T00:33:37.470Z",
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/MacroDeck/",
+      "title": "MacroDeck — Eng Amer Karim | اختصارات وتعارضات ووقت موفّر",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Mistake-Notebook",
@@ -3169,7 +3322,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Mistake-Notebook/",
       "title": "دفتر الأخطاء | Mistake Notebook",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:pov-studio",
@@ -3186,7 +3339,24 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/pov-studio/",
       "title": "POV Studio - caption cards for short clips",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
+    },
+    {
+      "id": "gh:PromptDeck",
+      "name": "PromptDeck",
+      "desc": "",
+      "category": "أدوات",
+      "host": "GitHub Pages",
+      "live": "https://amerkarim114-hab.github.io/PromptDeck/",
+      "repo": "https://github.com/amerkarim114-hab/PromptDeck",
+      "language": "CSS",
+      "repo_updated": "2026-12-20T20:57:14Z",
+      "first_seen": "2026-12-21T00:33:37.470Z",
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/PromptDeck/",
+      "title": "PromptDeck — Eng Amer Karim | ميزانية البرومبتات والتخزين المؤقت",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Pulse",
@@ -3203,7 +3373,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Pulse/",
       "title": "Pulse | صحة مواقع عامر كريم",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Quiz-App",
@@ -3219,8 +3389,8 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Quiz-App/",
-      "title": "Amer Karim | Quiz App · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "Amer Karim | Quiz App",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Radium-Analog-Clock",
@@ -3236,8 +3406,8 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Radium-Analog-Clock/",
-      "title": "Radium Analog Clock · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "Radium Analog Clock",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Salah-Compass",
@@ -3253,15 +3423,15 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Salah-Compass/",
-      "title": "Salah Compass | Eng Amer Karim · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z",
+      "title": "Salah Compass | Eng Amer Karim",
+      "last_checked": "2026-12-21T00:33:37.470Z",
       "mirrors": [
         {
           "host": "Vercel",
           "live": "https://salah-compass.vercel.app/",
           "status": "ok",
           "http": 200,
-          "last_checked": "2026-12-19T23:56:42.085Z"
+          "last_checked": "2026-12-21T00:33:37.470Z"
         }
       ]
     },
@@ -3279,8 +3449,8 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Scorpion-Cursor/",
-      "title": "Scorpion Cursor | AMER KARIM · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "Scorpion Cursor | AMER KARIM",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Split-Bill",
@@ -3296,8 +3466,8 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Split-Bill/",
-      "title": "Split-Bill | Amer Karim · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "Split-Bill | Amer Karim",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Study-Sprint",
@@ -3314,7 +3484,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Study-Sprint/",
       "title": "Study Sprint | سباق المذاكرة",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:terminal-typing-lab",
@@ -3331,7 +3501,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/terminal-typing-lab/",
       "title": "Terminal Session",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Kasper-Template",
@@ -3347,8 +3517,8 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Kasper-Template/",
-      "title": "Amer Karim | Kasper Template · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "Amer Karim | Kasper Template",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Leon-Template",
@@ -3364,15 +3534,15 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Leon-Template/",
-      "title": "Amer Karim | Minimal Agency · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z",
+      "title": "Amer Karim | Minimal Agency",
+      "last_checked": "2026-12-21T00:33:37.470Z",
       "mirrors": [
         {
           "host": "Vercel",
           "live": "https://leon-template-wine.vercel.app/",
           "status": "ok",
           "http": 200,
-          "last_checked": "2026-12-19T23:56:42.085Z"
+          "last_checked": "2026-12-21T00:33:37.470Z"
         }
       ]
     },
@@ -3391,7 +3561,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Beam-Calculator/",
       "title": "Amer Karim Beam Calculator - bending moment and deflection",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Column-Buckling",
@@ -3408,7 +3578,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Column-Buckling/",
       "title": "Amer Karim Column Buckling",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Dimension-Checker",
@@ -3425,7 +3595,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Dimension-Checker/",
       "title": "Amer Karim Dimension Checker - formulas checked by SI base dimensions",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Heat-Conduction",
@@ -3442,7 +3612,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Heat-Conduction/",
       "title": "Amer Karim Heat Conduction - 1D rod solver",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Heat-Exchanger",
@@ -3459,7 +3629,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Heat-Exchanger/",
       "title": "Amer Karim Heat Exchanger",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Integrator",
@@ -3476,7 +3646,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Integrator/",
       "title": "Amer Karim Integrator - convergence",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Kepler-Solver",
@@ -3493,7 +3663,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Kepler-Solver/",
       "title": "Amer Karim Kepler Solver - distance from the Sun over one orbit",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-ODE-Solver",
@@ -3510,7 +3680,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-ODE-Solver/",
       "title": "Amer Karim ODE Solver",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Pipe-Flow",
@@ -3527,7 +3697,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Pipe-Flow/",
       "title": "Amer Karim Pipe Flow",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Resistor-Decoder",
@@ -3544,7 +3714,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Resistor-Decoder/",
       "title": "Amer Karim Resistor Decoder - colour bands to ohms",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Root-Finder",
@@ -3561,7 +3731,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Root-Finder/",
       "title": "Amer Karim Root Finder - iteration logs",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Study-Log-Analytics",
@@ -3578,7 +3748,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Study-Log-Analytics/",
       "title": "Amer Karim Study Log Analytics - weekly totals, streaks and balance",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Study-Session-Optimizer",
@@ -3595,7 +3765,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Study-Session-Optimizer/",
       "title": "Amer Karim Study Session Optimizer",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Study-Tools-Health-Check",
@@ -3612,7 +3782,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Study-Tools-Health-Check/",
       "title": "Amer Karim Study Tools Health Check",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Survey-Leveling",
@@ -3629,7 +3799,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Survey-Leveling/",
       "title": "Amer Karim Survey Leveling",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Truss-Solver",
@@ -3646,7 +3816,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Truss-Solver/",
       "title": "Amer Karim Truss Solver",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Vector-Library",
@@ -3663,7 +3833,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Vector-Library/",
       "title": "Amer Karim Vector Library - moment and statics check",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:rafiq",
@@ -3671,16 +3841,33 @@
       "desc": "",
       "category": "أكواد ومكتبات",
       "host": "GitHub Pages",
-      "live": null,
+      "live": "https://amerkarim114-hab.github.io/rafiq/",
       "repo": "https://github.com/amerkarim114-hab/rafiq",
       "language": "Python",
       "repo_updated": "2026-12-17T12:06:37Z",
       "first_seen": "2026-12-18T00:52:15.772Z",
-      "status": "code",
-      "http": null,
-      "final": null,
-      "title": "",
-      "last_checked": null
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/rafiq/",
+      "title": "Rafiq &mdash; a chat that adapts to how you write",
+      "last_checked": "2026-12-21T00:33:37.470Z"
+    },
+    {
+      "id": "gh:Agent-Playground",
+      "name": "Agent-Playground",
+      "desc": "",
+      "category": "أخرى",
+      "host": "GitHub Pages",
+      "live": "https://amerkarim114-hab.github.io/Agent-Playground/",
+      "repo": "https://github.com/amerkarim114-hab/Agent-Playground",
+      "language": "CSS",
+      "repo_updated": "2026-12-20T21:28:20Z",
+      "first_seen": "2026-12-21T00:33:37.470Z",
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/Agent-Playground/",
+      "title": "Agent Playground — Eng Amer Karim | احتمال النجاح وتكلفة الحلقة",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:ak-ai-assistant",
@@ -3688,16 +3875,16 @@
       "desc": "",
       "category": "أخرى",
       "host": "GitHub Pages",
-      "live": null,
+      "live": "https://amerkarim114-hab.github.io/ak-ai-assistant/",
       "repo": "https://github.com/amerkarim114-hab/ak-ai-assistant",
       "language": "",
       "repo_updated": "2026-12-17T16:45:06Z",
       "first_seen": "2026-12-18T00:52:15.772Z",
-      "status": "code",
-      "http": null,
-      "final": null,
-      "title": "",
-      "last_checked": null
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/ak-ai-assistant/",
+      "title": "AK AI Assistant &mdash; Eng. Amer Karim",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "vc:ak-app",
@@ -3714,7 +3901,7 @@
       "http": 200,
       "final": "https://ak-app-olive.vercel.app/",
       "title": "Eng. Amer Karim — تطبيق الشهادات والمشاريع",
-      "last_checked": "2026-12-19T23:56:42.085Z",
+      "last_checked": "2026-12-21T00:33:37.470Z",
       "mirror_of": null
     },
     {
@@ -3723,16 +3910,16 @@
       "desc": "",
       "category": "أخرى",
       "host": "GitHub Pages",
-      "live": null,
+      "live": "https://amerkarim114-hab.github.io/ak-arabic-dev/",
       "repo": "https://github.com/amerkarim114-hab/ak-arabic-dev",
       "language": "",
       "repo_updated": "2026-12-17T16:38:10Z",
       "first_seen": "2026-12-18T00:52:15.772Z",
-      "status": "code",
-      "http": null,
-      "final": null,
-      "title": "",
-      "last_checked": null
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/ak-arabic-dev/",
+      "title": "AK Arabic Dev &mdash; Eng. Amer Karim",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:ak-first-flake",
@@ -3749,7 +3936,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/ak-first-flake/",
       "title": "أول ثلجة — Eng. Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:ak-lanterns",
@@ -3766,7 +3953,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/ak-lanterns/",
       "title": "فوانيس ورق — Eng. Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:ak-mcp-hub",
@@ -3774,16 +3961,16 @@
       "desc": "",
       "category": "أخرى",
       "host": "GitHub Pages",
-      "live": null,
+      "live": "https://amerkarim114-hab.github.io/ak-mcp-hub/",
       "repo": "https://github.com/amerkarim114-hab/ak-mcp-hub",
       "language": "",
       "repo_updated": "2026-12-17T17:15:43Z",
       "first_seen": "2026-12-18T00:52:15.772Z",
-      "status": "code",
-      "http": null,
-      "final": null,
-      "title": "",
-      "last_checked": null
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/ak-mcp-hub/",
+      "title": "AK MCP Hub &mdash; Eng. Amer Karim",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:ak-site-doctor",
@@ -3791,16 +3978,16 @@
       "desc": "",
       "category": "أخرى",
       "host": "GitHub Pages",
-      "live": null,
+      "live": "https://amerkarim114-hab.github.io/ak-site-doctor/",
       "repo": "https://github.com/amerkarim114-hab/ak-site-doctor",
       "language": "",
       "repo_updated": "2026-12-17T16:42:31Z",
       "first_seen": "2026-12-18T00:52:15.772Z",
-      "status": "code",
-      "http": null,
-      "final": null,
-      "title": "",
-      "last_checked": null
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/ak-site-doctor/",
+      "title": "AK Site Doctor &mdash; Eng. Amer Karim",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:ak-snow-veil",
@@ -3817,7 +4004,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/ak-snow-veil/",
       "title": "ستارة بيضاء — Eng. Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:AK-Social-30",
@@ -3833,8 +4020,8 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/AK-Social-30/",
-      "title": "30 منصة اجتماعية — Eng Amer Karim · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "30 منصة اجتماعية — Eng Amer Karim",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:amer",
@@ -3851,7 +4038,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/amer/",
       "title": "Eng. Amer Karim · كل المشاريع في مكان واحد",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Exam-Item-Analysis",
@@ -3868,7 +4055,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Exam-Item-Analysis/",
       "title": "Amer Karim Exam Item Analysis",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Music-Romance",
@@ -3885,7 +4072,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Music-Romance/",
       "title": "عامر كريم",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Signal-Sampling",
@@ -3902,7 +4089,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Signal-Sampling/",
       "title": "Amer Karim Signal Sampling",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Karim-Tafqit",
@@ -3919,7 +4106,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Karim-Tafqit/",
       "title": "تفقيط — عامر كريم",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:amer-math-video-upload",
@@ -3927,16 +4114,16 @@
       "desc": "Video upload page that files videos into the «مرجع الرياضيات» folder on Drive. Deployed on Vercel.",
       "category": "أخرى",
       "host": "GitHub Pages",
-      "live": null,
+      "live": "https://amerkarim114-hab.github.io/amer-math-video-upload/",
       "repo": "https://github.com/amerkarim114-hab/amer-math-video-upload",
       "language": "HTML",
       "repo_updated": "2026-12-15T13:16:34Z",
       "first_seen": "2026-12-15T15:33:05.334Z",
-      "status": "code",
-      "http": null,
-      "final": null,
-      "title": "",
-      "last_checked": null
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/amer-math-video-upload/",
+      "title": "رفع الفيديوهات — مرجع الرياضيات",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Amer-Projects-Index",
@@ -3953,7 +4140,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Amer-Projects-Index/",
       "title": "فهرس مشاريع عامر كريم — Amer Karim",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:amer-video-upload",
@@ -3970,7 +4157,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/amer-video-upload/",
       "title": "رفع الفيديوهات",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:amerkarim114-hab.github.io",
@@ -3987,7 +4174,143 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/",
       "title": "Eng. Amer Karim — فهرس المشاريع (202 مشروع)",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
+    },
+    {
+      "id": "gh:Amers-Factory-AK",
+      "name": "Amers-Factory-AK",
+      "desc": "Amers Factory AK — Eng Amer Karim",
+      "category": "أخرى",
+      "host": "GitHub Pages",
+      "live": "https://amerkarim114-hab.github.io/Amers-Factory-AK/",
+      "repo": "https://github.com/amerkarim114-hab/Amers-Factory-AK",
+      "language": "JavaScript",
+      "repo_updated": "2026-12-20T18:29:13Z",
+      "first_seen": "2026-12-21T00:33:37.470Z",
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/Amers-Factory-AK/",
+      "title": "Amer's Factory — Eng Amer Karim | مصنع الحديد والصلب",
+      "last_checked": "2026-12-21T00:33:37.470Z"
+    },
+    {
+      "id": "gh:AssetBay",
+      "name": "AssetBay",
+      "desc": "",
+      "category": "أخرى",
+      "host": "GitHub Pages",
+      "live": "https://amerkarim114-hab.github.io/AssetBay/",
+      "repo": "https://github.com/amerkarim114-hab/AssetBay",
+      "language": "CSS",
+      "repo_updated": "2026-12-20T20:56:53Z",
+      "first_seen": "2026-12-21T00:33:37.470Z",
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/AssetBay/",
+      "title": "Asset Bay — Eng Amer Karim | ميزانية الصور والحجم الموفّر",
+      "last_checked": "2026-12-21T00:33:37.470Z"
+    },
+    {
+      "id": "gh:athar-amer",
+      "name": "athar-amer",
+      "desc": "أثر عامر — صدقة جارية: مصحف كامل وأذكار ودعاء وتسبيح ومواقيت صلاة تعمل بلا إنترنت.",
+      "category": "أخرى",
+      "host": "GitHub Pages",
+      "live": "https://amerkarim114-hab.github.io/athar-amer/",
+      "repo": "https://github.com/amerkarim114-hab/athar-amer",
+      "language": "JavaScript",
+      "repo_updated": "2026-12-20T17:52:09Z",
+      "first_seen": "2026-12-21T00:33:37.470Z",
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/athar-amer/",
+      "title": "أثر عامر — صدقة جارية",
+      "last_checked": "2026-12-21T00:33:37.470Z"
+    },
+    {
+      "id": "gh:Automation-Atlas",
+      "name": "Automation-Atlas",
+      "desc": "",
+      "category": "أخرى",
+      "host": "GitHub Pages",
+      "live": "https://amerkarim114-hab.github.io/Automation-Atlas/",
+      "repo": "https://github.com/amerkarim114-hab/Automation-Atlas",
+      "language": "CSS",
+      "repo_updated": "2026-12-20T20:57:28Z",
+      "first_seen": "2026-12-21T00:33:37.470Z",
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/Automation-Atlas/",
+      "title": "Automation Atlas — Eng Amer Karim | تكلفة تشغيل الأتمتة",
+      "last_checked": "2026-12-21T00:33:37.470Z"
+    },
+    {
+      "id": "gh:Burn-Board",
+      "name": "Burn-Board",
+      "desc": "Burn Board — burn-event rates, supply share and projection. By Eng Amer Karim.",
+      "category": "أخرى",
+      "host": "GitHub Pages",
+      "live": "https://amerkarim114-hab.github.io/Burn-Board/",
+      "repo": "https://github.com/amerkarim114-hab/Burn-Board",
+      "language": "JavaScript",
+      "repo_updated": "2026-12-20T19:09:29Z",
+      "first_seen": "2026-12-21T00:33:37.470Z",
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/Burn-Board/",
+      "title": "Burn Board — Eng Amer Karim | تحليل الإحراق ومعدلاته",
+      "last_checked": "2026-12-21T00:33:37.470Z"
+    },
+    {
+      "id": "gh:Cardboard-Viewer",
+      "name": "Cardboard-Viewer",
+      "desc": "",
+      "category": "أخرى",
+      "host": "GitHub Pages",
+      "live": "https://amerkarim114-hab.github.io/Cardboard-Viewer/",
+      "repo": "https://github.com/amerkarim114-hab/Cardboard-Viewer",
+      "language": "CSS",
+      "repo_updated": "2026-12-20T21:28:26Z",
+      "first_seen": "2026-12-21T00:33:37.470Z",
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/Cardboard-Viewer/",
+      "title": "Cardboard Viewer — Eng Amer Karim | زاوية النظر وحدة الصورة",
+      "last_checked": "2026-12-21T00:33:37.470Z"
+    },
+    {
+      "id": "gh:ChatDock",
+      "name": "ChatDock",
+      "desc": "ChatDock AK — a support-chatbot studio with a real intent engine, by Eng Amer Karim.",
+      "category": "أخرى",
+      "host": "GitHub Pages",
+      "live": "https://amerkarim114-hab.github.io/ChatDock/",
+      "repo": "https://github.com/amerkarim114-hab/ChatDock",
+      "language": "JavaScript",
+      "repo_updated": "2026-12-20T18:47:33Z",
+      "first_seen": "2026-12-21T00:33:37.470Z",
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/ChatDock/",
+      "title": "ChatDock AK — Eng Amer Karim | استوديو شات بوت بمحرك نوايا حقيقي",
+      "last_checked": "2026-12-21T00:33:37.470Z"
+    },
+    {
+      "id": "gh:Device-Scout",
+      "name": "Device-Scout",
+      "desc": "Device Scout — parent/child device rollups with shares, HHI and completeness. By Eng Amer Karim.",
+      "category": "أخرى",
+      "host": "GitHub Pages",
+      "live": "https://amerkarim114-hab.github.io/Device-Scout/",
+      "repo": "https://github.com/amerkarim114-hab/Device-Scout",
+      "language": "JavaScript",
+      "repo_updated": "2026-12-20T19:13:25Z",
+      "first_seen": "2026-12-21T00:33:37.470Z",
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/Device-Scout/",
+      "title": "Device Scout — Eng Amer Karim | تجميع الأجهزة تحت الأب",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:egypt-emergency-numbers",
@@ -3995,16 +4318,33 @@
       "desc": "دليل أرقام الطوارئ والخدمات الرسمية في مصر — موقع ثابت بمصدر رسمي لكل رقم",
       "category": "أخرى",
       "host": "GitHub Pages",
-      "live": null,
+      "live": "https://amerkarim114-hab.github.io/egypt-emergency-numbers/",
       "repo": "https://github.com/amerkarim114-hab/egypt-emergency-numbers",
       "language": "HTML",
       "repo_updated": "2026-12-18T14:32:05Z",
       "first_seen": "2026-12-19T00:46:33.973Z",
-      "status": "code",
-      "http": null,
-      "final": null,
-      "title": "",
-      "last_checked": null
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/egypt-emergency-numbers/",
+      "title": "أرقام الطوارئ والخدمات الرسمية في مصر — دليل كامل",
+      "last_checked": "2026-12-21T00:33:37.470Z"
+    },
+    {
+      "id": "gh:Energy-Game-Kit",
+      "name": "Energy-Game-Kit",
+      "desc": "Energy-Game-Kit by Eng Amer Karim",
+      "category": "أخرى",
+      "host": "GitHub Pages",
+      "live": "https://amerkarim114-hab.github.io/Energy-Game-Kit/",
+      "repo": "https://github.com/amerkarim114-hab/Energy-Game-Kit",
+      "language": "JavaScript",
+      "repo_updated": "2026-12-20T20:17:19Z",
+      "first_seen": "2026-12-21T00:33:37.470Z",
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/Energy-Game-Kit/",
+      "title": "Energy Game Kit — Eng Amer Karim | محاكي طاقة اللعبة",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Eng-Amer-Karim-Academy",
@@ -4021,7 +4361,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Academy/",
       "title": "Amer Karim — منصة الكورسات",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Eng-Amer-Karim-Atlas",
@@ -4038,7 +4378,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Atlas/",
       "title": "أطلس الروايات — عوالم وأماكن وأحداث",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Eng-Amer-Karim-Cartoon-001",
@@ -4054,8 +4394,8 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Cartoon-001/",
-      "title": "ألعاب كرتونية — Eng Amer Karim · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "ألعاب كرتونية — Eng Amer Karim",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Eng-Amer-Karim-Cartoon-002",
@@ -4071,8 +4411,8 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Cartoon-002/",
-      "title": "سلّم السحاب — Eng Amer Karim · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "سلّم السحاب — Eng Amer Karim",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Eng-Amer-Karim-Cartoon-003",
@@ -4088,8 +4428,8 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Cartoon-003/",
-      "title": "غابة القفز — Eng Amer Karim · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "غابة القفز — Eng Amer Karim",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Eng-Amer-Karim-Cartoon-004",
@@ -4105,8 +4445,8 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Cartoon-004/",
-      "title": "برج المرح — Eng Amer Karim · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "برج المرح — Eng Amer Karim",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Eng-Amer-Karim-Cartoon-005",
@@ -4122,8 +4462,8 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Cartoon-005/",
-      "title": "مملكة القفز — Eng Amer Karim · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "مملكة القفز — Eng Amer Karim",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Eng-Amer-Karim-Cartoon-006",
@@ -4139,8 +4479,8 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Cartoon-006/",
-      "title": "قفزة البطل — Eng Amer Karim · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "قفزة البطل — Eng Amer Karim",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Eng-Amer-Karim-Cartoon-007",
@@ -4156,8 +4496,8 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Cartoon-007/",
-      "title": "درج النجوم — Eng Amer Karim · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "درج النجوم — Eng Amer Karim",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Eng-Amer-Karim-Cartoon-021",
@@ -4173,8 +4513,8 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Cartoon-021/",
-      "title": "سباق الحلوى — Eng Amer Karim · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "سباق الحلوى — Eng Amer Karim",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Eng-Amer-Karim-Cartoon-022",
@@ -4190,8 +4530,8 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Cartoon-022/",
-      "title": "طريق النجوم — Eng Amer Karim · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "طريق النجوم — Eng Amer Karim",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Eng-Amer-Karim-Cartoon-023",
@@ -4207,8 +4547,8 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Cartoon-023/",
-      "title": "سباق الدراجات — Eng Amer Karim · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "سباق الدراجات — Eng Amer Karim",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Eng-Amer-Karim-Chase",
@@ -4224,8 +4564,8 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Chase/",
-      "title": "مطاردة كرتونية — Eng Amer Karim · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "مطاردة كرتونية — Eng Amer Karim",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Eng-Amer-Karim-City",
@@ -4241,8 +4581,8 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-City/",
-      "title": "مدينة حرة — Eng Amer Karim · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "مدينة حرة — Eng Amer Karim",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Eng-Amer-Karim-Hajar",
@@ -4259,7 +4599,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Hajar/",
       "title": "Eng Amer Karim — Hajar | حجر: حجر على الميّة",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Eng-Amer-Karim-Khat",
@@ -4276,7 +4616,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Khat/",
       "title": "Eng Amer Karim — خط | ورق وقلم على حيطة بالليل",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Eng-Amer-Karim-Mawaweel",
@@ -4293,7 +4633,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Mawaweel/",
       "title": "Eng Amer Karim — Mawaweel | مواويل: راديو الليل",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Eng-Amer-Karim-Ninja",
@@ -4309,8 +4649,8 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Ninja/",
-      "title": "ظل النينجا — Eng Amer Karim · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "ظل النينجا — Eng Amer Karim",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Eng-Amer-Karim-Portfolio",
@@ -4327,7 +4667,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Portfolio/",
       "title": "Eng Amer Karim — Structural of Future | عامر كريم",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Eng-Amer-Karim-Puzzle",
@@ -4343,8 +4683,8 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Puzzle/",
-      "title": "جزيرة الألوان — Eng Amer Karim · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "جزيرة الألوان — Eng Amer Karim",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Eng-Amer-Karim-Raff",
@@ -4361,7 +4701,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Raff/",
       "title": "Eng Amer Karim — رفّ | مكتبة على حيطة في نص الليل",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Eng-Amer-Karim-Shamaa",
@@ -4378,7 +4718,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Shamaa/",
       "title": "Eng Amer Karim — Shamaa | شمعة: اكتب على ضوء شمعة بتنطفّي",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Eng-Amer-Karim-Shams",
@@ -4395,7 +4735,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Shams/",
       "title": "Eng Amer Karim — Shams | شمس: مزولة على حيطة",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Eng-Amer-Karim-Space",
@@ -4411,8 +4751,8 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Space/",
-      "title": "مدار — Eng Amer Karim · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "مدار — Eng Amer Karim",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Eng-Amer-Karim-Sunduq",
@@ -4429,7 +4769,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Sunduq/",
       "title": "Eng Amer Karim — Sunduq | صندوق: صندوق موسيقى",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Eng-Amer-Karim-Swing",
@@ -4445,8 +4785,8 @@
       "status": "ok",
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Swing/",
-      "title": "أرجوحة المدينة — Eng Amer Karim · AK125",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "title": "أرجوحة المدينة — Eng Amer Karim",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Eng-Amer-Karim-Tars",
@@ -4463,7 +4803,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Tars/",
       "title": "Eng Amer Karim — ترس | منظومة تروس في ورشة",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Eng-Amer-Karim-Telefon",
@@ -4480,7 +4820,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Telefon/",
       "title": "Eng Amer Karim — تليفون | تليفون أرضي في طرقة البيت",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Eng-Amer-Karim-Thallaja",
@@ -4497,7 +4837,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Thallaja/",
       "title": "Eng Amer Karim — ثلاجة | باب الثلاجة في نص الليل",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Eng-Amer-Karim-Warsha",
@@ -4514,7 +4854,7 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/Eng-Amer-Karim-Warsha/",
       "title": "Eng Amer Karim — ورشة | طربيزة نجارة بالليل",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:Ghuraf-La-Tughlaq",
@@ -4522,16 +4862,152 @@
       "desc": "Ghuraf - Amer Karim archive: 56 works in one house",
       "category": "أخرى",
       "host": "GitHub Pages",
-      "live": null,
+      "live": "https://amerkarim114-hab.github.io/Ghuraf-La-Tughlaq/",
       "repo": "https://github.com/amerkarim114-hab/Ghuraf-La-Tughlaq",
       "language": "JavaScript",
       "repo_updated": "2026-12-15T18:42:05Z",
       "first_seen": "2026-12-16T09:33:38.388Z",
-      "status": "code",
-      "http": null,
-      "final": null,
-      "title": "",
-      "last_checked": null
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/Ghuraf-La-Tughlaq/",
+      "title": "غرفٌ لا تُغلق · Amer Karim",
+      "last_checked": "2026-12-21T00:33:37.470Z"
+    },
+    {
+      "id": "gh:Governance-Desk",
+      "name": "Governance-Desk",
+      "desc": "Governance Desk by Eng Amer Karim - weighted voting with delegation chains, quorum and threshold",
+      "category": "أخرى",
+      "host": "GitHub Pages",
+      "live": "https://amerkarim114-hab.github.io/Governance-Desk/",
+      "repo": "https://github.com/amerkarim114-hab/Governance-Desk",
+      "language": "JavaScript",
+      "repo_updated": "2026-12-20T20:16:52Z",
+      "first_seen": "2026-12-21T00:33:37.470Z",
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/Governance-Desk/",
+      "title": "Governance Desk — Eng Amer Karim | تصويت بالوزن وتفويض متسلسل",
+      "last_checked": "2026-12-21T00:33:37.470Z"
+    },
+    {
+      "id": "gh:GraphMind",
+      "name": "GraphMind",
+      "desc": "GraphMind — agent-graph editor and runner by Eng Amer Karim: typed nodes, real state, step replay, loop protection.",
+      "category": "أخرى",
+      "host": "GitHub Pages",
+      "live": "https://amerkarim114-hab.github.io/GraphMind/",
+      "repo": "https://github.com/amerkarim114-hab/GraphMind",
+      "language": "JavaScript",
+      "repo_updated": "2026-12-20T18:25:52Z",
+      "first_seen": "2026-12-21T00:33:37.470Z",
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/GraphMind/",
+      "title": "GraphMind — Eng Amer Karim | بناء وتشغيل رسم الوكيل",
+      "last_checked": "2026-12-21T00:33:37.470Z"
+    },
+    {
+      "id": "gh:HackCheck",
+      "name": "HackCheck",
+      "desc": "HackCheck by Eng Amer Karim",
+      "category": "أخرى",
+      "host": "GitHub Pages",
+      "live": "https://amerkarim114-hab.github.io/HackCheck/",
+      "repo": "https://github.com/amerkarim114-hab/HackCheck",
+      "language": "CSS",
+      "repo_updated": "2026-12-20T20:17:43Z",
+      "first_seen": "2026-12-21T00:33:37.470Z",
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/HackCheck/",
+      "title": "HackCheck — Eng Amer Karim | تدقيق حزمة البناء",
+      "last_checked": "2026-12-21T00:33:37.470Z"
+    },
+    {
+      "id": "gh:Harness-Hub",
+      "name": "Harness-Hub",
+      "desc": "",
+      "category": "أخرى",
+      "host": "GitHub Pages",
+      "live": "https://amerkarim114-hab.github.io/Harness-Hub/",
+      "repo": "https://github.com/amerkarim114-hab/Harness-Hub",
+      "language": "CSS",
+      "repo_updated": "2026-12-20T20:56:58Z",
+      "first_seen": "2026-12-21T00:33:37.470Z",
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/Harness-Hub/",
+      "title": "Harness Hub — Eng Amer Karim | ميزانية ذاكرة النماذج",
+      "last_checked": "2026-12-21T00:33:37.470Z"
+    },
+    {
+      "id": "gh:Kit-Atlas",
+      "name": "Kit-Atlas",
+      "desc": "",
+      "category": "أخرى",
+      "host": "GitHub Pages",
+      "live": "https://amerkarim114-hab.github.io/Kit-Atlas/",
+      "repo": "https://github.com/amerkarim114-hab/Kit-Atlas",
+      "language": "CSS",
+      "repo_updated": "2026-12-20T20:57:35Z",
+      "first_seen": "2026-12-21T00:33:37.470Z",
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/Kit-Atlas/",
+      "title": "Kit Atlas — Eng Amer Karim | تكلفة العدة وزمن التوريد",
+      "last_checked": "2026-12-21T00:33:37.470Z"
+    },
+    {
+      "id": "gh:Lumen-Studio",
+      "name": "Lumen-Studio",
+      "desc": "Lumen Studio — layer-based image editor in the browser by Eng Amer Karim: blend modes, curves, filters, undo, PNG export.",
+      "category": "أخرى",
+      "host": "GitHub Pages",
+      "live": "https://amerkarim114-hab.github.io/Lumen-Studio/",
+      "repo": "https://github.com/amerkarim114-hab/Lumen-Studio",
+      "language": "JavaScript",
+      "repo_updated": "2026-12-20T18:12:22Z",
+      "first_seen": "2026-12-21T00:33:37.470Z",
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/Lumen-Studio/",
+      "title": "Lumen Studio — Eng Amer Karim | محرّر صور بطبقات",
+      "last_checked": "2026-12-21T00:33:37.470Z"
+    },
+    {
+      "id": "gh:MailMuse",
+      "name": "MailMuse",
+      "desc": "MailMuse — rewrite an email, see the word diff, readability, tone and the exact prompt cost. By Eng Amer Karim.",
+      "category": "أخرى",
+      "host": "GitHub Pages",
+      "live": "https://amerkarim114-hab.github.io/MailMuse/",
+      "repo": "https://github.com/amerkarim114-hab/MailMuse",
+      "language": "JavaScript",
+      "repo_updated": "2026-12-20T18:56:02Z",
+      "first_seen": "2026-12-21T00:33:37.470Z",
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/MailMuse/",
+      "title": "MailMuse — Eng Amer Karim | مختبر صياغة الإيميل بالأرقام",
+      "last_checked": "2026-12-21T00:33:37.470Z"
+    },
+    {
+      "id": "gh:Merkle-Forge",
+      "name": "Merkle-Forge",
+      "desc": "Merkle Forge — build a real SHA-256 Merkle tree, generate and verify airdrop proofs. By Eng Amer Karim.",
+      "category": "أخرى",
+      "host": "GitHub Pages",
+      "live": "https://amerkarim114-hab.github.io/Merkle-Forge/",
+      "repo": "https://github.com/amerkarim114-hab/Merkle-Forge",
+      "language": "JavaScript",
+      "repo_updated": "2026-12-20T19:04:47Z",
+      "first_seen": "2026-12-21T00:33:37.470Z",
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/Merkle-Forge/",
+      "title": "Merkle Forge — Eng Amer Karim | شجرة ميركل وإثباتات التوزيع",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     },
     {
       "id": "gh:mohamed-tarek-site",
@@ -4548,7 +5024,228 @@
       "http": 200,
       "final": "https://amerkarim114-hab.github.io/mohamed-tarek-site/",
       "title": "محمد طارق — القليوبية، مصر",
-      "last_checked": "2026-12-19T23:56:42.085Z"
+      "last_checked": "2026-12-21T00:33:37.470Z"
+    },
+    {
+      "id": "gh:Offload-Scout",
+      "name": "Offload-Scout",
+      "desc": "Offload Scout — daily offload analysis with trend, anomalies, gaps and an upsert diff preview. By Eng Amer Karim.",
+      "category": "أخرى",
+      "host": "GitHub Pages",
+      "live": "https://amerkarim114-hab.github.io/Offload-Scout/",
+      "repo": "https://github.com/amerkarim114-hab/Offload-Scout",
+      "language": "JavaScript",
+      "repo_updated": "2026-12-20T19:11:30Z",
+      "first_seen": "2026-12-21T00:33:37.470Z",
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/Offload-Scout/",
+      "title": "Offload Scout — Eng Amer Karim | تحليل بيانات التنزيل اليومية",
+      "last_checked": "2026-12-21T00:33:37.470Z"
+    },
+    {
+      "id": "gh:PixelLift",
+      "name": "PixelLift",
+      "desc": "PixelLift — browser image upscaler and restorer by Eng Amer Karim. Four real resampling kernels, restoration pipeline, batch export, live PSNR benchmark.",
+      "category": "أخرى",
+      "host": "GitHub Pages",
+      "live": "https://amerkarim114-hab.github.io/PixelLift/",
+      "repo": "https://github.com/amerkarim114-hab/PixelLift",
+      "language": "JavaScript",
+      "repo_updated": "2026-12-20T18:07:58Z",
+      "first_seen": "2026-12-21T00:33:37.470Z",
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/PixelLift/",
+      "title": "PixelLift — Eng Amer Karim | تكبير الصور وتحسينها",
+      "last_checked": "2026-12-21T00:33:37.470Z"
+    },
+    {
+      "id": "gh:PortRadar-Web",
+      "name": "PortRadar-Web",
+      "desc": "PortRadar Web — parse lsof/netstat output, name every port, score its exposure risk. By Eng Amer Karim.",
+      "category": "أخرى",
+      "host": "GitHub Pages",
+      "live": "https://amerkarim114-hab.github.io/PortRadar-Web/",
+      "repo": "https://github.com/amerkarim114-hab/PortRadar-Web",
+      "language": "JavaScript",
+      "repo_updated": "2026-12-20T18:50:01Z",
+      "first_seen": "2026-12-21T00:33:37.470Z",
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/PortRadar-Web/",
+      "title": "PortRadar Web — Eng Amer Karim | تحليل بورتات الماك بالمخاطر",
+      "last_checked": "2026-12-21T00:33:37.470Z"
+    },
+    {
+      "id": "gh:Profile-Card",
+      "name": "Profile-Card",
+      "desc": "",
+      "category": "أخرى",
+      "host": "GitHub Pages",
+      "live": "https://amerkarim114-hab.github.io/Profile-Card/",
+      "repo": "https://github.com/amerkarim114-hab/Profile-Card",
+      "language": "CSS",
+      "repo_updated": "2026-12-20T20:57:49Z",
+      "first_seen": "2026-12-21T00:33:37.470Z",
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/Profile-Card/",
+      "title": "Profile Card — Eng Amer Karim | تحليل البروفايل واختيار المثبّت",
+      "last_checked": "2026-12-21T00:33:37.470Z"
+    },
+    {
+      "id": "gh:QR-Router-AK",
+      "name": "QR-Router-AK",
+      "desc": "QR Router AK — a from-scratch QR encoder and dynamic link router by Eng Amer Karim. Verified against a reference implementation for every version and level.",
+      "category": "أخرى",
+      "host": "GitHub Pages",
+      "live": "https://amerkarim114-hab.github.io/QR-Router-AK/",
+      "repo": "https://github.com/amerkarim114-hab/QR-Router-AK",
+      "language": "JavaScript",
+      "repo_updated": "2026-12-20T18:23:34Z",
+      "first_seen": "2026-12-21T00:33:37.470Z",
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/QR-Router-AK/",
+      "title": "QR Router AK — Eng Amer Karim | أكواد QR وروابط ديناميكية",
+      "last_checked": "2026-12-21T00:33:37.470Z"
+    },
+    {
+      "id": "gh:Rewards-Lens",
+      "name": "Rewards-Lens",
+      "desc": "Rewards-Lens by Eng Amer Karim",
+      "category": "أخرى",
+      "host": "GitHub Pages",
+      "live": "https://amerkarim114-hab.github.io/Rewards-Lens/",
+      "repo": "https://github.com/amerkarim114-hab/Rewards-Lens",
+      "language": "JavaScript",
+      "repo_updated": "2026-12-20T20:17:24Z",
+      "first_seen": "2026-12-21T00:33:37.470Z",
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/Rewards-Lens/",
+      "title": "Rewards Lens — Eng Amer Karim | حصة المكافآت والتخفيف",
+      "last_checked": "2026-12-21T00:33:37.470Z"
+    },
+    {
+      "id": "gh:Skill-Pack",
+      "name": "Skill-Pack",
+      "desc": "",
+      "category": "أخرى",
+      "host": "GitHub Pages",
+      "live": "https://amerkarim114-hab.github.io/Skill-Pack/",
+      "repo": "https://github.com/amerkarim114-hab/Skill-Pack",
+      "language": "CSS",
+      "repo_updated": "2026-12-20T20:57:42Z",
+      "first_seen": "2026-12-21T00:33:37.470Z",
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/Skill-Pack/",
+      "title": "Skill Pack — Eng Amer Karim | تغطية المهارات وقرار الأرشفة",
+      "last_checked": "2026-12-21T00:33:37.470Z"
+    },
+    {
+      "id": "gh:Snippet-Vault",
+      "name": "Snippet-Vault",
+      "desc": "",
+      "category": "أخرى",
+      "host": "GitHub Pages",
+      "live": "https://amerkarim114-hab.github.io/Snippet-Vault/",
+      "repo": "https://github.com/amerkarim114-hab/Snippet-Vault",
+      "language": "CSS",
+      "repo_updated": "2026-12-20T20:57:21Z",
+      "first_seen": "2026-12-21T00:33:37.470Z",
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/Snippet-Vault/",
+      "title": "Snippet Vault — Eng Amer Karim | وزن المقتطفات وترتيب التنفيذ",
+      "last_checked": "2026-12-21T00:33:37.470Z"
+    },
+    {
+      "id": "gh:SolKit",
+      "name": "SolKit",
+      "desc": "SolKit by Eng Amer Karim",
+      "category": "أخرى",
+      "host": "GitHub Pages",
+      "live": "https://amerkarim114-hab.github.io/SolKit/",
+      "repo": "https://github.com/amerkarim114-hab/SolKit",
+      "language": "CSS",
+      "repo_updated": "2026-12-20T20:17:08Z",
+      "first_seen": "2026-12-21T00:33:37.470Z",
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/SolKit/",
+      "title": "SolKit — Eng Amer Karim | إيجار وحسابات رسوم سولانا",
+      "last_checked": "2026-12-21T00:33:37.470Z"
+    },
+    {
+      "id": "gh:Supply-Radar",
+      "name": "Supply-Radar",
+      "desc": "Supply Radar — model circulating supply with halvings, vesting and burns. By Eng Amer Karim.",
+      "category": "أخرى",
+      "host": "GitHub Pages",
+      "live": "https://amerkarim114-hab.github.io/Supply-Radar/",
+      "repo": "https://github.com/amerkarim114-hab/Supply-Radar",
+      "language": "JavaScript",
+      "repo_updated": "2026-12-20T19:07:31Z",
+      "first_seen": "2026-12-21T00:33:37.470Z",
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/Supply-Radar/",
+      "title": "Supply Radar — Eng Amer Karim | المعروض المتداول بجدول إصدار",
+      "last_checked": "2026-12-21T00:33:37.470Z"
+    },
+    {
+      "id": "gh:Ticker-Board",
+      "name": "Ticker-Board",
+      "desc": "Ticker-Board by Eng Amer Karim",
+      "category": "أخرى",
+      "host": "GitHub Pages",
+      "live": "https://amerkarim114-hab.github.io/Ticker-Board/",
+      "repo": "https://github.com/amerkarim114-hab/Ticker-Board",
+      "language": "JavaScript",
+      "repo_updated": "2026-12-20T20:17:32Z",
+      "first_seen": "2026-12-21T00:33:37.470Z",
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/Ticker-Board/",
+      "title": "Ticker Board — Eng Amer Karim | شريط أسعار وحساب الدوران",
+      "last_checked": "2026-12-21T00:33:37.470Z"
+    },
+    {
+      "id": "gh:TicketBridge",
+      "name": "TicketBridge",
+      "desc": "TicketBridge by Eng Amer Karim",
+      "category": "أخرى",
+      "host": "GitHub Pages",
+      "live": "https://amerkarim114-hab.github.io/TicketBridge/",
+      "repo": "https://github.com/amerkarim114-hab/TicketBridge",
+      "language": "JavaScript",
+      "repo_updated": "2026-12-20T20:17:49Z",
+      "first_seen": "2026-12-21T00:33:37.470Z",
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/TicketBridge/",
+      "title": "TicketBridge — Eng Amer Karim | توجيه التذاكر ومواعيد الرد",
+      "last_checked": "2026-12-21T00:33:37.470Z"
+    },
+    {
+      "id": "gh:VoiceBits",
+      "name": "VoiceBits",
+      "desc": "VoiceBits by Eng Amer Karim",
+      "category": "أخرى",
+      "host": "GitHub Pages",
+      "live": "https://amerkarim114-hab.github.io/VoiceBits/",
+      "repo": "https://github.com/amerkarim114-hab/VoiceBits",
+      "language": "CSS",
+      "repo_updated": "2026-12-20T20:17:37Z",
+      "first_seen": "2026-12-21T00:33:37.470Z",
+      "status": "ok",
+      "http": 200,
+      "final": "https://amerkarim114-hab.github.io/VoiceBits/",
+      "title": "VoiceBits — Eng Amer Karim | مدة الصوت وحجمه وتقسيمه",
+      "last_checked": "2026-12-21T00:33:37.470Z"
     }
   ]
 }
