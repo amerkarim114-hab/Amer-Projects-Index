@@ -1,9 +1,9 @@
 {
-  "run_at": "2026-12-21T00:33:37.470Z",
+  "run_at": "2026-12-22T02:46:57.397Z",
   "counts": {
-    "total": 301,
-    "ok": 299,
-    "broken": 1,
+    "total": 302,
+    "ok": 301,
+    "broken": 0,
     "code": 1,
     "missing": 0,
     "by_category": {
@@ -18,184 +18,23 @@
       "أدوات": 33,
       "قوالب": 2,
       "أكواد ومكتبات": 18,
-      "أخرى": 82
+      "أخرى": 83
     }
   },
   "changes": {
     "added": [
       {
-        "name": "Contract-Lab",
-        "live": "https://amerkarim114-hab.github.io/Contract-Lab/"
-      },
-      {
-        "name": "Key-PDA-Lab",
-        "live": "https://amerkarim114-hab.github.io/Key-PDA-Lab/"
-      },
-      {
-        "name": "PDA-Lab",
-        "live": "https://amerkarim114-hab.github.io/PDA-Lab/"
-      },
-      {
-        "name": "TokenWrap-Lab",
-        "live": "https://amerkarim114-hab.github.io/TokenWrap-Lab/"
-      },
-      {
-        "name": "CalDeck",
-        "live": "https://amerkarim114-hab.github.io/CalDeck/"
-      },
-      {
-        "name": "PoolLab",
-        "live": "https://amerkarim114-hab.github.io/PoolLab/"
-      },
-      {
-        "name": "AppDeck",
-        "live": "https://amerkarim114-hab.github.io/AppDeck/"
-      },
-      {
-        "name": "KeepAlive-AK",
-        "live": "https://amerkarim114-hab.github.io/KeepAlive-AK/"
-      },
-      {
-        "name": "MacroDeck",
-        "live": "https://amerkarim114-hab.github.io/MacroDeck/"
-      },
-      {
-        "name": "PromptDeck",
-        "live": "https://amerkarim114-hab.github.io/PromptDeck/"
-      },
-      {
-        "name": "Agent-Playground",
-        "live": "https://amerkarim114-hab.github.io/Agent-Playground/"
-      },
-      {
-        "name": "Amers-Factory-AK",
-        "live": "https://amerkarim114-hab.github.io/Amers-Factory-AK/"
-      },
-      {
-        "name": "AssetBay",
-        "live": "https://amerkarim114-hab.github.io/AssetBay/"
-      },
-      {
-        "name": "athar-amer",
-        "live": "https://amerkarim114-hab.github.io/athar-amer/"
-      },
-      {
-        "name": "Automation-Atlas",
-        "live": "https://amerkarim114-hab.github.io/Automation-Atlas/"
-      },
-      {
-        "name": "Burn-Board",
-        "live": "https://amerkarim114-hab.github.io/Burn-Board/"
-      },
-      {
-        "name": "Cardboard-Viewer",
-        "live": "https://amerkarim114-hab.github.io/Cardboard-Viewer/"
-      },
-      {
-        "name": "ChatDock",
-        "live": "https://amerkarim114-hab.github.io/ChatDock/"
-      },
-      {
-        "name": "Device-Scout",
-        "live": "https://amerkarim114-hab.github.io/Device-Scout/"
-      },
-      {
-        "name": "Energy-Game-Kit",
-        "live": "https://amerkarim114-hab.github.io/Energy-Game-Kit/"
-      },
-      {
-        "name": "Governance-Desk",
-        "live": "https://amerkarim114-hab.github.io/Governance-Desk/"
-      },
-      {
-        "name": "GraphMind",
-        "live": "https://amerkarim114-hab.github.io/GraphMind/"
-      },
-      {
-        "name": "HackCheck",
-        "live": "https://amerkarim114-hab.github.io/HackCheck/"
-      },
-      {
-        "name": "Harness-Hub",
-        "live": "https://amerkarim114-hab.github.io/Harness-Hub/"
-      },
-      {
-        "name": "Kit-Atlas",
-        "live": "https://amerkarim114-hab.github.io/Kit-Atlas/"
-      },
-      {
-        "name": "Lumen-Studio",
-        "live": "https://amerkarim114-hab.github.io/Lumen-Studio/"
-      },
-      {
-        "name": "MailMuse",
-        "live": "https://amerkarim114-hab.github.io/MailMuse/"
-      },
-      {
-        "name": "Merkle-Forge",
-        "live": "https://amerkarim114-hab.github.io/Merkle-Forge/"
-      },
-      {
-        "name": "Offload-Scout",
-        "live": "https://amerkarim114-hab.github.io/Offload-Scout/"
-      },
-      {
-        "name": "PixelLift",
-        "live": "https://amerkarim114-hab.github.io/PixelLift/"
-      },
-      {
-        "name": "PortRadar-Web",
-        "live": "https://amerkarim114-hab.github.io/PortRadar-Web/"
-      },
-      {
-        "name": "Profile-Card",
-        "live": "https://amerkarim114-hab.github.io/Profile-Card/"
-      },
-      {
-        "name": "QR-Router-AK",
-        "live": "https://amerkarim114-hab.github.io/QR-Router-AK/"
-      },
-      {
-        "name": "Rewards-Lens",
-        "live": "https://amerkarim114-hab.github.io/Rewards-Lens/"
-      },
-      {
-        "name": "Skill-Pack",
-        "live": "https://amerkarim114-hab.github.io/Skill-Pack/"
-      },
-      {
-        "name": "Snippet-Vault",
-        "live": "https://amerkarim114-hab.github.io/Snippet-Vault/"
-      },
-      {
-        "name": "SolKit",
-        "live": "https://amerkarim114-hab.github.io/SolKit/"
-      },
-      {
-        "name": "Supply-Radar",
-        "live": "https://amerkarim114-hab.github.io/Supply-Radar/"
-      },
-      {
-        "name": "Ticker-Board",
-        "live": "https://amerkarim114-hab.github.io/Ticker-Board/"
-      },
-      {
-        "name": "TicketBridge",
-        "live": "https://amerkarim114-hab.github.io/TicketBridge/"
-      },
-      {
-        "name": "VoiceBits",
-        "live": "https://amerkarim114-hab.github.io/VoiceBits/"
+        "name": "Athar-Mounir",
+        "live": "https://amerkarim114-hab.github.io/Athar-Mounir/"
       }
     ],
-    "broken": [
+    "broken": [],
+    "recovered": [
       {
         "name": "Amer-Karim-Collisions-Calculator",
-        "live": "https://amerkarim114-hab.github.io/Amer-Karim-Collisions-Calculator/",
-        "http": 503
+        "live": "https://amerkarim114-hab.github.io/Amer-Karim-Collisions-Calculator/"
       }
     ],
-    "recovered": [],
     "missing": []
   },
   "changed": true

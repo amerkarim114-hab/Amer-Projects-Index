@@ -1,8 +1,8 @@
 # فهرس مشاريع عامر كريم
 
-آخر تحديث: 2026-12-21 00:33 UTC
+آخر تحديث: 2026-12-22 02:46 UTC
 
-301 مشروع · 299 شغال · 1 واقف · 1 كود بس · 0 مش موجود
+302 مشروع · 301 شغال · 0 واقف · 1 كود بس · 0 مش موجود
 
 ## منصات ومواقع شخصية (10)
 
@@ -63,7 +63,7 @@
 | Amer-Karim-AC-Circuits-Calculator | Alternating current calculator: rms and peak values, reactance, series RLC impedance and current, resonance, power factor, transformers and efficiency. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-AC-Circuits-Calculator/) | شغال |
 | Amer-Karim-Circuit-Solver | Series/parallel resistor network solver, Arabic UI. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Circuit-Solver/) | شغال |
 | Amer-Karim-Circular-Motion-Calculator | Circular motion calculator: centripetal force, period, banked turns, conical pendulum, vertical loop. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Circular-Motion-Calculator/) | شغال |
-| Amer-Karim-Collisions-Calculator | One dimensional collisions: momentum, energy, restitution and recoil | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Collisions-Calculator/) | واقف (503) |
+| Amer-Karim-Collisions-Calculator | One dimensional collisions: momentum, energy, restitution and recoil | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Collisions-Calculator/) | شغال |
 | Amer-Karim-DC-Circuits-Calculator | DC circuits calculator: series and parallel resistors, Ohm's law and power, dividers, internal resistance, Wheatstone bridge. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-DC-Circuits-Calculator/) | شغال |
 | Amer-Karim-Electricity-Calculator | Coulomb law, field and potential of a point charge, capacitors in series and parallel | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Electricity-Calculator/) | شغال |
 | Amer-Karim-Electricity-Cost | What an appliance costs to run: energy in kWh, the bill over a month, three appliances added up, and the fuse a device needs. Thanawiya electricity, | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Electricity-Cost/) | شغال |
@@ -278,7 +278,7 @@
 | Amer-Karim-Vector-Library | TypeScript 3D vector library for statics and mechanics. | [GitHub Pages](https://amerkarim114-hab.github.io/Amer-Karim-Vector-Library/) | شغال |
 | rafiq |  | [GitHub Pages](https://amerkarim114-hab.github.io/rafiq/) | شغال |
 
-## أخرى (82)
+## أخرى (83)
 
 | المشروع | الوصف | اللينك | الحالة |
 | --- | --- | --- | --- |
@@ -304,6 +304,7 @@
 | Amers-Factory-AK | Amers Factory AK — Eng Amer Karim | [GitHub Pages](https://amerkarim114-hab.github.io/Amers-Factory-AK/) | شغال |
 | AssetBay |  | [GitHub Pages](https://amerkarim114-hab.github.io/AssetBay/) | شغال |
 | athar-amer | أثر عامر — صدقة جارية: مصحف كامل وأذكار ودعاء وتسبيح ومواقيت صلاة تعمل بلا إنترنت. | [GitHub Pages](https://amerkarim114-hab.github.io/athar-amer/) | شغال |
+| Athar-Mounir | Athar Mounir - memorial site (Quran, adhkar, dua, prayer times, biography) | [GitHub Pages](https://amerkarim114-hab.github.io/Athar-Mounir/) | شغال |
 | Automation-Atlas |  | [GitHub Pages](https://amerkarim114-hab.github.io/Automation-Atlas/) | شغال |
 | Burn-Board | Burn Board — burn-event rates, supply share and projection. By Eng Amer Karim. | [GitHub Pages](https://amerkarim114-hab.github.io/Burn-Board/) | شغال |
 | Cardboard-Viewer |  | [GitHub Pages](https://amerkarim114-hab.github.io/Cardboard-Viewer/) | شغال |
