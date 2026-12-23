@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-22T02:46:57.397Z",
+  "run_at": "2026-12-23T01:31:57.104Z",
   "counts": {
     "total": 302,
     "ok": 301,
@@ -22,20 +22,10 @@
     }
   },
   "changes": {
-    "added": [
-      {
-        "name": "Athar-Mounir",
-        "live": "https://amerkarim114-hab.github.io/Athar-Mounir/"
-      }
-    ],
+    "added": [],
     "broken": [],
-    "recovered": [
-      {
-        "name": "Amer-Karim-Collisions-Calculator",
-        "live": "https://amerkarim114-hab.github.io/Amer-Karim-Collisions-Calculator/"
-      }
-    ],
+    "recovered": [],
     "missing": []
   },
-  "changed": true
+  "changed": false
 }
